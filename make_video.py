@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """SaydiVoice narration and optional video assembly (GitHub Actions)."""
 import argparse
+import json
+import unicodedata
 import os
 import re
 import subprocess
@@ -10,6 +12,35 @@ from pathlib import Path
 import requests
 
 ENDPOINT = "https://voice.saydi.ai/api/v1/audio/speech"
+
+
+def issue_voice(default: str) -> str:
+    """Opt in with issue title '[VOICE] [HN - Minh Quân] ...'."""
+    if os.getenv("GITHUB_EVENT_NAME") != "issues":
+        return default
+    event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+    title = event.get("issue", {}).get("title", "")
+    if not title.startswith("[VOICE] [HN - Minh Quân]"):
+        return default
+    response = requests.get(
+        "https://voice.saydi.ai/api/samples",
+        params={"lang": "vi"},
+        headers={"Authorization": f"Bearer {os.environ['SAYDI_API_KEY']}"},
+        timeout=30,
+    )
+    response.raise_for_status()
+    voices = response.json()
+    candidates = {}
+    for voice in voices:
+        name = voice.get("display_name") or ""
+        label = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+        if re.sub("[^a-z]", "", label.lower()) == "hnminhquan" and voice.get("voice_id"):
+            candidates[voice["voice_id"]] = name
+    if len(candidates) != 1:
+        raise RuntimeError(f"Expected one HN - Minh Quân match, found {len(candidates)} in {len(voices)} voices")
+    voice_id, name = next(iter(candidates.items()))
+    print(f"Selected {name} ({voice_id})")
+    return voice_id
 
 
 def speak(text: str, voice_id: str = "vi-adam") -> bytes:
@@ -90,7 +121,10 @@ def main():
     out = Path("output")
     out.mkdir(exist_ok=True)
     audio = out / "narration.mp3"
-    audio.write_bytes(speak(args.text, args.voice))
+    selected = issue_voice(args.voice)
+    audio.write_bytes(speak(args.text, selected))
+    if selected != args.voice:
+        (out / "voice-id.txt").write_text(selected, encoding="utf-8")
     duration = ffprobe_duration(audio)
     srt = out / "subtitles.srt"
     make_srt(args.text, duration, srt)
