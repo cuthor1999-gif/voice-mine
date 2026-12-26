@@ -45,3 +45,42 @@ jobs:
           name: saydi-voice-issue-${{ github.event.issue.number }}
           path: output/
           retention-days: 7
+
+  # Lưu MP3 + SRT vào nhánh voice-output để Claude tải về ghép video.
+  # Quyền ghi chỉ cấp cho job này; job chỉ chạy khi job render (chỉ chủ repo kích hoạt được) thành công.
+  publish:
+    needs: render
+    if: ${{ needs.render.result == 'success' && github.event.issue.user.login == github.repository_owner }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency: voice-output
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: saydi-voice-issue-${{ github.event.issue.number }}
+          path: result
+      - name: Push narration to voice-output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          url="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          if git ls-remote --exit-code --heads "$url" voice-output >/dev/null; then
+            git clone -q --depth 1 --branch voice-output "$url" out
+          else
+            git init -q -b voice-output out
+            git -C out remote add origin "$url"
+          fi
+          mkdir -p "out/issue-${NUM}"
+          cp result/narration.mp3 result/subtitles.srt "out/issue-${NUM}/"
+          if [ -f result/voice-id.txt ]; then cp result/voice-id.txt "out/issue-${NUM}/"; fi
+          cd out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -q -m "Narration for issue ${NUM}"
+          git push -q origin HEAD:voice-output
