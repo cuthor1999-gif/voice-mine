@@ -1,0 +1,41 @@
+{
+ "voice": "vi-tao-thao",
+ "segments": [
+  {
+   "file": "01.wav",
+   "text": "Ha! Ha! Ha!",
+   "duration": 1.43,
+   "charged": "11"
+  },
+  {
+   "file": "02.wav",
+   "text": "Ha ha ha ha!",
+   "duration": 1.51,
+   "charged": "12"
+  },
+  {
+   "file": "03.wav",
+   "text": "Há há há há!",
+   "duration": 1.47,
+   "charged": "12"
+  },
+  {
+   "file": "04.wav",
+   "text": "Ha, ha, ha!",
+   "duration": 1.4,
+   "charged": "11"
+  },
+  {
+   "file": "05.wav",
+   "text": "Ha ha ha! Cái gì cơ?",
+   "duration": 1.76,
+   "charged": "20"
+  },
+  {
+   "file": "06.wav",
+   "text": "HA HA HA!",
+   "duration": 1.37,
+   "charged": "9"
+  }
+ ]
+}
