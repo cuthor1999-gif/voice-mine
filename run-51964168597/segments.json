@@ -1,0 +1,95 @@
+{
+ "voice": "vi-tao-thao",
+ "segments": [
+  {
+   "file": "01.wav",
+   "text": "Ha ha ha! Cái gì cơ? Tết không ở nhà mà ra Thăng Long đánh gọn hai mươi chín vạn quân Thanh á?",
+   "duration": 5.38,
+   "charged": "94"
+  },
+  {
+   "file": "02.wav",
+   "text": "Đã thế, chưa đánh mà còn hẹn trước cả ngày mở tiệc ăn mừng chiến thắng!",
+   "duration": 3.77,
+   "charged": "71"
+  },
+  {
+   "file": "03.wav",
+   "text": "Vâng, đó chính là hoàng đế Quang Trung!",
+   "duration": 2.22,
+   "charged": "39"
+  },
+  {
+   "file": "04.wav",
+   "text": "Cuối năm một nghìn bảy trăm tám mươi tám, lấy cớ phù Lê, quân Thanh tràn vào nước ta, nhanh chóng chiếm được Thăng Long.",
+   "duration": 7.05,
+   "charged": "120"
+  },
+  {
+   "file": "05.wav",
+   "text": "Tôn Sĩ Nghị vô cùng đắc ý, ung dung ăn Tết, dự định mùng sáu mới xuất quân đánh Tây Sơn.",
+   "duration": 5.1,
+   "charged": "88"
+  },
+  {
+   "file": "06.wav",
+   "text": "Nhưng ở Phú Xuân, Nguyễn Huệ đã lên ngôi hoàng đế, lấy hiệu Quang Trung, lập tức hành quân thần tốc ra Bắc!",
+   "duration": 6.26,
+   "charged": "107"
+  },
+  {
+   "file": "07.wav",
+   "text": "Đến Tam Điệp, ông cho quân sĩ ăn Tết sớm, hẹn mùng bảy sẽ mở tiệc ăn mừng tại Thăng Long!",
+   "duration": 5.18,
+   "charged": "89"
+  },
+  {
+   "file": "08.wav",
+   "text": "Đúng đêm giao thừa, năm đạo quân Tây Sơn đồng loạt xuất kích!",
+   "duration": 3.31,
+   "charged": "61"
+  },
+  {
+   "file": "09.wav",
+   "text": "Đêm mùng ba, đồn Hà Hồi bị bao vây. Quân Thanh khiếp vía, chưa đánh đã hàng!",
+   "duration": 4.08,
+   "charged": "76"
+  },
+  {
+   "file": "10.wav",
+   "text": "Mờ sáng mùng năm, Quang Trung đích thân cưỡi voi chỉ huy. Quân sĩ dùng những tấm ván phủ rơm ướt làm lá chắn, áp sát rồi đánh tan đồn Ngọc Hồi!",
+   "duration": 8.3,
+   "charged": "143"
+  },
+  {
+   "file": "11.wav",
+   "text": "Cùng lúc đó, một cánh quân khác đánh úp Đống Đa!",
+   "duration": 2.64,
+   "charged": "48"
+  },
+  {
+   "file": "12.wav",
+   "text": "Tôn Sĩ Nghị hoảng loạn, người chưa kịp mặc giáp, ngựa chưa kịp đóng yên đã bỏ chạy!",
+   "duration": 4.38,
+   "charged": "83"
+  },
+  {
+   "file": "13.wav",
+   "text": "Trưa mùng năm, Quang Trung tiến vào Thăng Long.",
+   "duration": 2.65,
+   "charged": "47"
+  },
+  {
+   "file": "14.wav",
+   "text": "Thế là cả hai bên đều sớm hơn dự định!",
+   "duration": 2.15,
+   "charged": "38"
+  },
+  {
+   "file": "15.wav",
+   "text": "Quang Trung ăn mừng sớm hai ngày. Còn Tôn Sĩ Nghị xuất quân sớm một ngày… nhưng là chạy về nước!",
+   "duration": 5.61,
+   "charged": "96"
+  }
+ ]
+}
