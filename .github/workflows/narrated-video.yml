@@ -35,18 +35,44 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg
           python -m pip install --disable-pip-version-check requests==2.32.3
-      - name: Generate narration and MP4
+      - name: Generate one audio file per line
         env:
           SAYDI_API_KEY: ${{ secrets.SAYDI_API_KEY }}
           NARRATION: ${{ inputs.narration }}
           VOICE_ID: ${{ inputs.voice_id }}
-          BURN_SUBTITLES: ${{ inputs.burn_subtitles }}
-        run: |
-          args=(--text "$NARRATION" --voice "$VOICE_ID")
-          if [[ "$BURN_SUBTITLES" == "true" ]]; then args+=(--subtitles); fi
-          python make_video.py "${args[@]}"
+        run: python segments.py
       - uses: actions/upload-artifact@v4
         with:
-          name: saydi-adam-video
+          name: saydi-segments
           path: output/
           retention-days: 7
+
+  # Lưu các file giọng vào nhánh voice-output để Claude tải về ghép video.
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency: voice-output
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: saydi-segments
+          path: result
+      - name: Push segments to voice-output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          git clone -q --depth 1 --branch voice-output "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" out
+          mkdir -p "out/run-${RUN}"
+          cp result/* "out/run-${RUN}/"
+          cd out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Narration segments for run ${RUN}"
+          git push -q origin HEAD:voice-output
