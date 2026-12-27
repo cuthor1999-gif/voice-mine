@@ -1,0 +1,65 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "01.wav",
+   "text": "Đặt ngôi sao này vào chỗ Mặt Trời, nó sẽ nuốt trọn cả Sao Mộc.",
+   "duration": 3.13,
+   "charged": "62"
+  },
+  {
+   "file": "02.wav",
+   "text": "Đây là Stephenson hai mười tám, được xem là ngôi sao lớn nhất từng biết.",
+   "duration": 3.68,
+   "charged": "72"
+  },
+  {
+   "file": "03.wav",
+   "text": "Đây là Xtê phen sơn hai mười tám, được xem là ngôi sao lớn nhất từng biết.",
+   "duration": 3.72,
+   "charged": "74"
+  },
+  {
+   "file": "04.wav",
+   "text": "Mặt Trời đứng cạnh nó chỉ là một chấm sáng.",
+   "duration": 2.25,
+   "charged": "43"
+  },
+  {
+   "file": "05.wav",
+   "text": "Nó chứa được khoảng sáu tỷ Mặt Trời.",
+   "duration": 2.09,
+   "charged": "36"
+  },
+  {
+   "file": "06.wav",
+   "text": "Ánh sáng chạy một vòng quanh Mặt Trời mất mười lăm giây.",
+   "duration": 2.93,
+   "charged": "56"
+  },
+  {
+   "file": "07.wav",
+   "text": "Quanh ngôi sao này, hơn bảy giờ.",
+   "duration": 2.01,
+   "charged": "32"
+  },
+  {
+   "file": "08.wav",
+   "text": "Nó đang cạn nhiên liệu, và có thể nổ tung thành siêu tân tinh.",
+   "duration": 3.19,
+   "charged": "62"
+  },
+  {
+   "file": "09.wav",
+   "text": "Có khi nó đã nổ rồi.",
+   "duration": 1.63,
+   "charged": "20"
+  },
+  {
+   "file": "10.wav",
+   "text": "Ánh sáng của nó mất gần mười chín nghìn năm mới tới Trái Đất.",
+   "duration": 3.0,
+   "charged": "61"
+  }
+ ]
+}
