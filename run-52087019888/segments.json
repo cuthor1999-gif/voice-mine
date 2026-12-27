@@ -1,0 +1,17 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "01.wav",
+   "text": "Đường kính của nó khoảng hai tỷ rưỡi ki lô mét.",
+   "duration": 2.41,
+   "charged": "47"
+  },
+  {
+   "file": "02.wav",
+   "text": "Thứ ta đang thấy, chỉ là quá khứ của nó.",
+   "duration": 2.16,
+   "charged": "40"
+  }
+ ]
+}
