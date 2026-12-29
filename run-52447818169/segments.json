@@ -1,0 +1,573 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Đây là một trong những vùng đất nguy hiểm nhất hành tinh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.71,
+   "charged": "57"
+  },
+  {
+   "file": "002.wav",
+   "text": "Chưa đầy không phẩy ba phần trăm diện tích đất liền, nhưng hứng gần một phần năm số trận động đất mạnh từ sáu độ trở lên của cả thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.59,
+   "charged": "137"
+  },
+  {
+   "file": "003.wav",
+   "text": "Một trăm mười một ngọn núi lửa còn hoạt động.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.54,
+   "charged": "45"
+  },
+  {
+   "file": "004.wav",
+   "text": "Hai quả bom nguyên tử.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 1.49,
+   "charged": "22"
+  },
+  {
+   "file": "005.wav",
+   "text": "Và gần ba triệu người chết, chỉ trong một cuộc chiến.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 3.39,
+   "charged": "53"
+  },
+  {
+   "file": "006.wav",
+   "text": "Năm 1946, sản lượng công nghiệp của đất nước này chỉ còn khoảng một phần tư mức trước chiến tranh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.61,
+   "charged": "98"
+  },
+  {
+   "file": "007.wav",
+   "text": "Vậy mà chỉ hai mươi hai năm sau, Nhật Bản đã là nền kinh tế lớn thứ hai trong thế giới tư bản, chỉ đứng sau Mỹ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.15,
+   "charged": "111"
+  },
+  {
+   "file": "008.wav",
+   "text": "Ngày nay, người Nhật chỉ chiếm khoảng một phẩy năm phần trăm dân số thế giới, nhưng kinh tế Nhật vẫn nằm trong nhóm năm nước đứng đầu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.46,
+   "charged": "134"
+  },
+  {
+   "file": "009.wav",
+   "text": "Và khối tài sản ròng họ nắm giữ ở nước ngoài vừa lập kỷ lục: hơn năm trăm sáu mươi mốt nghìn tỷ yên!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.65,
+   "charged": "100"
+  },
+  {
+   "file": "010.wav",
+   "text": "Vì sao một quần đảo gần như không có dầu mỏ, hết thiên tai lại đến chiến tranh, vẫn giàu lên được?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.74,
+   "charged": "98"
+  },
+  {
+   "file": "011.wav",
+   "text": "Ai đã giúp họ, và họ đã phải trả giá những gì?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.76,
+   "charged": "46"
+  },
+  {
+   "file": "012.wav",
+   "text": "Và có thật là nước Nhật luôn luôn giàu mạnh hay không?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.35,
+   "charged": "54"
+  },
+  {
+   "file": "013.wav",
+   "text": "Trong gần nửa giờ tới, chúng ta sẽ đi tìm năm chiếc chìa khóa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.45,
+   "charged": "62"
+  },
+  {
+   "file": "014.wav",
+   "text": "Hãy nhìn nước Nhật từ dưới lòng đất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.31,
+   "charged": "36"
+  },
+  {
+   "file": "015.wav",
+   "text": "Quần đảo này nằm đúng nơi bốn mảng kiến tạo gặp nhau: Thái Bình Dương, Philippines, Á Âu và Bắc Mỹ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.67,
+   "charged": "99"
+  },
+  {
+   "file": "016.wav",
+   "text": "Mỗi năm, mảng Thái Bình Dương lại chui sâu thêm vài xăng-ti-mét xuống bên dưới nước Nhật, dồn nén năng lượng cho trận động đất kế tiếp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.66,
+   "charged": "135"
+  },
+  {
+   "file": "017.wav",
+   "text": "Trên mặt đất, mọi thứ cũng không dễ dàng hơn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.64,
+   "charged": "45"
+  },
+  {
+   "file": "018.wav",
+   "text": "Gần ba phần tư diện tích là đồi núi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.28,
+   "charged": "36"
+  },
+  {
+   "file": "019.wav",
+   "text": "Hơn một trăm hai mươi triệu người phải chen nhau trên những dải đồng bằng hẹp ven biển, đúng nơi sóng thần có thể ập vào.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.89,
+   "charged": "121"
+  },
+  {
+   "file": "020.wav",
+   "text": "Và nỗi lo ấy không thuộc về quá khứ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.28,
+   "charged": "36"
+  },
+  {
+   "file": "021.wav",
+   "text": "Chính phủ Nhật tính rằng, một siêu động đất ở máng trũng Nankai, phía nam quần đảo, có khả năng xảy ra rất cao trong ba mươi năm tới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.3,
+   "charged": "133"
+  },
+  {
+   "file": "022.wav",
+   "text": "Trong kịch bản xấu nhất, nó có thể cướp đi gần ba trăm nghìn sinh mạng, và gây thiệt hại hơn bốn mươi phần trăm quy mô nền kinh tế.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.33,
+   "charged": "131"
+  },
+  {
+   "file": "023.wav",
+   "text": "Mùa hè và mùa thu, bão từ Thái Bình Dương thay nhau quét qua.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.43,
+   "charged": "61"
+  },
+  {
+   "file": "024.wav",
+   "text": "Riêng cơn bão vịnh Ise năm 1959 đã cướp đi khoảng năm nghìn sinh mạng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.3,
+   "charged": "70"
+  },
+  {
+   "file": "025.wav",
+   "text": "Thảm họa ấy khiến cả nước bừng tỉnh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.27,
+   "charged": "36"
+  },
+  {
+   "file": "026.wav",
+   "text": "Hai năm sau, Nhật ban hành luật cơ bản về đối phó thiên tai, buộc mọi cấp chính quyền phải có kế hoạch từ trước khi bão tới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.68,
+   "charged": "124"
+  },
+  {
+   "file": "027.wav",
+   "text": "Từ đó, phòng chống thiên tai trở thành một phần của kế hoạch phát triển quốc gia, chứ không chỉ là việc cứu hộ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.28,
+   "charged": "111"
+  },
+  {
+   "file": "028.wav",
+   "text": "Theo sách trắng của chính phủ Nhật, đất nước này chỉ có chưa tới hai phần trăm dân số thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.51,
+   "charged": "95"
+  },
+  {
+   "file": "029.wav",
+   "text": "Nhưng họ gánh tới mười bảy phẩy năm phần trăm tổng thiệt hại kinh tế do thiên tai trên toàn cầu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.48,
+   "charged": "96"
+  },
+  {
+   "file": "030.wav",
+   "text": "Đã vậy, lòng đất lại chẳng cho họ bao nhiêu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.61,
+   "charged": "44"
+  },
+  {
+   "file": "031.wav",
+   "text": "Dầu mỏ gần như không có, quặng sắt gần như không có, than thì ít và khó đào.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.3,
+   "charged": "76"
+  },
+  {
+   "file": "032.wav",
+   "text": "Muốn có một tấn thép, người Nhật phải chở quặng từ bên kia đại dương về.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.98,
+   "charged": "72"
+  },
+  {
+   "file": "033.wav",
+   "text": "Nói cách khác, nếu tài nguyên quyết định số phận, Nhật Bản đáng lẽ phải là một nước nghèo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.33,
+   "charged": "90"
+  },
+  {
+   "file": "034.wav",
+   "text": "Thứ duy nhất họ có nhiều là con người.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.32,
+   "charged": "38"
+  },
+  {
+   "file": "035.wav",
+   "text": "Và câu chuyện giàu lên của nước Nhật, bắt đầu từ đúng chỗ ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.54,
+   "charged": "61"
+  },
+  {
+   "file": "036.wav",
+   "text": "Tháng Bảy năm 1853, bốn chiến hạm Mỹ tiến vào vịnh Edo, tức vịnh Tokyo ngày nay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.25,
+   "charged": "80"
+  },
+  {
+   "file": "037.wav",
+   "text": "Thân tàu sơn đen, ống khói phun lửa, đại bác chĩa vào bờ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.21,
+   "charged": "57"
+  },
+  {
+   "file": "038.wav",
+   "text": "Phó đề đốc Matthew Perry mang theo một yêu cầu: nước Nhật phải mở cửa, sau hơn hai thế kỷ gần như đóng kín.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.08,
+   "charged": "107"
+  },
+  {
+   "file": "039.wav",
+   "text": "Chính quyền Mạc phủ không đủ sức chống lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.37,
+   "charged": "43"
+  },
+  {
+   "file": "040.wav",
+   "text": "Họ lần lượt phải ký những hiệp ước bất bình đẳng, mất cả quyền tự đặt thuế nhập khẩu lẫn quyền xét xử người nước ngoài.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.8,
+   "charged": "119"
+  },
+  {
+   "file": "041.wav",
+   "text": "Ở châu Á khi ấy, đó thường là bước đầu tiên để trở thành thuộc địa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.98,
+   "charged": "67"
+  },
+  {
+   "file": "042.wav",
+   "text": "Khi quay lại vào năm 1854, Perry mang theo một món quà để phô trương sức mạnh: một đầu máy hơi nước thu nhỏ, chạy được trên đường ray.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.99,
+   "charged": "134"
+  },
+  {
+   "file": "043.wav",
+   "text": "Các quan chức samurai thích thú đến mức có người ngồi lên nóc toa, áo choàng bay phấp phới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.29,
+   "charged": "91"
+  },
+  {
+   "file": "044.wav",
+   "text": "Nhưng họ không chỉ chơi, mà còn đo đạc và vẽ lại từng bộ phận.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.53,
+   "charged": "62"
+  },
+  {
+   "file": "045.wav",
+   "text": "Chỉ khoảng một năm sau, thợ máy ở lãnh địa Saga đã tự chế tạo được một đầu máy mô hình chạy bằng hơi nước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.1,
+   "charged": "106"
+  },
+  {
+   "file": "046.wav",
+   "text": "Một trong những người làm ra nó, Tanaka Hisashige, về sau lập nên xưởng máy là tiền thân của hãng Toshiba.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.46,
+   "charged": "106"
+  },
+  {
+   "file": "047.wav",
+   "text": "Nhưng những người Mỹ trên tàu chưa biết một điều về đất nước này.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.54,
+   "charged": "65"
+  },
+  {
+   "file": "048.wav",
+   "text": "Khắp nước Nhật có hơn mười một nghìn trường chùa, gọi là terakoya, dạy con nhà thường dân đọc, viết và tính toán.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.46,
+   "charged": "113"
+  },
+  {
+   "file": "049.wav",
+   "text": "Đến giữa thế kỷ mười chín, khoảng bốn mươi phần trăm đàn ông đã biết chữ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.28,
+   "charged": "73"
+  },
+  {
+   "file": "050.wav",
+   "text": "Với một xã hội phong kiến chưa có công nghiệp, đó là tỷ lệ rất đáng nể.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.16,
+   "charged": "71"
+  },
+  {
+   "file": "051.wav",
+   "text": "Năm 1868, Mạc phủ sụp đổ, quyền lực trở về tay Thiên hoàng Minh Trị, lúc ấy mới mười lăm tuổi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.59,
+   "charged": "94"
+  },
+  {
+   "file": "052.wav",
+   "text": "Nhóm samurai trẻ đứng sau ngai vàng hiểu rằng, muốn không bị nuốt chửng, họ phải học chính những kẻ đang đe dọa mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.64,
+   "charged": "117"
+  },
+  {
+   "file": "053.wav",
+   "text": "Và họ bắt đầu bằng việc tự tước đi đặc quyền của chính giai cấp mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.6,
+   "charged": "69"
+  },
+  {
+   "file": "054.wav",
+   "text": "Các lãnh địa bị xóa bỏ, samurai mất bổng lộc, rồi mất cả quyền đeo kiếm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.19,
+   "charged": "72"
+  },
+  {
+   "file": "055.wav",
+   "text": "Từ nay, con nhà nông cũng được đi học, được chọn nghề, được làm quan.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.9,
+   "charged": "69"
+  },
+  {
+   "file": "056.wav",
+   "text": "Nhà tư tưởng Fukuzawa Yukichi viết một câu mà cả nước Nhật truyền tay nhau.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.27,
+   "charged": "75"
+  },
+  {
+   "file": "057.wav",
+   "text": "Trời không tạo ra người đứng trên người, cũng không tạo ra người đứng dưới người. Khác biệt là ở sự học.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.01,
+   "charged": "104"
+  },
+  {
+   "file": "058.wav",
+   "text": "Và họ đã làm một việc hiếm có trong lịch sử.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.65,
+   "charged": "44"
+  },
+  {
+   "file": "059.wav",
+   "text": "Tháng Mười Hai năm 1871, khoảng một nửa số lãnh đạo cao nhất của chính phủ non trẻ lên tàu ra nước ngoài, gần hai năm trời.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.56,
+   "charged": "123"
+  },
+  {
+   "file": "060.wav",
+   "text": "Phái đoàn Iwakura đi qua Mỹ, Anh, Pháp, Đức và nhiều nước châu Âu khác, vào từng xưởng thép, trường học, ngân hàng, nhà tù, và ghi chép tất cả.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.91,
+   "charged": "143"
+  },
+  {
+   "file": "061.wav",
+   "text": "Cùng đi còn có hàng chục du học sinh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.36,
+   "charged": "37"
+  },
+  {
+   "file": "062.wav",
+   "text": "Người nhỏ nhất là Tsuda Umeko, một bé gái mới sáu tuổi, sau này lập nên một trong những trường đại học nữ đầu tiên của Nhật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.0,
+   "charged": "124"
+  },
+  {
+   "file": "063.wav",
+   "text": "Chưa hết, họ còn thuê cả thế giới đến dạy mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.77,
+   "charged": "47"
+  },
+  {
+   "file": "064.wav",
+   "text": "Năm 1874, chính phủ trả lương cho hơn năm trăm chuyên gia nước ngoài, với những mức lương cao ngất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.91,
+   "charged": "99"
+  },
+  {
+   "file": "065.wav",
+   "text": "Người Anh dựng đường sắt, người Đức dạy y khoa, người Pháp hướng dẫn ngành tơ lụa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.67,
+   "charged": "82"
+  },
+  {
+   "file": "066.wav",
+   "text": "Nhưng luôn có một điều kiện ngầm: người Nhật phải học thật nhanh, để thầy còn về nước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.74,
+   "charged": "86"
+  },
+  {
+   "file": "067.wav",
+   "text": "Năm 1872, tuyến đường sắt đầu tiên nối Tokyo với Yokohama khánh thành, phần lớn nhờ tiền vay của Anh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.27,
+   "charged": "101"
+  },
+  {
+   "file": "068.wav",
+   "text": "Cũng năm ấy, nhà máy tơ Tomioka mở cửa với máy móc của Pháp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.44,
+   "charged": "60"
+  },
+  {
+   "file": "069.wav",
+   "text": "Khoảng ba nghìn cô gái trẻ từ ba mươi tỉnh đến đây học nghề, rồi mang kỹ thuật về quê mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.9,
+   "charged": "91"
+  },
+  {
+   "file": "070.wav",
+   "text": "Đến đầu thế kỷ hai mươi, Nhật Bản trở thành nước xuất khẩu tơ lớn nhất thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.48,
+   "charged": "80"
+  },
+  {
+   "file": "071.wav",
+   "text": "Một người đàn ông tên Shibusawa Eiichi, sinh ra trong gia đình nông dân, góp tay lập khoảng năm trăm công ty.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.44,
+   "charged": "109"
+  }
+ ]
+}
