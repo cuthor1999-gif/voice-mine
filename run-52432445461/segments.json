@@ -1,0 +1,53 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Berlin, tháng Mười Một năm 1923.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 0.85,
+   "duration": 3.61,
+   "charged": "32"
+  },
+  {
+   "file": "002.wav",
+   "text": "Một ổ bánh mì có giá... hai trăm lẻ một tỷ mark.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 0.8,
+   "duration": 2.81,
+   "charged": "48"
+  },
+  {
+   "file": "003.wav",
+   "text": "Năm năm trước đó, khi tiếng súng của Thế chiến thứ nhất vừa dứt, toàn bộ khoản nợ của nhà nước Đức là khoảng một trăm năm mươi tỷ mark.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 0.88,
+   "duration": 7.49,
+   "charged": "135"
+  },
+  {
+   "file": "004.wav",
+   "text": "Nghĩa là đến mùa đông năm ấy, món nợ của cả một cuộc đại chiến không còn mua nổi một ổ bánh mì!",
+   "voice": "vi-hn-minh-quan",
+   "speed": 0.8,
+   "duration": 5.9,
+   "charged": "95"
+  },
+  {
+   "file": "005.wav",
+   "text": "Tháng Tám năm 1923, Gustav Stresemann nhận chức thủ tướng. Người canh giữ đồng Rentenmark là Hjalmar Schacht.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 0.88,
+   "duration": 8.0,
+   "charged": "109"
+  },
+  {
+   "file": "006.wav",
+   "text": "Kế hoạch Dawes, vùng Ruhr, hòa ước Versailles, và Reichsbank.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 0.88,
+   "duration": 3.73,
+   "charged": "61"
+  }
+ ]
+}
