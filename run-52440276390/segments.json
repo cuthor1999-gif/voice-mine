@@ -1,0 +1,557 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Cái đói đã bắt đầu từ trước đó khá lâu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.31,
+   "charged": "39"
+  },
+  {
+   "file": "002.wav",
+   "text": "Mùa thu năm 1916, thời tiết xấu làm vụ khoai tây thất bát, và suốt mùa đông, người Đức phải ăn củ cải thay cho khoai.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.86,
+   "charged": "117"
+  },
+  {
+   "file": "003.wav",
+   "text": "Cơ quan y tế đế chế tính rằng, một người đàn ông trưởng thành cần ba nghìn calo mỗi ngày.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.85,
+   "charged": "89"
+  },
+  {
+   "file": "004.wav",
+   "text": "Mùa hè năm 1917, khẩu phần chỉ còn một nghìn năm trăm sáu mươi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.49,
+   "charged": "63"
+  },
+  {
+   "file": "005.wav",
+   "text": "Đến mùa đông, có lúc nó tụt xuống một nghìn, tức là một phần ba nhu cầu!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.24,
+   "charged": "72"
+  },
+  {
+   "file": "006.wav",
+   "text": "Người dân gọi đó là mùa đông củ cải, và cả một thế hệ lớn lên cùng ký ức ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.25,
+   "charged": "76"
+  },
+  {
+   "file": "007.wav",
+   "text": "Còn một cuộc mặc cả nữa, diễn ra chỉ bốn ngày sau khi ngừng bắn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.68,
+   "charged": "64"
+  },
+  {
+   "file": "008.wav",
+   "text": "Ngày mười lăm tháng Mười Một năm 1918, giới công nghiệp do Hugo Stinnes dẫn đầu ký thỏa thuận với lãnh đạo công đoàn Carl Legien.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.32,
+   "charged": "129"
+  },
+  {
+   "file": "009.wav",
+   "text": "Giới chủ công nhận công đoàn, chấp nhận ngày làm việc tám giờ, và hứa nhận lại những người lính trở về.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.64,
+   "charged": "103"
+  },
+  {
+   "file": "010.wav",
+   "text": "Đổi lại, công đoàn thôi đòi quốc hữu hóa các nhà máy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.2,
+   "charged": "53"
+  },
+  {
+   "file": "011.wav",
+   "text": "Ở nước Nga, cách mạng đã tịch thu các xưởng máy lớn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.09,
+   "charged": "52"
+  },
+  {
+   "file": "012.wav",
+   "text": "Còn ở Đức, xưởng máy vẫn thuộc về chủ cũ, và guồng sản xuất không bị đập đi làm lại từ đầu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.1,
+   "charged": "91"
+  },
+  {
+   "file": "013.wav",
+   "text": "Thỏa thuận ấy chẳng làm ai hài lòng hẳn, nhưng nó mua được thứ quý nhất lúc bấy giờ: thời gian.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.33,
+   "charged": "95"
+  },
+  {
+   "file": "014.wav",
+   "text": "Bị phương Tây quây lại, nước Đức đi tìm một cánh cửa khác.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.4,
+   "charged": "58"
+  },
+  {
+   "file": "015.wav",
+   "text": "Ngày mười sáu tháng Tư năm 1922, tại thị trấn Rapallo của Ý, ngoại trưởng Đức Walther Rathenau ký hiệp ước với nước Nga Xô viết.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.82,
+   "charged": "128"
+  },
+  {
+   "file": "016.wav",
+   "text": "Hai kẻ bị gạt ra ngoài bàn tiệc châu Âu xóa nợ cho nhau, rồi nối lại buôn bán.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.5,
+   "charged": "78"
+  },
+  {
+   "file": "017.wav",
+   "text": "Phía sau tờ hiệp ước là một sự hợp tác được giữ tuyệt mật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.43,
+   "charged": "58"
+  },
+  {
+   "file": "018.wav",
+   "text": "Trên đất Nga, người Đức có một trường bay ở Lipetsk, và một trường xe tăng gần Kazan, đúng những thứ mà hòa ước Versailles cấm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.3,
+   "charged": "127"
+  },
+  {
+   "file": "019.wav",
+   "text": "Hãy nhớ chi tiết này!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.28,
+   "charged": "21"
+  },
+  {
+   "file": "020.wav",
+   "text": "Kỹ năng quân sự cũng như kỹ năng công nghiệp, chúng không biến mất, chúng chỉ tạm lánh đi nơi khác.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.57,
+   "charged": "99"
+  },
+  {
+   "file": "021.wav",
+   "text": "Hãy nhìn vào hóa đơn của cuộc chiến.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.26,
+   "charged": "36"
+  },
+  {
+   "file": "022.wav",
+   "text": "Theo Bảo tàng Lịch sử Đức, chiến tranh đã ngốn một trăm sáu mươi tư tỷ mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.06,
+   "charged": "76"
+  },
+  {
+   "file": "023.wav",
+   "text": "Trong đó, chỉ khoảng mười tỷ đến từ thuế!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 2.44,
+   "charged": "41"
+  },
+  {
+   "file": "024.wav",
+   "text": "Phần còn lại là đi vay, chủ yếu qua chín đợt trái phiếu chiến tranh, bán cho chính người dân.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.24,
+   "charged": "93"
+  },
+  {
+   "file": "025.wav",
+   "text": "Riêng đợt thứ sáu, mùa xuân năm 1917, có hơn bảy triệu người mua.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.8,
+   "charged": "65"
+  },
+  {
+   "file": "026.wav",
+   "text": "Giáo viên, mục sư, nhân viên quỹ tiết kiệm cùng đi vận động.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.16,
+   "charged": "60"
+  },
+  {
+   "file": "027.wav",
+   "text": "Người mua được hứa lãi suất năm phần trăm, và ai cũng tin rằng kẻ thua trận sẽ trả cả gốc lẫn lãi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.5,
+   "charged": "98"
+  },
+  {
+   "file": "028.wav",
+   "text": "Khi chính nước Đức là kẻ thua, lời hứa ấy treo lơ lửng trên đầu cả nền kinh tế.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.66,
+   "charged": "79"
+  },
+  {
+   "file": "029.wav",
+   "text": "Để có ngần ấy tiền, cả một ngành công nghiệp phải chạy suốt ngày đêm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.87,
+   "charged": "69"
+  },
+  {
+   "file": "030.wav",
+   "text": "Mùa thu năm 1923, nhà in của nhà nước không kham nổi, phải thuê thêm một trăm ba mươi ba công ty bên ngoài, với gần một nghìn tám trăm máy in.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 9.03,
+   "charged": "142"
+  },
+  {
+   "file": "031.wav",
+   "text": "Ba mươi nhà máy giấy lo việc cung cấp giấy in tiền.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.96,
+   "charged": "51"
+  },
+  {
+   "file": "032.wav",
+   "text": "Khoảng ba mươi nghìn người làm ra chừng mười tỷ tờ bạc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.32,
+   "charged": "55"
+  },
+  {
+   "file": "033.wav",
+   "text": "Vậy mà... vẫn thiếu tiền!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 1.29,
+   "charged": "25"
+  },
+  {
+   "file": "034.wav",
+   "text": "Hơn năm nghìn tám trăm thành phố, xã và doanh nghiệp phải tự phát hành tiền của riêng mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.89,
+   "charged": "91"
+  },
+  {
+   "file": "035.wav",
+   "text": "Cửa hàng mở cửa theo giờ công bố tỷ giá đô la, còn mục sư thì đi quyên góp bằng giỏ đựng đồ giặt.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.46,
+   "charged": "97"
+  },
+  {
+   "file": "036.wav",
+   "text": "Lương thực tế chỉ còn khoảng bốn mươi phần trăm mức trước chiến tranh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.91,
+   "charged": "70"
+  },
+  {
+   "file": "037.wav",
+   "text": "Và tờ bạc lớn nhất được in ra mang mệnh giá... một trăm nghìn tỷ mark!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 4.07,
+   "charged": "70"
+  },
+  {
+   "file": "038.wav",
+   "text": "Khi đồng tiền chết, niềm tin vào chính quyền cũng chết theo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.76,
+   "charged": "60"
+  },
+  {
+   "file": "039.wav",
+   "text": "Đêm mùng tám tháng Mười Một năm 1923, trong một quán bia lớn ở Munich, một chính khách cực hữu tuyên bố rằng cách mạng toàn quốc đã bắt đầu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 9.02,
+   "charged": "140"
+  },
+  {
+   "file": "040.wav",
+   "text": "Tên ông ta là Adolf Hitler.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 2.23,
+   "charged": "27"
+  },
+  {
+   "file": "041.wav",
+   "text": "Hôm sau, khoảng hai nghìn người theo ông ta kéo vào trung tâm thành phố, và chạm mặt hàng súng của cảnh sát.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.9,
+   "charged": "108"
+  },
+  {
+   "file": "042.wav",
+   "text": "Khoảng hai mươi người thiệt mạng, cuộc đảo chính tan rã.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.06,
+   "charged": "56"
+  },
+  {
+   "file": "043.wav",
+   "text": "Hitler bị kết án năm năm tù, nhưng đến cuối năm 1924 đã được thả.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.92,
+   "charged": "65"
+  },
+  {
+   "file": "044.wav",
+   "text": "Lúc ấy kinh tế đang ấm lên, và rất ít người còn muốn nghe ông ta.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.7,
+   "charged": "65"
+  },
+  {
+   "file": "045.wav",
+   "text": "Nhưng Hitler đã hiểu ra một điều: nền cộng hòa này khó lật bằng súng, mà phải lật bằng lá phiếu, và muốn có phiếu, ông ta cần một cuộc khủng hoảng nữa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 8.85,
+   "charged": "151"
+  },
+  {
+   "file": "046.wav",
+   "text": "Ở New York, ngân hàng của gia tộc Morgan đứng ra bán trái phiếu cho khoản vay Dawes.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.72,
+   "charged": "84"
+  },
+  {
+   "file": "047.wav",
+   "text": "Số tiền đặt mua nhanh chóng vượt quá số trái phiếu được chào bán.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.56,
+   "charged": "65"
+  },
+  {
+   "file": "048.wav",
+   "text": "Chỉ sáu năm trước, lính hai nước còn bắn vào nhau.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.07,
+   "charged": "50"
+  },
+  {
+   "file": "049.wav",
+   "text": "Giờ đây, tiền của người Mỹ chảy vào đường ray, lò cao và nhà ở của nước Đức.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.34,
+   "charged": "76"
+  },
+  {
+   "file": "050.wav",
+   "text": "Có những khoản tiền không phải để cho vay, mà để mua đứt.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.13,
+   "charged": "57"
+  },
+  {
+   "file": "051.wav",
+   "text": "Hãng xe Opel đưa dây chuyền lắp ráp kiểu Mỹ về Rüsselsheim, và làm ra một chiếc xe nhỏ sơn xanh mà người Đức gọi là \"Ếch cây\".",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.07,
+   "charged": "126"
+  },
+  {
+   "file": "052.wav",
+   "text": "Khi mới ra mắt, nó có giá bốn nghìn năm trăm mark, đến năm 1930 chỉ còn một nghìn chín trăm chín mươi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.89,
+   "charged": "102"
+  },
+  {
+   "file": "053.wav",
+   "text": "Tháng Ba năm 1929, khi Opel đang nắm ba mươi tám phần trăm thị trường xe hơi Đức, General Motors mua tám mươi phần trăm công ty.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 9.03,
+   "charged": "128"
+  },
+  {
+   "file": "054.wav",
+   "text": "Người Mỹ không chỉ cho nước Đức vay, họ đặt cược vào nó.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.25,
+   "charged": "56"
+  },
+  {
+   "file": "055.wav",
+   "text": "Nhưng câu chuyện không chỉ có hai bên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.41,
+   "charged": "38"
+  },
+  {
+   "file": "056.wav",
+   "text": "Trong chiến tranh, Washington đã cho phe đồng minh vay hơn mười tỷ đô la, và sau đó từ chối mọi lời kêu gọi xóa nợ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.56,
+   "charged": "115"
+  },
+  {
+   "file": "057.wav",
+   "text": "Pháp và Anh thì trông vào tiền bồi thường của Đức để trả món nợ ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.82,
+   "charged": "67"
+  },
+  {
+   "file": "058.wav",
+   "text": "Thế là mọi sợi dây đều buộc vào nhau.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.39,
+   "charged": "37"
+  },
+  {
+   "file": "059.wav",
+   "text": "Hãy ghé Frankfurt để xem số tiền ấy biến thành thứ gì.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.19,
+   "charged": "54"
+  },
+  {
+   "file": "060.wav",
+   "text": "Từ năm 1925 đến năm 1930, dưới tay kiến trúc sư Ernst May, thành phố xây mười hai nghìn căn hộ, nhiều hơn kế hoạch hai nghìn căn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 10.23,
+   "charged": "129"
+  },
+  {
+   "file": "061.wav",
+   "text": "Bên trong là một thứ mà ngày nay gần như nhà nào cũng quen: căn bếp lắp sẵn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.27,
+   "charged": "76"
+  },
+  {
+   "file": "062.wav",
+   "text": "Nữ kiến trúc sư Margarete Schütte-Lihotzky tính toán để người nấu phải bước ít nhất, rồi gói tất cả vào chưa tới bảy mét vuông.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.16,
+   "charged": "127"
+  },
+  {
+   "file": "063.wav",
+   "text": "Lối nghĩ của nhà máy đã đi vào tận gian bếp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.67,
+   "charged": "44"
+  },
+  {
+   "file": "064.wav",
+   "text": "Ngoài đại dương, chuyện cũng tương tự.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.16,
+   "charged": "38"
+  },
+  {
+   "file": "065.wav",
+   "text": "Tháng Bảy năm 1929, con tàu Bremen vượt Đại Tây Dương trong bốn ngày, mười bảy giờ và bốn mươi hai phút, giật Dải băng xanh, danh hiệu của tàu khách nhanh nhất, từ tay người Anh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 11.91,
+   "charged": "178"
+  },
+  {
+   "file": "066.wav",
+   "text": "Mới mười năm trước, nước Đức còn phải giao nộp gần hết đội tàu buôn!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.02,
+   "charged": "68"
+  },
+  {
+   "file": "067.wav",
+   "text": "Tháng Tám năm ấy, khí cầu Graf Zeppelin bay vòng quanh thế giới trong khoảng ba tuần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.79,
+   "charged": "85"
+  },
+  {
+   "file": "068.wav",
+   "text": "Chặng dài nhất, từ Friedrichshafen đến Tokyo, vượt hơn mười một nghìn cây số mà không hạ cánh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.55,
+   "charged": "94"
+  },
+  {
+   "file": "069.wav",
+   "text": "Với nhiều người Đức, đó không chỉ là một chuyến bay, đó là lời tuyên bố rằng họ đã trở lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.21,
+   "charged": "91"
+  }
+ ]
+}
