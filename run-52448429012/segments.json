@@ -1,0 +1,557 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Và mười lăm tháng sau, sản xuất công nghiệp của vùng đã trở lại chín mươi tám phần trăm mức dự kiến nếu không có động đất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.72,
+   "charged": "122"
+  },
+  {
+   "file": "002.wav",
+   "text": "Nhưng điều quan trọng hơn, là họ ngồi xuống và hỏi: vì sao nhà lại đổ?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.19,
+   "charged": "70"
+  },
+  {
+   "file": "003.wav",
+   "text": "Câu trả lời rất rõ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 1.85,
+   "charged": "19"
+  },
+  {
+   "file": "004.wav",
+   "text": "Phần lớn những tòa nhà bị sập được xây theo tiêu chuẩn cũ, còn những tòa xây theo quy chuẩn chống động đất năm 1981 thì trụ vững hơn hẳn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.83,
+   "charged": "137"
+  },
+  {
+   "file": "005.wav",
+   "text": "Thế là cầu đường, trường học và nhà ở khắp cả nước lần lượt được gia cố.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.28,
+   "charged": "72"
+  },
+  {
+   "file": "006.wav",
+   "text": "Mười sáu năm sau, bài kiểm tra khủng khiếp nhất ập đến.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.36,
+   "charged": "55"
+  },
+  {
+   "file": "007.wav",
+   "text": "Mười bốn giờ bốn mươi sáu phút, ngày mười một tháng Ba năm 2011.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.24,
+   "charged": "64"
+  },
+  {
+   "file": "008.wav",
+   "text": "Động đất chín độ, trận mạnh nhất từng được ghi nhận ở Nhật Bản.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.68,
+   "charged": "63"
+  },
+  {
+   "file": "009.wav",
+   "text": "Đúng lúc ấy, mười chín đoàn tàu Shinkansen đang chở khách trên tuyến Tohoku.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.34,
+   "charged": "76"
+  },
+  {
+   "file": "010.wav",
+   "text": "Cảm biến ven biển bắt được những rung động đầu tiên, và hệ thống tự động ngắt điện.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.67,
+   "charged": "83"
+  },
+  {
+   "file": "011.wav",
+   "text": "Có đoàn tàu đang chạy hai trăm bảy mươi cây số một giờ, kịp giảm xuống còn khoảng một trăm trước khi cơn rung mạnh nhất ập tới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.0,
+   "charged": "127"
+  },
+  {
+   "file": "012.wav",
+   "text": "Không đoàn nào trật bánh, và không một hành khách nào bị thương.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.43,
+   "charged": "64"
+  },
+  {
+   "file": "013.wav",
+   "text": "Nhưng sóng thần thì không ai chặn được.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.09,
+   "charged": "39"
+  },
+  {
+   "file": "014.wav",
+   "text": "Hơn hai mươi hai nghìn người chết và mất tích, tính cả những người qua đời sau đó vì hậu quả của thảm họa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.98,
+   "charged": "106"
+  },
+  {
+   "file": "015.wav",
+   "text": "Nhà máy điện hạt nhân Fukushima gặp sự cố nghiêm trọng, và thiệt hại trực tiếp ước tính mười sáu phẩy chín nghìn tỷ yên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.83,
+   "charged": "120"
+  },
+  {
+   "file": "016.wav",
+   "text": "Giữa thảm kịch ấy, có một câu chuyện mà người Nhật kể mãi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.25,
+   "charged": "58"
+  },
+  {
+   "file": "017.wav",
+   "text": "Ở thành phố ven biển Kamaishi, khi mặt đất vừa ngừng rung, học sinh cấp hai lập tức chạy lên đồi, vừa chạy vừa kéo theo các em tiểu học.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.72,
+   "charged": "136"
+  },
+  {
+   "file": "018.wav",
+   "text": "Các em không chờ lệnh, vì đã tập đi tập lại điều đó nhiều năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.38,
+   "charged": "62"
+  },
+  {
+   "file": "019.wav",
+   "text": "Gần ba nghìn học sinh của thành phố, chín mươi chín phẩy tám phần trăm sống sót.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.51,
+   "charged": "80"
+  },
+  {
+   "file": "020.wav",
+   "text": "Trên hệ thống đường cao tốc miền đông, tám trăm bảy mươi cây số bị hư hại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.0,
+   "charged": "74"
+  },
+  {
+   "file": "021.wav",
+   "text": "Việc sửa chữa khẩn cấp chỉ mất khoảng ba ngày, làm suốt ngày đêm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.89,
+   "charged": "65"
+  },
+  {
+   "file": "022.wav",
+   "text": "Và bốn mươi chín ngày sau động đất, toàn tuyến Shinkansen Tohoku chạy trở lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.68,
+   "charged": "78"
+  },
+  {
+   "file": "023.wav",
+   "text": "Dưới lòng đất vùng ngoại ô Tokyo, người ta còn xây hẳn một ngôi đền chứa nước lũ, với những hàng cột bê tông khổng lồ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.47,
+   "charged": "118"
+  },
+  {
+   "file": "024.wav",
+   "text": "Ở trường học, trẻ em tập chui xuống gầm bàn từ khi còn mẫu giáo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.65,
+   "charged": "64"
+  },
+  {
+   "file": "025.wav",
+   "text": "Không ai ở đây hỏi, liệu động đất có đến không, mà chỉ hỏi khi nào.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.83,
+   "charged": "67"
+  },
+  {
+   "file": "026.wav",
+   "text": "Chiếc chìa khóa thứ năm: chuẩn bị cho ngày xấu nhất, ngay trong những ngày yên bình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.82,
+   "charged": "84"
+  },
+  {
+   "file": "027.wav",
+   "text": "Ngày nay, bạn có thể thấy ít ti vi và điện thoại Nhật hơn trước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.73,
+   "charged": "64"
+  },
+  {
+   "file": "028.wav",
+   "text": "Nhưng nước Nhật chưa biến mất, họ chỉ lùi vào bên trong sản phẩm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.71,
+   "charged": "65"
+  },
+  {
+   "file": "029.wav",
+   "text": "Muốn làm ra một con chip, người ta cần phủ lên tấm silicon một lớp hóa chất cảm quang cực kỳ tinh khiết.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.83,
+   "charged": "104"
+  },
+  {
+   "file": "030.wav",
+   "text": "Theo một báo cáo năm 2024 của viện Brookings, các công ty Nhật nắm khoảng tám mươi tám phần trăm thị trường máy phủ lớp hóa chất ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.97,
+   "charged": "132"
+  },
+  {
+   "file": "031.wav",
+   "text": "Họ cũng chiếm hơn một nửa thị phần tấm silicon, và khoảng một nửa thị phần chất cảm quang.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.37,
+   "charged": "90"
+  },
+  {
+   "file": "032.wav",
+   "text": "Robot công nghiệp, máy ảnh, ổ bi, sợi carbon, thiết bị y tế, ở lĩnh vực nào cũng có những công ty Nhật mà ít người biết tên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.82,
+   "charged": "124"
+  },
+  {
+   "file": "033.wav",
+   "text": "Bạn có thể không mua một món đồ nào ghi nhãn Nhật, nhưng rất có thể, trong chiếc điện thoại của bạn vẫn có một phần nước Nhật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.26,
+   "charged": "126"
+  },
+  {
+   "file": "034.wav",
+   "text": "Sức bền của họ còn nằm ở những doanh nghiệp già nua đến khó tin.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.61,
+   "charged": "64"
+  },
+  {
+   "file": "035.wav",
+   "text": "Nước Nhật có hơn bốn mươi chín nghìn công ty trên một trăm năm tuổi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.61,
+   "charged": "68"
+  },
+  {
+   "file": "036.wav",
+   "text": "Công ty xây dựng Kongo Gumi, chuyên dựng đền chùa, có gốc gác từ tận năm 578.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.54,
+   "charged": "77"
+  },
+  {
+   "file": "037.wav",
+   "text": "Cả văn hóa cũng thành tiền.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 1.83,
+   "charged": "27"
+  },
+  {
+   "file": "038.wav",
+   "text": "Manga, trò chơi điện tử, ẩm thực và những ngôi đền cổ kéo cả thế giới đến với họ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.64,
+   "charged": "81"
+  },
+  {
+   "file": "039.wav",
+   "text": "Năm 2025, nước Nhật đón kỷ lục bốn mươi hai phẩy bảy triệu du khách, chi tiêu chín phẩy năm nghìn tỷ yên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.08,
+   "charged": "105"
+  },
+  {
+   "file": "040.wav",
+   "text": "Và đây là bí mật lớn nhất của nước Nhật hôm nay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.68,
+   "charged": "48"
+  },
+  {
+   "file": "041.wav",
+   "text": "Trong mấy chục năm dư dả, họ đã lặng lẽ mua cổ phần, trái phiếu và xây nhà máy ở khắp thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.15,
+   "charged": "95"
+  },
+  {
+   "file": "042.wav",
+   "text": "Riêng năm 2025, thu nhập ròng từ đầu tư ở nước ngoài mang về cho họ hơn bốn mươi mốt nghìn tỷ yên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.69,
+   "charged": "98"
+  },
+  {
+   "file": "043.wav",
+   "text": "Dù trong nước tăng trưởng chậm, tiền vẫn chảy về từ khắp nơi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.68,
+   "charged": "61"
+  },
+  {
+   "file": "044.wav",
+   "text": "Suốt ba mươi tư năm, Nhật là chủ nợ ròng lớn nhất thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.25,
+   "charged": "59"
+  },
+  {
+   "file": "045.wav",
+   "text": "Hiện nay, dù tài sản vẫn lập kỷ lục, họ đã lùi xuống thứ ba, sau Đức và Trung Quốc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.76,
+   "charged": "83"
+  },
+  {
+   "file": "046.wav",
+   "text": "Bởi vì thử thách lần này không ồn ào như bom đạn hay sóng thần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.66,
+   "charged": "63"
+  },
+  {
+   "file": "047.wav",
+   "text": "Theo điều tra dân số năm 2025, nước Nhật còn chưa tới một trăm hai mươi ba triệu người, ít hơn hơn ba triệu so với năm năm trước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.9,
+   "charged": "129"
+  },
+  {
+   "file": "048.wav",
+   "text": "Cứ mười người thì có gần ba người từ sáu mươi lăm tuổi trở lên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.58,
+   "charged": "63"
+  },
+  {
+   "file": "049.wav",
+   "text": "Hệ quả đã hiện ra trước mắt: trường học đóng cửa, làng quê vắng bóng người, nhà máy và viện dưỡng lão thiếu nhân lực.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.61,
+   "charged": "117"
+  },
+  {
+   "file": "050.wav",
+   "text": "Họ đối phó bằng robot, bằng việc giữ người già ở lại làm việc, và bằng cách mở cửa dần cho lao động nước ngoài.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.32,
+   "charged": "111"
+  },
+  {
+   "file": "051.wav",
+   "text": "Trong số đó có hàng trăm nghìn người Việt Nam, nhóm lao động nước ngoài đông nhất tại Nhật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.73,
+   "charged": "91"
+  },
+  {
+   "file": "052.wav",
+   "text": "Nợ công đã vượt hai lần quy mô nền kinh tế.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.53,
+   "charged": "43"
+  },
+  {
+   "file": "053.wav",
+   "text": "Và Quỹ Tiền tệ Quốc tế dự báo, ngay trong năm 2027, Ấn Độ và Anh sẽ vượt qua, đẩy Nhật xuống vị trí thứ sáu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.04,
+   "charged": "108"
+  },
+  {
+   "file": "054.wav",
+   "text": "Đó sẽ là thứ hạng thấp nhất của họ, trong khoảng sáu mươi năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.47,
+   "charged": "62"
+  },
+  {
+   "file": "055.wav",
+   "text": "Vậy, vì sao nước Nhật cứ ngã rồi lại đứng dậy?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.7,
+   "charged": "46"
+  },
+  {
+   "file": "056.wav",
+   "text": "Vì họ dạy chữ cho người dân, trước khi có nhà máy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.81,
+   "charged": "50"
+  },
+  {
+   "file": "057.wav",
+   "text": "Vì họ dám đi học, kể cả học từ kẻ từng đánh bại mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.96,
+   "charged": "53"
+  },
+  {
+   "file": "058.wav",
+   "text": "Vì khi chạm đáy, họ chịu thay đổi tận gốc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.44,
+   "charged": "42"
+  },
+  {
+   "file": "059.wav",
+   "text": "Vì họ tiết kiệm, đầu tư đường dài, và không chấp nhận hàng làm ẩu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.69,
+   "charged": "66"
+  },
+  {
+   "file": "060.wav",
+   "text": "Và vì họ luôn chuẩn bị cho ngày xấu nhất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.32,
+   "charged": "41"
+  },
+  {
+   "file": "061.wav",
+   "text": "Họ cũng có may mắn: có viện trợ của Mỹ, có một trật tự thương mại rộng mở, và có một cuộc chiến ở nước láng giềng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.2,
+   "charged": "114"
+  },
+  {
+   "file": "062.wav",
+   "text": "Và họ từng gây ra những nỗi đau mà nhiều dân tộc châu Á, trong đó có Việt Nam, không thể quên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.38,
+   "charged": "94"
+  },
+  {
+   "file": "063.wav",
+   "text": "Ở thành phố Rikuzentakata, sóng thần năm 2011 cuốn đi khoảng bảy mươi nghìn cây thông ven biển.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.13,
+   "charged": "95"
+  },
+  {
+   "file": "064.wav",
+   "text": "Chỉ một cây còn đứng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.6,
+   "charged": "21"
+  },
+  {
+   "file": "065.wav",
+   "text": "Nước mặn rồi cũng làm nó chết, nhưng người dân đã giữ lại thân cây, dựng nó lên ở đúng chỗ cũ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.23,
+   "charged": "94"
+  },
+  {
+   "file": "066.wav",
+   "text": "Họ gọi nó là cây thông kỳ tích.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.87,
+   "charged": "31"
+  },
+  {
+   "file": "067.wav",
+   "text": "Có lẽ, sự giàu mạnh của nước Nhật chưa bao giờ nằm ở chỗ không bị quật ngã.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.52,
+   "charged": "75"
+  },
+  {
+   "file": "068.wav",
+   "text": "Nó nằm ở việc, sau mỗi lần ngã xuống, họ biết mình phải xây lại cái gì trước tiên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 4.87,
+   "charged": "82"
+  },
+  {
+   "file": "069.wav",
+   "text": "Còn theo bạn, trong năm chiếc chìa khóa ấy, chiếc nào khó học nhất? Hãy để lại câu trả lời ở phần bình luận.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.13,
+   "charged": "108"
+  }
+ ]
+}
