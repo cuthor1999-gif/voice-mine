@@ -1,0 +1,557 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Trong phòng khách, có một âm thanh mới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.26,
+   "charged": "39"
+  },
+  {
+   "file": "002.wav",
+   "text": "Buổi phát thanh đầu tiên lên sóng ngày hai mươi chín tháng Mười năm 1923, giữa đỉnh lạm phát, khi giấy phép nghe đài có giá khoảng ba trăm năm mươi tỷ mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 9.61,
+   "charged": "156"
+  },
+  {
+   "file": "003.wav",
+   "text": "Lúc đó, cả nước chỉ có năm trăm máy thu đăng ký.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.76,
+   "charged": "48"
+  },
+  {
+   "file": "004.wav",
+   "text": "Đến cuối thập niên hai mươi, nước Đức có khoảng ba triệu người nghe đài.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.99,
+   "charged": "72"
+  },
+  {
+   "file": "005.wav",
+   "text": "Ngay cả điện ảnh cũng lớn lên bằng tiền vay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.55,
+   "charged": "44"
+  },
+  {
+   "file": "006.wav",
+   "text": "Cuối năm 1925, hãng phim Ufa nhận bốn triệu đô la từ Hollywood.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.38,
+   "charged": "63"
+  },
+  {
+   "file": "007.wav",
+   "text": "Bộ phim Metropolis được dự toán một triệu rưỡi mark, và rốt cuộc tốn gấp bốn lần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.67,
+   "charged": "81"
+  },
+  {
+   "file": "008.wav",
+   "text": "Nó trở thành một tượng đài của lịch sử điện ảnh, nhưng tiền vé không bù nổi chi phí.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.64,
+   "charged": "84"
+  },
+  {
+   "file": "009.wav",
+   "text": "Đó là nước Đức thu nhỏ: đầy tham vọng, lộng lẫy, và mắc nợ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 3.55,
+   "charged": "59"
+  },
+  {
+   "file": "010.wav",
+   "text": "Trong khi đó, hãy nhìn sang một nước thắng trận.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.4,
+   "charged": "48"
+  },
+  {
+   "file": "011.wav",
+   "text": "Năm 1925, nước Anh đưa đồng bảng trở lại bản vị vàng ở mức giá quá cao, khiến hàng xuất khẩu khó bán.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.09,
+   "charged": "101"
+  },
+  {
+   "file": "012.wav",
+   "text": "Tháng Năm năm 1926, khoảng một triệu bảy trăm nghìn công nhân Anh tham gia tổng đình công, để ủng hộ thợ mỏ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.17,
+   "charged": "108"
+  },
+  {
+   "file": "013.wav",
+   "text": "Cũng chính năm ấy, xuất khẩu của Đức vượt mức trước chiến tranh. Ai mới là bên thắng cuộc?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.14,
+   "charged": "90"
+  },
+  {
+   "file": "014.wav",
+   "text": "Tháng Sáu năm 1929, một ủy ban mới, do người Mỹ Owen Young đứng đầu, chốt lại lịch trả tiền bồi thường.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.21,
+   "charged": "103"
+  },
+  {
+   "file": "015.wav",
+   "text": "Trung bình hai tỷ mark mỗi năm, kéo dài đến tận... năm 1988!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 5.24,
+   "charged": "60"
+  },
+  {
+   "file": "016.wav",
+   "text": "Nghĩa là những đứa trẻ chưa ra đời cũng sẽ phải trả tiền cho cuộc chiến của ông bà mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.02,
+   "charged": "88"
+  },
+  {
+   "file": "017.wav",
+   "text": "Bù lại, quân đồng minh hứa rút khỏi vùng Rhineland sớm hơn năm năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.88,
+   "charged": "67"
+  },
+  {
+   "file": "018.wav",
+   "text": "Trùm báo chí Alfred Hugenberg phát động một cuộc trưng cầu dân ý để chống kế hoạch này, và mời đảng của Hitler cùng tham gia.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.24,
+   "charged": "125"
+  },
+  {
+   "file": "019.wav",
+   "text": "Cuộc bỏ phiếu cuối năm 1929 thất bại, chỉ khoảng mười lăm phần trăm cử tri đi bầu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.96,
+   "charged": "82"
+  },
+  {
+   "file": "020.wav",
+   "text": "Nhưng Hitler thì được lợi: lần đầu tiên kể từ năm 1923, ông ta lại có một vai trên sân khấu chính trị cả nước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 7.36,
+   "charged": "110"
+  },
+  {
+   "file": "021.wav",
+   "text": "Rồi đến lượt các ngân hàng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.94,
+   "charged": "27"
+  },
+  {
+   "file": "022.wav",
+   "text": "Tháng Năm năm 1931, Creditanstalt, ngân hàng lớn nhất nước Áo, thông báo không thể công bố báo cáo tài chính.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.37,
+   "charged": "109"
+  },
+  {
+   "file": "023.wav",
+   "text": "Nỗi sợ lan ngay sang Đức.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.87,
+   "charged": "25"
+  },
+  {
+   "file": "024.wav",
+   "text": "Ngày hai mươi tháng Sáu, tổng thống Mỹ Herbert Hoover đề nghị hoãn toàn bộ nợ chiến tranh và tiền bồi thường trong một năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.67,
+   "charged": "123"
+  },
+  {
+   "file": "025.wav",
+   "text": "Đó là một cử chỉ lớn, nhưng nó đến quá muộn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.66,
+   "charged": "44"
+  },
+  {
+   "file": "026.wav",
+   "text": "Ngân hàng này đã cho một hãng len tên là Nordwolle vay bốn mươi tám triệu mark, bằng khoảng bốn mươi phần trăm vốn của chính mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.22,
+   "charged": "130"
+  },
+  {
+   "file": "027.wav",
+   "text": "Hãng len đổ, và kéo ngân hàng đổ theo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.52,
+   "charged": "38"
+  },
+  {
+   "file": "028.wav",
+   "text": "Ngày mười ba tháng Bảy, Danat thừa nhận không còn khả năng thanh toán.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.7,
+   "charged": "70"
+  },
+  {
+   "file": "029.wav",
+   "text": "Hôm sau, chính phủ ra lệnh đóng cửa mọi ngân hàng trong nước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.26,
+   "charged": "61"
+  },
+  {
+   "file": "030.wav",
+   "text": "Người gửi tiền đứng kín vỉa hè, giống như những hàng người của năm 1923.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.33,
+   "charged": "72"
+  },
+  {
+   "file": "031.wav",
+   "text": "Chỉ có điều, lần này tiền không mất giá... mà tiền biến mất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 3.61,
+   "charged": "60"
+  },
+  {
+   "file": "032.wav",
+   "text": "Có hẳn một chính sách cho chuyện đó.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.22,
+   "charged": "36"
+  },
+  {
+   "file": "033.wav",
+   "text": "Từ tháng Sáu năm 1933, các cặp vợ chồng mới cưới được vay một nghìn mark không lãi, với điều kiện người vợ phải nghỉ việc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.33,
+   "charged": "122"
+  },
+  {
+   "file": "034.wav",
+   "text": "Đến cuối năm 1938, hơn một triệu một trăm nghìn khoản vay hôn nhân đã được phát ra.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.03,
+   "charged": "83"
+  },
+  {
+   "file": "035.wav",
+   "text": "Điều kiện nghỉ việc chỉ được bỏ vào khoảng năm 1937, khi các nhà máy bắt đầu thiếu người.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.36,
+   "charged": "89"
+  },
+  {
+   "file": "036.wav",
+   "text": "Phần thưởng thì được hứa hẹn rất nhiều.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.06,
+   "charged": "39"
+  },
+  {
+   "file": "037.wav",
+   "text": "Nổi tiếng nhất là chiếc xe của nhân dân, giá chín trăm chín mươi mark, góp dần mỗi tuần năm mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.59,
+   "charged": "97"
+  },
+  {
+   "file": "038.wav",
+   "text": "Khoảng ba trăm ba mươi nghìn người Đức đã góp tiền, và sáu mươi nghìn người đóng đủ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.59,
+   "charged": "84"
+  },
+  {
+   "file": "039.wav",
+   "text": "Số xe được giao cho họ là... không một chiếc nào!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 2.57,
+   "charged": "49"
+  },
+  {
+   "file": "040.wav",
+   "text": "Nhà máy đã chuyển sang làm xe cho quân đội.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.6,
+   "charged": "43"
+  },
+  {
+   "file": "041.wav",
+   "text": "Tháng Tám năm 1936, trong một bản ghi nhớ bí mật, Hitler đặt ra thời hạn: trong vòng bốn năm, cả quân đội lẫn nền kinh tế phải sẵn sàng cho chiến tranh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 9.89,
+   "charged": "152"
+  },
+  {
+   "file": "042.wav",
+   "text": "Hermann Göring được giao điều hành Kế hoạch Bốn năm, dồn sức cho cao su, nhiên liệu, thép và kim loại nhẹ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.07,
+   "charged": "106"
+  },
+  {
+   "file": "043.wav",
+   "text": "Còn hàng tiêu dùng cho người dân thì bị gạt lại phía sau.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.07,
+   "charged": "57"
+  },
+  {
+   "file": "044.wav",
+   "text": "Lịch sử đã cho nước Đức một cơ hội giải lại bài toán này.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.35,
+   "charged": "57"
+  },
+  {
+   "file": "045.wav",
+   "text": "Sau Thế chiến thứ hai, các chủ nợ không muốn lặp lại sai lầm cũ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.58,
+   "charged": "64"
+  },
+  {
+   "file": "046.wav",
+   "text": "Tháng Hai năm 1953, tại London, họ cắt cho Tây Đức khoảng một nửa số nợ, và giãn phần còn lại ra ba mươi năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.51,
+   "charged": "109"
+  },
+  {
+   "file": "047.wav",
+   "text": "Tây Đức chỉ phải trả khi bán ra nước ngoài nhiều hơn mua vào, và mỗi năm không quá ba phần trăm tiền xuất khẩu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.27,
+   "charged": "111"
+  },
+  {
+   "file": "048.wav",
+   "text": "Nói cách khác, chủ nợ chỉ được trả tiền khi con nợ làm ăn khá.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.6,
+   "charged": "62"
+  },
+  {
+   "file": "049.wav",
+   "text": "Lần này, sự hồi phục không treo trên những khoản vay ngắn hạn có thể bị rút về sau một đêm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.17,
+   "charged": "91"
+  },
+  {
+   "file": "050.wav",
+   "text": "Và lần này, nó đứng vững.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 2.04,
+   "charged": "25"
+  },
+  {
+   "file": "051.wav",
+   "text": "Nhưng những trái phiếu cũ của thập niên hai mươi thì vẫn còn đó, một phần tiền lãi được hoãn lại, cho đến ngày nước Đức thống nhất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.62,
+   "charged": "131"
+  },
+  {
+   "file": "052.wav",
+   "text": "Nhưng mùa thu ấy, nền cộng hòa như sắp vỡ ra từng mảnh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.08,
+   "charged": "55"
+  },
+  {
+   "file": "053.wav",
+   "text": "Rạng sáng ngày hai mươi ba tháng Mười, phe cộng sản ở Hamburg tấn công hàng loạt đồn cảnh sát để cướp vũ khí.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.96,
+   "charged": "109"
+  },
+  {
+   "file": "054.wav",
+   "text": "Cuộc nổi dậy tan trong vòng một ngày, nhưng khoảng một trăm người đã chết, phần lớn là người qua đường.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.98,
+   "charged": "103"
+  },
+  {
+   "file": "055.wav",
+   "text": "Hơn hai tuần sau, đến lượt vụ đảo chính của Hitler ở Munich.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.58,
+   "charged": "60"
+  },
+  {
+   "file": "056.wav",
+   "text": "Cực tả và cực hữu cùng ra tay trong một mùa thu, còn thứ chính phủ cần nhất lúc này là một đồng tiền mà người dân chịu cầm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 7.14,
+   "charged": "123"
+  },
+  {
+   "file": "057.wav",
+   "text": "Khi máy in tiền dừng lại, những người làm giàu nhờ nó cũng hết thời.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.85,
+   "charged": "68"
+  },
+  {
+   "file": "058.wav",
+   "text": "Hugo Stinnes, người được gọi là vua lạm phát, đã vay những khoản khổng lồ để mua công ty, rồi trả nợ bằng thứ tiền gần như vô giá trị.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.54,
+   "charged": "134"
+  },
+  {
+   "file": "059.wav",
+   "text": "Đế chế của ông ta có khoảng bốn nghìn năm trăm công ty, và tạp chí Time gọi ông ta là hoàng đế mới của nước Đức.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.18,
+   "charged": "112"
+  },
+  {
+   "file": "060.wav",
+   "text": "Tháng Tư năm 1924, Stinnes qua đời, và chưa đầy một năm sau, đế chế ấy sụp đổ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.81,
+   "charged": "78"
+  },
+  {
+   "file": "061.wav",
+   "text": "Làm giàu trên một đồng tiền đang chết là một chuyện, sống được với một đồng tiền khỏe lại là chuyện khác.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.97,
+   "charged": "105"
+  },
+  {
+   "file": "062.wav",
+   "text": "Cùng với kế hoạch này, đồng Reichsmark ra đời, thay cho Rentenmark, và lần này được bảo đảm bằng vàng và ngoại tệ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.52,
+   "charged": "114"
+  },
+  {
+   "file": "063.wav",
+   "text": "Tháng Tư năm 1927, nhà máy Leuna bắt đầu sản xuất xăng nhân tạo từ than nâu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.63,
+   "charged": "76"
+  },
+  {
+   "file": "064.wav",
+   "text": "Với một đất nước có rất ít dầu mỏ, đó gần như là phép thuật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.39,
+   "charged": "60"
+  },
+  {
+   "file": "065.wav",
+   "text": "Mười năm sau, chính kỹ thuật ấy sẽ phục vụ một mục đích khác hẳn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.72,
+   "charged": "65"
+  },
+  {
+   "file": "066.wav",
+   "text": "Dân chúng gọi ông là thủ tướng của nạn đói.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.61,
+   "charged": "43"
+  },
+  {
+   "file": "067.wav",
+   "text": "Tháng Năm năm 1932, tổng thống Hindenburg không chịu ký thêm sắc lệnh nào nữa, và Brüning phải từ chức.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.3,
+   "charged": "103"
+  },
+  {
+   "file": "068.wav",
+   "text": "Ông tin rằng mình bị gạt ra khi chỉ còn cách đích một trăm mét.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.57,
+   "charged": "63"
+  },
+  {
+   "file": "069.wav",
+   "text": "Còn hàng triệu người thất nghiệp thì chẳng nhìn thấy cái đích ấy ở đâu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.29,
+   "charged": "71"
+  }
+ ]
+}
