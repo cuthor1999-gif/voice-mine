@@ -1,0 +1,133 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Hai mươi tư triệu cây số vuông. Khoảng một phần tư dân số thế giới!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.66,
+   "charged": "67"
+  },
+  {
+   "file": "002.wav",
+   "text": "Đây là Mông Cổ, đế chế liền dải lớn nhất trong lịch sử.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.05,
+   "charged": "55"
+  },
+  {
+   "file": "003.wav",
+   "text": "Vậy mà người dựng nên nó từng là cậu bé mồ côi cha, bị bộ tộc bỏ rơi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.74,
+   "charged": "69"
+  },
+  {
+   "file": "004.wav",
+   "text": "Năm một nghìn hai trăm linh sáu, cậu bé ấy thống nhất thảo nguyên, xưng là Thành Cát Tư Hãn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.72,
+   "charged": "92"
+  },
+  {
+   "file": "005.wav",
+   "text": "Kỵ binh của ông mang theo nhiều ngựa để thay, tiến quân nhanh khủng khiếp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.03,
+   "charged": "74"
+  },
+  {
+   "file": "006.wav",
+   "text": "Trung Đô, kinh đô nhà Kim, thất thủ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.28,
+   "charged": "36"
+  },
+  {
+   "file": "007.wav",
+   "text": "Rồi Xa-ma-can, viên ngọc của Trung Á, gục ngã.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.69,
+   "charged": "46"
+  },
+  {
+   "file": "008.wav",
+   "text": "Ông mất năm một nghìn hai trăm hai mươi bảy, nhưng vó ngựa chưa dừng lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.96,
+   "charged": "73"
+  },
+  {
+   "file": "009.wav",
+   "text": "Con cháu ông hạ Ki-ép, rồi đánh tan quân Ba Lan và Hung-ga-ri.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.44,
+   "charged": "62"
+  },
+  {
+   "file": "010.wav",
+   "text": "Năm một nghìn hai trăm năm mươi tám, đến lượt Bát-đa sụp đổ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.21,
+   "charged": "60"
+  },
+  {
+   "file": "011.wav",
+   "text": "Để nối liền đế chế, họ dựng những trạm ngựa trải khắp lục địa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.52,
+   "charged": "62"
+  },
+  {
+   "file": "012.wav",
+   "text": "Tin khẩn có thể đi hai trăm đến ba trăm cây số mỗi ngày!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.1,
+   "charged": "56"
+  },
+  {
+   "file": "013.wav",
+   "text": "Năm một nghìn hai trăm bảy mươi chín, Hốt Tất Liệt diệt Nam Tống, thâu tóm toàn bộ Trung Hoa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.17,
+   "charged": "93"
+  },
+  {
+   "file": "014.wav",
+   "text": "Nhưng có một nơi họ ba lần kéo quân tới, và cả ba lần phải rút về: Đại Việt!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.06,
+   "charged": "76"
+  },
+  {
+   "file": "015.wav",
+   "text": "Rồi đế chế vỡ thành bốn phần, và dần tan rã.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.53,
+   "charged": "44"
+  },
+  {
+   "file": "016.wav",
+   "text": "Nhưng con đường họ khai thông đã nối liền Đông và Tây.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.89,
+   "charged": "54"
+  }
+ ]
+}
