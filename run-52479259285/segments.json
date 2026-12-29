@@ -1,0 +1,21 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Thương nhân như Mác-cô Pô-lô cũng đi trên những con đường ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.18,
+   "charged": "61"
+  },
+  {
+   "file": "002.wav",
+   "text": "Trên sông Bạch Đằng, thủy quân của họ tan tành.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.63,
+   "charged": "47"
+  }
+ ]
+}
