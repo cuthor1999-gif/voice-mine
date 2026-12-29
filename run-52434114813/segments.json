@@ -1,0 +1,989 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Mảnh ghép thứ ba đã vào chỗ: một đồng tiền đáng tin.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.12,
+   "charged": "52"
+  },
+  {
+   "file": "002.wav",
+   "text": "Nhưng tiền đáng tin mà quá ít, thì nhà máy vẫn đói vốn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.26,
+   "charged": "55"
+  },
+  {
+   "file": "003.wav",
+   "text": "Vốn ấy phải đến từ nơi khác, từ bên kia Đại Tây Dương.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 3.09,
+   "charged": "54"
+  },
+  {
+   "file": "004.wav",
+   "text": "Đầu năm 1924, một ủy ban chuyên gia quốc tế nhóm họp để gỡ nút thắt bồi thường.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.81,
+   "charged": "79"
+  },
+  {
+   "file": "005.wav",
+   "text": "Đứng đầu là một chủ ngân hàng người Mỹ, Charles Dawes.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.44,
+   "charged": "54"
+  },
+  {
+   "file": "006.wav",
+   "text": "Lập luận của ủy ban rất thực dụng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.94,
+   "charged": "34"
+  },
+  {
+   "file": "007.wav",
+   "text": "Muốn con nợ trả tiền, trước hết phải để con nợ làm ra tiền.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 3.5,
+   "charged": "59"
+  },
+  {
+   "file": "008.wav",
+   "text": "Kế hoạch Dawes có hiệu lực từ tháng Chín năm 1924, với ba điểm chính.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.57,
+   "charged": "69"
+  },
+  {
+   "file": "009.wav",
+   "text": "Một, tiền bồi thường được giãn ra, bắt đầu ở mức một tỷ mark mỗi năm, rồi tăng dần lên hai tỷ rưỡi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.65,
+   "charged": "99"
+  },
+  {
+   "file": "010.wav",
+   "text": "Hai, quân Pháp và Bỉ phải rút khỏi vùng Ruhr.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.77,
+   "charged": "45"
+  },
+  {
+   "file": "011.wav",
+   "text": "Ba, nước Đức được vay ngay tám trăm triệu mark để khởi động, khoảng một nửa huy động từ Phố Wall.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.55,
+   "charged": "97"
+  },
+  {
+   "file": "012.wav",
+   "text": "Tám trăm triệu ấy chỉ là mồi lửa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.24,
+   "charged": "33"
+  },
+  {
+   "file": "013.wav",
+   "text": "Điều quan trọng hơn là tín hiệu: nước Đức đã an toàn để cho vay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 3.85,
+   "charged": "64"
+  },
+  {
+   "file": "014.wav",
+   "text": "Và tiền đổ về!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 1.9,
+   "charged": "14"
+  },
+  {
+   "file": "015.wav",
+   "text": "Lãi suất ở Đức cao hơn ở Mỹ, nên nhà đầu tư Mỹ tranh nhau mua trái phiếu Đức.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.24,
+   "charged": "77"
+  },
+  {
+   "file": "016.wav",
+   "text": "Tập đoàn thép vay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 1.14,
+   "charged": "18"
+  },
+  {
+   "file": "017.wav",
+   "text": "Thành phố vay để xây nhà, xây bể bơi, xây sân vận động.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.05,
+   "charged": "55"
+  },
+  {
+   "file": "018.wav",
+   "text": "Đến năm 1929, nợ nước ngoài của Đức lên tới khoảng hai mươi lăm tỷ mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 6.09,
+   "charged": "72"
+  },
+  {
+   "file": "019.wav",
+   "text": "Hãy nhìn đường đi của đồng tiền.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.29,
+   "charged": "32"
+  },
+  {
+   "file": "020.wav",
+   "text": "Mỹ cho Đức vay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 1.76,
+   "charged": "15"
+  },
+  {
+   "file": "021.wav",
+   "text": "Đức dùng ngoại tệ ấy trả bồi thường cho Pháp và Anh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.09,
+   "charged": "52"
+  },
+  {
+   "file": "022.wav",
+   "text": "Pháp và Anh lại lấy tiền đó trả nợ chiến tranh cho Mỹ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.11,
+   "charged": "54"
+  },
+  {
+   "file": "023.wav",
+   "text": "Rồi Mỹ tiếp tục cho Đức vay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 1.83,
+   "charged": "28"
+  },
+  {
+   "file": "024.wav",
+   "text": "Một vòng tròn khép kín.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 1.76,
+   "charged": "23"
+  },
+  {
+   "file": "025.wav",
+   "text": "Ai cũng được trả nợ... chừng nào người Mỹ còn chịu mở ví.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 3.32,
+   "charged": "57"
+  },
+  {
+   "file": "026.wav",
+   "text": "Tính cả giai đoạn bồi thường, Ủy ban Bồi thường ghi nhận Đức đã trả khoảng hai mươi tỷ mark vàng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.76,
+   "charged": "97"
+  },
+  {
+   "file": "027.wav",
+   "text": "Trong khi đó, số tiền Đức vay được từ nước ngoài ước tính từ hai mươi bảy đến ba mươi tám tỷ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.24,
+   "charged": "93"
+  },
+  {
+   "file": "028.wav",
+   "text": "Phần lớn những khoản vay ấy về sau không được trả đủ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.17,
+   "charged": "53"
+  },
+  {
+   "file": "029.wav",
+   "text": "Xét riêng dòng tiền, nước thua trận đã nhận vào nhiều hơn trả ra.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 3.77,
+   "charged": "65"
+  },
+  {
+   "file": "030.wav",
+   "text": "Đây là mảnh ghép thứ tư, và là câu trả lời trực tiếp nhất cho câu hỏi của chúng ta.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.46,
+   "charged": "83"
+  },
+  {
+   "file": "031.wav",
+   "text": "Nước Đức hồi phục nhanh, vì có người cho nó vay để hồi phục.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 3.61,
+   "charged": "60"
+  },
+  {
+   "file": "032.wav",
+   "text": "Có vốn trong tay, giới công nghiệp Đức làm một cuộc đại tu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.24,
+   "charged": "59"
+  },
+  {
+   "file": "033.wav",
+   "text": "Người Đức gọi đó là hợp lý hóa: máy móc mới, dây chuyền kiểu Mỹ, và những cuộc sáp nhập khổng lồ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.48,
+   "charged": "97"
+  },
+  {
+   "file": "034.wav",
+   "text": "Năm 1925, các hãng hóa chất lớn, trong đó có BASF, Bayer, Hoechst và Agfa, nhập lại thành I G Farben, công ty có doanh thu lớn nhất nước Đức.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 10.04,
+   "charged": "141"
+  },
+  {
+   "file": "035.wav",
+   "text": "Một năm sau, Liên hiệp Thép ra đời, nắm khoảng một nửa sản lượng sắt thép cả nước, với hai trăm năm mươi nghìn người làm việc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.75,
+   "charged": "126"
+  },
+  {
+   "file": "036.wav",
+   "text": "Siemens và A E G giành lại chỗ đứng trên thị trường thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.64,
+   "charged": "61"
+  },
+  {
+   "file": "037.wav",
+   "text": "Các con số đi lên cùng lúc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.98,
+   "charged": "27"
+  },
+  {
+   "file": "038.wav",
+   "text": "Năm 1926, xuất khẩu vượt mức trước chiến tranh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.09,
+   "charged": "47"
+  },
+  {
+   "file": "039.wav",
+   "text": "Năm 1927, theo Bảo tàng Lịch sử Đức, sản lượng công nghiệp trở lại mức năm 1913.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.13,
+   "charged": "80"
+  },
+  {
+   "file": "040.wav",
+   "text": "Số xe cơ giới tăng từ một trăm hai mươi lăm nghìn chiếc năm 1922, lên bốn trăm bảy mươi nghìn chiếc năm 1928.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.89,
+   "charged": "109"
+  },
+  {
+   "file": "041.wav",
+   "text": "Riêng năm 1929, hơn ba trăm nghìn căn nhà được xây xong, gấp ba lần năm 1925.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.89,
+   "charged": "77"
+  },
+  {
+   "file": "042.wav",
+   "text": "Người lao động cũng có phần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 1.71,
+   "charged": "28"
+  },
+  {
+   "file": "043.wav",
+   "text": "Tuần làm việc ngắn hơn trước chiến tranh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.24,
+   "charged": "41"
+  },
+  {
+   "file": "044.wav",
+   "text": "Năm 1927, nước Đức lập bảo hiểm thất nghiệp trên toàn quốc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.25,
+   "charged": "59"
+  },
+  {
+   "file": "045.wav",
+   "text": "Berlin trở thành một thủ đô văn hóa của châu Âu, với phim ảnh, kịch nghệ, và một trăm bốn mươi bảy tờ nhật báo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.16,
+   "charged": "111"
+  },
+  {
+   "file": "046.wav",
+   "text": "Trên mặt trận ngoại giao, Stresemann, nay là ngoại trưởng, ký hiệp ước Locarno năm 1925 với các cựu thù.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.3,
+   "charged": "104"
+  },
+  {
+   "file": "047.wav",
+   "text": "Năm 1926, Đức vào Hội Quốc Liên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.59,
+   "charged": "32"
+  },
+  {
+   "file": "048.wav",
+   "text": "Cuối năm ấy, ông và người đồng cấp Pháp Aristide Briand cùng nhận giải Nobel Hòa bình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.73,
+   "charged": "86"
+  },
+  {
+   "file": "049.wav",
+   "text": "Nhưng dưới lớp sơn mới, có những vết nứt.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 2.42,
+   "charged": "41"
+  },
+  {
+   "file": "050.wav",
+   "text": "Ngay trong thời hoàng kim, trung bình một triệu bốn trăm nghìn người vẫn không có việc làm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.88,
+   "charged": "91"
+  },
+  {
+   "file": "051.wav",
+   "text": "Nông dân lao đao vì giá nông sản giảm từ năm 1927.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.32,
+   "charged": "50"
+  },
+  {
+   "file": "052.wav",
+   "text": "Và trong hai mươi lăm tỷ mark nợ nước ngoài, có tới mười hai tỷ là nợ ngắn hạn, loại nợ mà chủ nợ có thể đòi lại rất nhanh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 7.27,
+   "charged": "123"
+  },
+  {
+   "file": "053.wav",
+   "text": "Tương truyền, chính Stresemann đã cảnh báo điều này.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.87,
+   "charged": "52"
+  },
+  {
+   "file": "054.wav",
+   "text": "\"Nền kinh tế chỉ phồn thịnh ở bề mặt.\"",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.78,
+   "duration": 2.39,
+   "charged": "38"
+  },
+  {
+   "file": "055.wav",
+   "text": "\"Nước Đức thật ra đang nhảy múa trên miệng núi lửa.\"",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.76,
+   "duration": 2.84,
+   "charged": "52"
+  },
+  {
+   "file": "056.wav",
+   "text": "Ngày mùng ba tháng Mười năm 1929, Stresemann qua đời ở tuổi năm mươi mốt.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 6.37,
+   "charged": "73"
+  },
+  {
+   "file": "057.wav",
+   "text": "Ba tuần sau... Phố Wall sụp đổ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.78,
+   "duration": 2.3,
+   "charged": "31"
+  },
+  {
+   "file": "058.wav",
+   "text": "Thật ra, tiền đã bắt đầu cạn từ trước đó.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.56,
+   "charged": "41"
+  },
+  {
+   "file": "059.wav",
+   "text": "Nghiên cứu của nhà sử học kinh tế Albrecht Ritschl cho thấy, ngay từ mùa xuân năm 1929, niềm tin vào nước Đức đã lung lay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 8.16,
+   "charged": "122"
+  },
+  {
+   "file": "060.wav",
+   "text": "Tính cả năm, dòng vốn dài hạn ròng chảy vào Đức giảm khoảng ba phần tư.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.3,
+   "charged": "71"
+  },
+  {
+   "file": "061.wav",
+   "text": "Cú sập ở New York đóng nốt cánh cửa còn lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 2.61,
+   "charged": "44"
+  },
+  {
+   "file": "062.wav",
+   "text": "Vòng tròn đô la đứt, và nước Đức rơi nhanh hơn hầu hết các nước khác.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 4.11,
+   "charged": "69"
+  },
+  {
+   "file": "063.wav",
+   "text": "Xuất khẩu rơi từ mười ba tỷ rưỡi, xuống còn năm phẩy bảy tỷ mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.7,
+   "charged": "65"
+  },
+  {
+   "file": "064.wav",
+   "text": "Sản lượng công nghiệp mất khoảng bốn mươi phần trăm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.65,
+   "charged": "52"
+  },
+  {
+   "file": "065.wav",
+   "text": "Mùa hè năm 1931, ngân hàng Danat, một trong những ngân hàng lớn nhất nước, sụp đổ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.61,
+   "charged": "82"
+  },
+  {
+   "file": "066.wav",
+   "text": "Thủ tướng Heinrich Brüning chọn thắt lưng buộc bụng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.14,
+   "charged": "52"
+  },
+  {
+   "file": "067.wav",
+   "text": "Tăng thuế, giảm lương, giảm trợ cấp, bằng những sắc lệnh khẩn cấp do tổng thống ký.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.88,
+   "charged": "83"
+  },
+  {
+   "file": "068.wav",
+   "text": "Ký ức năm 1923 còn quá gần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.05,
+   "charged": "27"
+  },
+  {
+   "file": "069.wav",
+   "text": "Với nhiều người, in tiền để cứu kinh tế là chuyện không dám nghĩ tới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.03,
+   "charged": "69"
+  },
+  {
+   "file": "070.wav",
+   "text": "Tháng Chín năm 1929, nước Đức có một triệu ba trăm nghìn người thất nghiệp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.79,
+   "charged": "75"
+  },
+  {
+   "file": "071.wav",
+   "text": "Đầu năm 1933, con số là hơn sáu triệu!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.78,
+   "duration": 3.75,
+   "charged": "38"
+  },
+  {
+   "file": "072.wav",
+   "text": "Năm 1928, khi kinh tế còn tốt, đảng Quốc xã của Adolf Hitler chỉ được chưa tới ba phần trăm số phiếu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.43,
+   "charged": "101"
+  },
+  {
+   "file": "073.wav",
+   "text": "Tháng Bảy năm 1932, họ được hơn ba mươi bảy phần trăm, và trở thành đảng lớn nhất Quốc hội.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 6.15,
+   "charged": "91"
+  },
+  {
+   "file": "074.wav",
+   "text": "Có một điều trớ trêu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 1.51,
+   "charged": "21"
+  },
+  {
+   "file": "075.wav",
+   "text": "Cũng mùa hè năm 1932 đó, tại Lausanne, các nước chủ nợ đồng ý gần như xóa bỏ tiền bồi thường.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.73,
+   "charged": "93"
+  },
+  {
+   "file": "076.wav",
+   "text": "Gánh nặng mà Hitler dùng để kích động đám đông, thực tế đã được cất đi trước khi ông ta lên nắm quyền.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 5.84,
+   "charged": "102"
+  },
+  {
+   "file": "077.wav",
+   "text": "Nhưng đến lúc ấy, chẳng còn mấy ai để ý.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.78,
+   "duration": 2.53,
+   "charged": "40"
+  },
+  {
+   "file": "078.wav",
+   "text": "Ngày ba mươi tháng Một năm 1933, Hitler trở thành thủ tướng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 4.56,
+   "charged": "60"
+  },
+  {
+   "file": "079.wav",
+   "text": "Chỉ năm năm sau, nạn thất nghiệp gần như biến mất khỏi các bản thống kê.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.4,
+   "charged": "72"
+  },
+  {
+   "file": "080.wav",
+   "text": "Tổng sản lượng tăng khoảng tám mươi phần trăm so với đáy năm 1932.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.73,
+   "charged": "66"
+  },
+  {
+   "file": "081.wav",
+   "text": "Bộ máy tuyên truyền gọi đó là phép màu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.36,
+   "charged": "39"
+  },
+  {
+   "file": "082.wav",
+   "text": "Cho đến hôm nay, vẫn có người tin như vậy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.5,
+   "charged": "42"
+  },
+  {
+   "file": "083.wav",
+   "text": "Chúng ta hãy mở nắp máy ra xem.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 2.36,
+   "charged": "31"
+  },
+  {
+   "file": "084.wav",
+   "text": "Thứ nhất, kinh tế đã chạm đáy từ năm 1932, trước khi chính quyền mới kịp làm gì.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.9,
+   "charged": "80"
+  },
+  {
+   "file": "085.wav",
+   "text": "Họ thừa hưởng một nền kinh tế đang có rất nhiều nhà máy trống, và thợ giỏi chờ việc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.84,
+   "charged": "84"
+  },
+  {
+   "file": "086.wav",
+   "text": "Thứ hai, những con đường cao tốc nổi tiếng đóng góp ít hơn nhiều so với phim ảnh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.89,
+   "charged": "81"
+  },
+  {
+   "file": "087.wav",
+   "text": "Các nhà nghiên cứu ở Đại học Groningen gọi vai trò của chúng trong giai đoạn đầu là một huyền thoại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.64,
+   "charged": "100"
+  },
+  {
+   "file": "088.wav",
+   "text": "Động cơ chính nằm ở chỗ khác: vũ khí.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 2.52,
+   "charged": "37"
+  },
+  {
+   "file": "089.wav",
+   "text": "Để giấu chi tiêu quân sự, Hjalmar Schacht, chính là người từng cứu đồng mark, dựng lên một công ty gần như chỉ có trên giấy, tên tắt là Mê-phô.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 8.21,
+   "charged": "143"
+  },
+  {
+   "file": "090.wav",
+   "text": "Nhà máy vũ khí nhận hối phiếu Mê-phô thay cho tiền mặt.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.95,
+   "charged": "55"
+  },
+  {
+   "file": "091.wav",
+   "text": "Khoản chi không hiện ra trong ngân sách.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.25,
+   "charged": "40"
+  },
+  {
+   "file": "092.wav",
+   "text": "Đến năm 1938, lượng hối phiếu này lên tới khoảng mười hai tỷ mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 5.11,
+   "charged": "66"
+  },
+  {
+   "file": "093.wav",
+   "text": "Theo ước tính của nhóm nghiên cứu Groningen, năm 1936, có từ bốn đến năm triệu việc làm phụ thuộc trực tiếp hoặc gián tiếp vào chi tiêu quân sự.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 9.3,
+   "charged": "144"
+  },
+  {
+   "file": "094.wav",
+   "text": "Thứ ba, hãy hỏi: ai đã biến mất khỏi bảng thống kê?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 3.07,
+   "charged": "51"
+  },
+  {
+   "file": "095.wav",
+   "text": "Người Do Thái bị đuổi việc, không được tính là thất nghiệp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 3.86,
+   "charged": "59"
+  },
+  {
+   "file": "096.wav",
+   "text": "Nhiều phụ nữ bị đẩy về nhà, cũng không.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 2.4,
+   "charged": "39"
+  },
+  {
+   "file": "097.wav",
+   "text": "Thanh niên trong trại lao động, và những người bị giam trong trại tập trung, cũng không.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 4.89,
+   "charged": "88"
+  },
+  {
+   "file": "098.wav",
+   "text": "Năm 1933, ở Đức có khoảng một trăm nghìn cơ sở kinh doanh của người Do Thái.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 5.85,
+   "charged": "76"
+  },
+  {
+   "file": "099.wav",
+   "text": "Đến năm 1938, hai phần ba đã phải đóng cửa hoặc bị bán lại, nhiều nơi chỉ được trả hai mươi đến ba mươi phần trăm giá trị.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 8.43,
+   "charged": "122"
+  },
+  {
+   "file": "100.wav",
+   "text": "Sau cuộc bạo loạn tháng Mười Một năm 1938, chính các nạn nhân còn bị phạt một tỷ mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.78,
+   "duration": 6.34,
+   "charged": "86"
+  },
+  {
+   "file": "101.wav",
+   "text": "Còn người lao động bình thường thì có việc làm, nhưng làm nhiều giờ hơn, lương bị kìm lại, và công đoàn độc lập bị giải tán.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 7.24,
+   "charged": "124"
+  },
+  {
+   "file": "102.wav",
+   "text": "Cỗ máy ấy nuốt nguyên liệu và ngoại tệ, nhanh hơn mức nước Đức kiếm được.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.45,
+   "charged": "73"
+  },
+  {
+   "file": "103.wav",
+   "text": "Đầu năm 1939, giữa lúc bất đồng về chi tiêu, chính Schacht bị Hitler cách chức.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.5,
+   "charged": "79"
+  },
+  {
+   "file": "104.wav",
+   "text": "Một nền kinh tế dựng trên vũ khí và nợ giấu kín, sớm muộn phải chọn: dừng lại, hoặc đi cướp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 5.68,
+   "charged": "92"
+  },
+  {
+   "file": "105.wav",
+   "text": "Ngày mùng một tháng Chín năm 1939, quân Đức tràn vào Ba Lan.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 4.24,
+   "charged": "60"
+  },
+  {
+   "file": "106.wav",
+   "text": "Nước Đức đã chọn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.74,
+   "duration": 1.76,
+   "charged": "17"
+  },
+  {
+   "file": "107.wav",
+   "text": "Vậy vì sao nước Đức hồi phục nhanh đến thế sau Thế chiến thứ nhất?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 3.47,
+   "charged": "66"
+  },
+  {
+   "file": "108.wav",
+   "text": "Vì nhà máy và tay nghề của họ gần như còn nguyên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.02,
+   "charged": "49"
+  },
+  {
+   "file": "109.wav",
+   "text": "Vì lạm phát đã xóa nợ trong nước, trên lưng người gửi tiết kiệm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.78,
+   "charged": "64"
+  },
+  {
+   "file": "110.wav",
+   "text": "Vì đồng Rentenmark mang lại một đồng tiền đáng tin.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.09,
+   "charged": "51"
+  },
+  {
+   "file": "111.wav",
+   "text": "Và vì đô la Mỹ bơm vào đúng lúc, nhiều hơn cả số tiền bồi thường phải trả ra.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.35,
+   "charged": "77"
+  },
+  {
+   "file": "112.wav",
+   "text": "Ba mảnh đầu làm cho sự hồi phục có thể xảy ra.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.65,
+   "charged": "46"
+  },
+  {
+   "file": "113.wav",
+   "text": "Mảnh thứ tư làm cho nó thần tốc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 2.28,
+   "charged": "32"
+  },
+  {
+   "file": "114.wav",
+   "text": "Cũng chính mảnh ấy làm cho nó mong manh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 2.48,
+   "charged": "40"
+  },
+  {
+   "file": "115.wav",
+   "text": "Một nền kinh tế có thể đứng dậy rất nhanh bằng tiền đi vay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 3.57,
+   "charged": "59"
+  },
+  {
+   "file": "116.wav",
+   "text": "Nhưng nó chỉ đứng vững khi người dân tin rằng hệ thống ấy công bằng với họ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 4.72,
+   "charged": "75"
+  },
+  {
+   "file": "117.wav",
+   "text": "Nước Đức thời Weimar có được điều thứ nhất, và chưa kịp có điều thứ hai.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.8,
+   "duration": 4.02,
+   "charged": "72"
+  },
+  {
+   "file": "118.wav",
+   "text": "Ngày mùng ba tháng Mười năm 2010, nước Đức chuyển đi khoản thanh toán cuối cùng cho những trái phiếu gắn với tiền bồi thường Thế chiến thứ nhất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 7.76,
+   "charged": "144"
+  },
+  {
+   "file": "119.wav",
+   "text": "Khoảng chín mươi tư triệu đô la.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.87,
+   "charged": "32"
+  },
+  {
+   "file": "120.wav",
+   "text": "Chín mươi hai năm sau khi tiếng súng im trên mặt trận phía Tây, tờ hóa đơn cuối cùng mới được khép lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.78,
+   "duration": 5.24,
+   "charged": "103"
+  },
+  {
+   "file": "121.wav",
+   "text": "Còn theo bạn, nếu dòng vốn Mỹ không dừng lại vào năm 1929, lịch sử châu Âu có rẽ sang hướng khác không?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.13,
+   "charged": "103"
+  },
+  {
+   "file": "122.wav",
+   "text": "Hãy để lại ý kiến ở phần bình luận.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.37,
+   "charged": "35"
+  },
+  {
+   "file": "123.wav",
+   "text": "Cảm ơn bạn đã theo dõi, và hẹn gặp lại trong câu chuyện lịch sử tiếp theo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.25,
+   "charged": "74"
+  }
+ ]
+}
