@@ -1,0 +1,573 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Ngày mùng một tháng Mười năm 1964, tàu Shinkansen lăn bánh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.93,
+   "charged": "59"
+  },
+  {
+   "file": "002.wav",
+   "text": "Từ Tokyo đến Osaka, chỉ còn bốn tiếng đồng hồ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.74,
+   "charged": "46"
+  },
+  {
+   "file": "003.wav",
+   "text": "Chi phí đội lên gần gấp đôi dự toán, nhưng suốt năm mươi năm đầu, không một hành khách nào thiệt mạng vì tai nạn tàu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.68,
+   "charged": "117"
+  },
+  {
+   "file": "004.wav",
+   "text": "Chín ngày sau, ngọn lửa Olympic bùng cháy trên bầu trời Tokyo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.74,
+   "charged": "62"
+  },
+  {
+   "file": "005.wav",
+   "text": "Mười chín năm trước, thành phố này còn là một bãi tro.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.04,
+   "charged": "54"
+  },
+  {
+   "file": "006.wav",
+   "text": "Năm 1950, cả nước Nhật chỉ làm ra chưa tới một nghìn sáu trăm chiếc xe con.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.29,
+   "charged": "75"
+  },
+  {
+   "file": "007.wav",
+   "text": "Ba mươi năm sau, con số ấy là bảy triệu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.34,
+   "charged": "40"
+  },
+  {
+   "file": "008.wav",
+   "text": "Năm 1980, lần đầu tiên, Nhật vượt Mỹ để trở thành nước sản xuất ô tô lớn nhất thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.57,
+   "charged": "87"
+  },
+  {
+   "file": "009.wav",
+   "text": "Còn ngôi vị nền kinh tế lớn thứ hai trong thế giới tư bản, họ đã giành được từ năm 1968.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.11,
+   "charged": "88"
+  },
+  {
+   "file": "010.wav",
+   "text": "Hai năm sau nữa, triển lãm thế giới mở cửa ở Osaka, đón hơn sáu mươi tư triệu lượt khách.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.08,
+   "charged": "89"
+  },
+  {
+   "file": "011.wav",
+   "text": "Người ta xếp hàng nhiều giờ, chỉ để nhìn một hòn đá mang về từ Mặt Trăng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.2,
+   "charged": "73"
+  },
+  {
+   "file": "012.wav",
+   "text": "Hàng chữ Made in Japan, từng bị coi là đồ rẻ tiền, giờ thành lời bảo đảm cho máy ảnh, ti vi và đồng hồ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.94,
+   "charged": "103"
+  },
+  {
+   "file": "013.wav",
+   "text": "Nhưng tăng trưởng thần tốc cũng để lại những vết thương.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.64,
+   "charged": "56"
+  },
+  {
+   "file": "014.wav",
+   "text": "Ở thị trấn Minamata, nhà máy hóa chất Chisso xả thủy ngân ra vịnh biển.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.21,
+   "charged": "71"
+  },
+  {
+   "file": "015.wav",
+   "text": "Căn bệnh lạ được phát hiện từ tháng Năm năm 1956, người bệnh co giật, mất cảm giác, nhiều người chết trong đau đớn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.57,
+   "charged": "115"
+  },
+  {
+   "file": "016.wav",
+   "text": "Vậy mà phải mười hai năm sau, chính phủ mới chính thức thừa nhận nguyên nhân.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.67,
+   "charged": "77"
+  },
+  {
+   "file": "017.wav",
+   "text": "Hơn hai nghìn người được công nhận là nạn nhân, và nhiều người khác phải đấu tranh suốt nhiều thập kỷ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.98,
+   "charged": "102"
+  },
+  {
+   "file": "018.wav",
+   "text": "Chiếc chìa khóa thứ tư: tiết kiệm, đầu tư dài hạn, và ám ảnh về chất lượng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.47,
+   "charged": "75"
+  },
+  {
+   "file": "019.wav",
+   "text": "Tháng Mười năm 1973, chiến tranh lại nổ ra ở Trung Đông.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.86,
+   "charged": "56"
+  },
+  {
+   "file": "020.wav",
+   "text": "Các nước Ả Rập cắt giảm nguồn cung, và giá dầu tăng gấp bốn lần chỉ trong vài tháng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.81,
+   "charged": "84"
+  },
+  {
+   "file": "021.wav",
+   "text": "Với nước Nhật, gần như từng giọt dầu đều phải nhập khẩu, đó là một cú đánh vào tim.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.76,
+   "charged": "83"
+  },
+  {
+   "file": "022.wav",
+   "text": "Các bà nội trợ đổ xô đi mua giấy vệ sinh, vì tin đồn giấy sắp hết.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.72,
+   "charged": "66"
+  },
+  {
+   "file": "023.wav",
+   "text": "Biển hiệu ở khu Ginza tắt đèn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.18,
+   "charged": "30"
+  },
+  {
+   "file": "024.wav",
+   "text": "Tháng Hai năm 1974, giá tiêu dùng tăng gần hai mươi lăm phần trăm so với một năm trước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.11,
+   "charged": "87"
+  },
+  {
+   "file": "025.wav",
+   "text": "Lần đầu tiên sau gần hai mươi năm, kinh tế Nhật tăng trưởng âm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.47,
+   "charged": "63"
+  },
+  {
+   "file": "026.wav",
+   "text": "Nhiều nhà quan sát nước ngoài cho rằng phép màu đã kết thúc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.34,
+   "charged": "60"
+  },
+  {
+   "file": "027.wav",
+   "text": "Nhưng người Nhật đã làm điều họ giỏi nhất: họ mổ xẻ vấn đề đến từng chi tiết.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.27,
+   "charged": "77"
+  },
+  {
+   "file": "028.wav",
+   "text": "Nhà máy thép thu hồi nhiệt thừa để phát điện.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.35,
+   "charged": "45"
+  },
+  {
+   "file": "029.wav",
+   "text": "Nhà sản xuất làm ra tủ lạnh, máy lạnh, bóng đèn ngày càng ít tốn điện.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.95,
+   "charged": "70"
+  },
+  {
+   "file": "030.wav",
+   "text": "Theo cơ quan năng lượng Nhật, hiệu quả sử dụng năng lượng của cả nền kinh tế cải thiện khoảng ba mươi lăm phần trăm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.27,
+   "charged": "116"
+  },
+  {
+   "file": "031.wav",
+   "text": "Và ở bên kia đại dương, người Mỹ xếp hàng dài trước các trạm xăng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.42,
+   "charged": "66"
+  },
+  {
+   "file": "032.wav",
+   "text": "Họ chợt nhận ra, những chiếc xe Nhật nhỏ gọn, từng bị chê cười, lại đi được xa hơn nhiều với cùng một bình xăng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.43,
+   "charged": "112"
+  },
+  {
+   "file": "033.wav",
+   "text": "Cú sốc suýt đánh gục nước Nhật, rốt cuộc lại giúp xe Nhật chiếm lĩnh thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.32,
+   "charged": "78"
+  },
+  {
+   "file": "034.wav",
+   "text": "Câu chuyện của Honda là một ví dụ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.05,
+   "charged": "34"
+  },
+  {
+   "file": "035.wav",
+   "text": "Năm 1970, nước Mỹ ra luật đòi giảm khí thải ô tô xuống còn một phần mười, và các hãng lớn ở Detroit kêu rằng không thể làm nổi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.56,
+   "charged": "127"
+  },
+  {
+   "file": "036.wav",
+   "text": "Tháng Mười Hai năm 1972, động cơ của Honda, một hãng vốn nổi tiếng nhờ xe máy, trở thành động cơ đầu tiên vượt qua bài kiểm tra ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 9.01,
+   "charged": "131"
+  },
+  {
+   "file": "037.wav",
+   "text": "Cái mà người khác coi là rào cản, họ coi là đề bài.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.01,
+   "charged": "51"
+  },
+  {
+   "file": "038.wav",
+   "text": "Thành công quá lớn thì sinh ra kẻ thù.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.36,
+   "charged": "38"
+  },
+  {
+   "file": "039.wav",
+   "text": "Đầu những năm 1980, hàng Nhật tràn ngập nước Mỹ, và thâm hụt thương mại phình to từng năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.36,
+   "charged": "90"
+  },
+  {
+   "file": "040.wav",
+   "text": "Tháng Chín năm 1985, tại khách sạn Plaza ở New York, năm cường quốc thỏa thuận kéo giá đồng đô la xuống.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.48,
+   "charged": "104"
+  },
+  {
+   "file": "041.wav",
+   "text": "Đồng yên tăng vọt.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 1.7,
+   "charged": "18"
+  },
+  {
+   "file": "042.wav",
+   "text": "Từ gần hai trăm bốn mươi yên đổi một đô la, đến cuối năm 1987 chỉ còn khoảng một trăm hai mươi tám yên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.82,
+   "charged": "103"
+  },
+  {
+   "file": "043.wav",
+   "text": "Hàng xuất khẩu Nhật bỗng đắt gần gấp đôi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.37,
+   "charged": "41"
+  },
+  {
+   "file": "044.wav",
+   "text": "Mà cơn giận vẫn chưa nguôi: năm 1987, một nhóm nghị sĩ Mỹ còn đem búa tạ ra đập nát chiếc máy Toshiba ngay trước tòa nhà Quốc hội.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.69,
+   "charged": "130"
+  },
+  {
+   "file": "045.wav",
+   "text": "Để cứu nền kinh tế, ngân hàng trung ương hạ lãi suất xuống còn hai phẩy năm phần trăm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.0,
+   "charged": "86"
+  },
+  {
+   "file": "046.wav",
+   "text": "Nhưng tiền rẻ không chảy hết vào nhà máy, mà chảy vào đất đai và chứng khoán.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.24,
+   "charged": "77"
+  },
+  {
+   "file": "047.wav",
+   "text": "Trong sáu năm, giá đất thương mại ở sáu thành phố lớn tăng gấp bốn lần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.89,
+   "charged": "71"
+  },
+  {
+   "file": "048.wav",
+   "text": "Người ta truyền nhau rằng, riêng khu đất Hoàng cung Tokyo, còn đắt hơn toàn bộ bất động sản của bang California!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 6.21,
+   "charged": "112"
+  },
+  {
+   "file": "049.wav",
+   "text": "Ngày hai mươi chín tháng Mười Hai năm 1989, chỉ số chứng khoán Nikkei chạm đỉnh, gần ba mươi chín nghìn điểm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.53,
+   "charged": "109"
+  },
+  {
+   "file": "050.wav",
+   "text": "Rồi bong bóng vỡ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 1.82,
+   "charged": "17"
+  },
+  {
+   "file": "051.wav",
+   "text": "Đến tháng Ba năm 2009, chỉ số ấy chỉ còn hơn bảy nghìn điểm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.22,
+   "charged": "60"
+  },
+  {
+   "file": "052.wav",
+   "text": "Phải mất ba mươi tư năm, đến tháng Hai năm 2024, nó mới trở lại đỉnh cũ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.11,
+   "charged": "72"
+  },
+  {
+   "file": "053.wav",
+   "text": "Tháng Mười Một năm 1997, chỉ trong một tháng, bốn tổ chức tài chính lần lượt gục ngã.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.89,
+   "charged": "85"
+  },
+  {
+   "file": "054.wav",
+   "text": "Trong đó có Yamaichi, một trong bốn công ty chứng khoán lớn nhất nước, với lịch sử đúng một trăm năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.79,
+   "charged": "101"
+  },
+  {
+   "file": "055.wav",
+   "text": "Trước ống kính, vị chủ tịch bật khóc: lỗi là ở chúng tôi, nhân viên không có lỗi gì cả.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.11,
+   "charged": "87"
+  },
+  {
+   "file": "056.wav",
+   "text": "Giấc mơ việc làm trọn đời, với nhiều người, kết thúc vào ngày hôm đó.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.23,
+   "charged": "69"
+  },
+  {
+   "file": "057.wav",
+   "text": "Các ngân hàng ngập trong nợ xấu, nhưng nhiều năm liền không ai dám nói ra.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.14,
+   "charged": "74"
+  },
+  {
+   "file": "058.wav",
+   "text": "Một thế hệ thanh niên ra trường đúng lúc doanh nghiệp ngừng tuyển dụng, và nhiều người không bao giờ có được việc làm ổn định.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.64,
+   "charged": "126"
+  },
+  {
+   "file": "059.wav",
+   "text": "Lương gần như đứng yên suốt nhiều năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.11,
+   "charged": "38"
+  },
+  {
+   "file": "060.wav",
+   "text": "Hãy so sánh hai giai đoạn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.12,
+   "charged": "26"
+  },
+  {
+   "file": "061.wav",
+   "text": "Từ 1946 đến 1973, thu nhập bình quân đầu người tăng hơn bảy phần trăm mỗi năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.38,
+   "charged": "78"
+  },
+  {
+   "file": "062.wav",
+   "text": "Từ 1990 đến 2023, chỉ còn không phẩy tám phần trăm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.17,
+   "charged": "51"
+  },
+  {
+   "file": "063.wav",
+   "text": "Vậy nên câu trả lời thẳng thắn là: không, nước Nhật không phải lúc nào cũng mạnh lên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.07,
+   "charged": "85"
+  },
+  {
+   "file": "064.wav",
+   "text": "Dù vậy, ngay trong những năm ảm đạm nhất, các phòng thí nghiệm vẫn sáng đèn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.16,
+   "charged": "76"
+  },
+  {
+   "file": "065.wav",
+   "text": "Cũng năm 1997, Toyota tung ra chiếc Prius, mẫu xe lai xăng điện sản xuất hàng loạt đầu tiên trên thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.43,
+   "charged": "106"
+  },
+  {
+   "file": "066.wav",
+   "text": "Doanh nghiệp Nhật lặng lẽ trả nợ, cắt giảm chi phí, và chuyển nhà máy ra khắp châu Á, trong đó có Việt Nam.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.07,
+   "charged": "107"
+  },
+  {
+   "file": "067.wav",
+   "text": "Họ không còn lớn nhanh, nhưng cũng không gục ngã.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.94,
+   "charged": "49"
+  },
+  {
+   "file": "068.wav",
+   "text": "Năm giờ bốn mươi sáu phút sáng, ngày mười bảy tháng Một năm 1995.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.97,
+   "charged": "65"
+  },
+  {
+   "file": "069.wav",
+   "text": "Chỉ khoảng hai mươi giây rung lắc, thành phố cảng Kobe đổ sập.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.44,
+   "charged": "62"
+  },
+  {
+   "file": "070.wav",
+   "text": "Hơn sáu nghìn bốn trăm người thiệt mạng, và đoạn đường cao tốc trên cao đổ nghiêng, thành hình ảnh ám ảnh cả nước Nhật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.01,
+   "charged": "119"
+  },
+  {
+   "file": "071.wav",
+   "text": "Trong ba tháng, khoảng một triệu hai trăm nghìn tình nguyện viên đổ về giúp đỡ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.39,
+   "charged": "79"
+  }
+ ]
+}
