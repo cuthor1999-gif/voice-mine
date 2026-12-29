@@ -1,0 +1,125 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Berlin, tháng Mười Một năm 1923.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.28,
+   "charged": "32"
+  },
+  {
+   "file": "002.wav",
+   "text": "Một ổ bánh mì có giá... hai trăm lẻ một tỷ mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.85,
+   "duration": 2.71,
+   "charged": "48"
+  },
+  {
+   "file": "003.wav",
+   "text": "Năm năm trước đó, khi tiếng súng của Thế chiến thứ nhất vừa dứt, toàn bộ khoản nợ của nhà nước Đức là khoảng một trăm năm mươi tỷ mark.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.95,
+   "duration": 6.93,
+   "charged": "135"
+  },
+  {
+   "file": "004.wav",
+   "text": "Nghĩa là đến mùa đông năm ấy, món nợ của cả một cuộc đại chiến... không còn mua nổi một ổ bánh mì!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.85,
+   "duration": 5.68,
+   "charged": "98"
+  },
+  {
+   "file": "005.wav",
+   "text": "Người canh giữ đồng Rentenmark là chủ ngân hàng Hjalmar Schacht. Còn thủ tướng khi ấy là Gustav Stresemann.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.92,
+   "duration": 6.0,
+   "charged": "107"
+  },
+  {
+   "file": "006.wav",
+   "text": "Berlin, tháng Mười Một năm 1923.",
+   "voice": "vi-hn-anh-khoi",
+   "speed": 0.9,
+   "duration": 2.92,
+   "charged": "32"
+  },
+  {
+   "file": "007.wav",
+   "text": "Một ổ bánh mì có giá... hai trăm lẻ một tỷ mark.",
+   "voice": "vi-hn-anh-khoi",
+   "speed": 0.85,
+   "duration": 2.98,
+   "charged": "48"
+  },
+  {
+   "file": "008.wav",
+   "text": "Năm năm trước đó, khi tiếng súng của Thế chiến thứ nhất vừa dứt, toàn bộ khoản nợ của nhà nước Đức là khoảng một trăm năm mươi tỷ mark.",
+   "voice": "vi-hn-anh-khoi",
+   "speed": 0.95,
+   "duration": 7.31,
+   "charged": "135"
+  },
+  {
+   "file": "009.wav",
+   "text": "Nghĩa là đến mùa đông năm ấy, món nợ của cả một cuộc đại chiến... không còn mua nổi một ổ bánh mì!",
+   "voice": "vi-hn-anh-khoi",
+   "speed": 0.85,
+   "duration": 6.17,
+   "charged": "98"
+  },
+  {
+   "file": "010.wav",
+   "text": "Người canh giữ đồng Rentenmark là chủ ngân hàng Hjalmar Schacht. Còn thủ tướng khi ấy là Gustav Stresemann.",
+   "voice": "vi-hn-anh-khoi",
+   "speed": 0.92,
+   "duration": 6.91,
+   "charged": "107"
+  },
+  {
+   "file": "011.wav",
+   "text": "Berlin, tháng Mười Một năm 1923.",
+   "voice": "vi-hn-manh-dung",
+   "speed": 0.9,
+   "duration": 3.48,
+   "charged": "32"
+  },
+  {
+   "file": "012.wav",
+   "text": "Một ổ bánh mì có giá... hai trăm lẻ một tỷ mark.",
+   "voice": "vi-hn-manh-dung",
+   "speed": 0.85,
+   "duration": 2.71,
+   "charged": "48"
+  },
+  {
+   "file": "013.wav",
+   "text": "Năm năm trước đó, khi tiếng súng của Thế chiến thứ nhất vừa dứt, toàn bộ khoản nợ của nhà nước Đức là khoảng một trăm năm mươi tỷ mark.",
+   "voice": "vi-hn-manh-dung",
+   "speed": 0.95,
+   "duration": 7.17,
+   "charged": "135"
+  },
+  {
+   "file": "014.wav",
+   "text": "Nghĩa là đến mùa đông năm ấy, món nợ của cả một cuộc đại chiến... không còn mua nổi một ổ bánh mì!",
+   "voice": "vi-hn-manh-dung",
+   "speed": 0.85,
+   "duration": 5.69,
+   "charged": "98"
+  },
+  {
+   "file": "015.wav",
+   "text": "Người canh giữ đồng Rentenmark là chủ ngân hàng Hjalmar Schacht. Còn thủ tướng khi ấy là Gustav Stresemann.",
+   "voice": "vi-hn-manh-dung",
+   "speed": 0.92,
+   "duration": 6.21,
+   "charged": "107"
+  }
+ ]
+}
