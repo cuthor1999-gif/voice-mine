@@ -1,0 +1,573 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Từ năm 1947, mọi trẻ em Nhật được học bắt buộc chín năm, thay vì sáu năm như trước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.82,
+   "charged": "83"
+  },
+  {
+   "file": "002.wav",
+   "text": "Nhiều lớp phải học ngoài trời vì trường đã cháy, nhưng họ vẫn học.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.8,
+   "charged": "66"
+  },
+  {
+   "file": "003.wav",
+   "text": "Các tập đoàn gia đình khổng lồ, gọi là zaibatsu, cũng bị nhắm tới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.77,
+   "charged": "66"
+  },
+  {
+   "file": "004.wav",
+   "text": "Ban đầu Mỹ định chia nhỏ ba trăm hai mươi lăm công ty.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.93,
+   "charged": "54"
+  },
+  {
+   "file": "005.wav",
+   "text": "Cuối cùng chỉ mười một công ty lớn nhất bị giải thể, vì lúc này Chiến tranh Lạnh đã bắt đầu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.4,
+   "charged": "92"
+  },
+  {
+   "file": "006.wav",
+   "text": "Washington đổi ý.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 1.86,
+   "charged": "17"
+  },
+  {
+   "file": "007.wav",
+   "text": "Họ không còn muốn một nước Nhật yếu, mà cần một đồng minh đủ mạnh ngay sát Liên Xô và Trung Quốc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.52,
+   "charged": "97"
+  },
+  {
+   "file": "008.wav",
+   "text": "Tính đến năm 1951, viện trợ Mỹ dành cho Nhật lên tới khoảng một phẩy chín tỷ đô la.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.28,
+   "charged": "83"
+  },
+  {
+   "file": "009.wav",
+   "text": "Đi kèm viện trợ là một liều thuốc đắng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.43,
+   "charged": "39"
+  },
+  {
+   "file": "010.wav",
+   "text": "Năm 1949, chủ ngân hàng Joseph Dodge từ Detroit bay sang, buộc chính phủ Nhật ngừng in tiền và cân bằng ngân sách.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.94,
+   "charged": "114"
+  },
+  {
+   "file": "011.wav",
+   "text": "Tỷ giá được chốt cứng: ba trăm sáu mươi yên đổi một đô la.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.38,
+   "charged": "58"
+  },
+  {
+   "file": "012.wav",
+   "text": "Lạm phát dừng lại, nhưng doanh nghiệp cũng ngã gục hàng loạt.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.19,
+   "charged": "61"
+  },
+  {
+   "file": "013.wav",
+   "text": "Chiếc chìa khóa thứ ba, là cải cách tận gốc khi chạm đáy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.23,
+   "charged": "57"
+  },
+  {
+   "file": "014.wav",
+   "text": "Có bàn tay của Mỹ, nhưng cũng có một nền tảng sẵn có: những người thợ, kỹ sư và công chức biết việc vẫn còn đó.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.26,
+   "charged": "111"
+  },
+  {
+   "file": "015.wav",
+   "text": "Mùa xuân năm 1950, một hãng xe tải nhỏ ở tỉnh Aichi đứng bên bờ phá sản.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.43,
+   "charged": "72"
+  },
+  {
+   "file": "016.wav",
+   "text": "Công nhân đình công vì hơn hai nghìn người sắp mất việc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.24,
+   "charged": "56"
+  },
+  {
+   "file": "017.wav",
+   "text": "Ngày mùng năm tháng Sáu, nhà sáng lập Kiichiro Toyoda cúi đầu nhận trách nhiệm, rồi từ chức.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.44,
+   "charged": "92"
+  },
+  {
+   "file": "018.wav",
+   "text": "Tên của hãng xe ấy là Toyota.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.06,
+   "charged": "29"
+  },
+  {
+   "file": "019.wav",
+   "text": "Đúng hai mươi ngày sau, chiến tranh Triều Tiên bùng nổ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.23,
+   "charged": "55"
+  },
+  {
+   "file": "020.wav",
+   "text": "Quân đội Mỹ cần xe tải, chăn màn, dây thép, bao cát, và cần gấp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.64,
+   "charged": "64"
+  },
+  {
+   "file": "021.wav",
+   "text": "Nơi gần nhất có thể sản xuất, chính là Nhật Bản.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.69,
+   "charged": "48"
+  },
+  {
+   "file": "022.wav",
+   "text": "Chỉ trong những tháng đầu, Mỹ đặt Toyota hơn năm nghìn chiếc xe.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.62,
+   "charged": "64"
+  },
+  {
+   "file": "023.wav",
+   "text": "Hãng xe sắp chết, sống lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 1.9,
+   "charged": "27"
+  },
+  {
+   "file": "024.wav",
+   "text": "Đến năm 1952, các đơn hàng quân sự ấy tương đương khoảng ba mươi lăm phần trăm kim ngạch xuất khẩu của Nhật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.3,
+   "charged": "108"
+  },
+  {
+   "file": "025.wav",
+   "text": "Thủ tướng Yoshida Shigeru được cho là đã gọi đó là món quà của trời.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.95,
+   "charged": "68"
+  },
+  {
+   "file": "026.wav",
+   "text": "Nhưng với người Triều Tiên, đó là một thảm kịch với hàng triệu người chết.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.93,
+   "charged": "74"
+  },
+  {
+   "file": "027.wav",
+   "text": "Ông còn để lại một lựa chọn có ảnh hưởng suốt nhiều thập kỷ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.24,
+   "charged": "60"
+  },
+  {
+   "file": "028.wav",
+   "text": "Nước Nhật dựa vào chiếc ô an ninh của Mỹ, giữ quân đội ở mức nhỏ, và dồn sức làm kinh tế.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.05,
+   "charged": "89"
+  },
+  {
+   "file": "029.wav",
+   "text": "Trong phần lớn thời kỳ sau đó, chi tiêu quốc phòng của Nhật chỉ quanh mức một phần trăm quy mô nền kinh tế.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.07,
+   "charged": "107"
+  },
+  {
+   "file": "030.wav",
+   "text": "Tiền bạc và những bộ óc giỏi nhất, vì thế, đổ vào nhà máy thay vì vào vũ khí.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.39,
+   "charged": "77"
+  },
+  {
+   "file": "031.wav",
+   "text": "Điều đáng nói là người Nhật đã làm gì với số tiền ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.98,
+   "charged": "53"
+  },
+  {
+   "file": "032.wav",
+   "text": "Họ không tiêu hết, mà đổ vào lò cao mới, máy móc mới và công nghệ mua từ nước ngoài.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.69,
+   "charged": "84"
+  },
+  {
+   "file": "033.wav",
+   "text": "Chính phủ, qua bộ Công nghiệp và Thương mại, ưu tiên vốn và ngoại tệ cho thép, điện, than và đóng tàu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.01,
+   "charged": "102"
+  },
+  {
+   "file": "034.wav",
+   "text": "Cũng mùa hè năm 1950, một nhà thống kê người Mỹ đến Tokyo giảng bài.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.88,
+   "charged": "68"
+  },
+  {
+   "file": "035.wav",
+   "text": "Tên ông là Edwards Deming, và ở quê nhà gần như chẳng ai biết đến ông.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.03,
+   "charged": "70"
+  },
+  {
+   "file": "036.wav",
+   "text": "Ông nói với giới lãnh đạo công nghiệp Nhật rằng, chất lượng không nằm ở khâu kiểm tra cuối cùng, mà nằm trong từng bước của quy trình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.09,
+   "charged": "134"
+  },
+  {
+   "file": "037.wav",
+   "text": "Người Nhật nghe kỹ đến mức, ngay năm sau, họ lập ra một giải thưởng mang tên ông.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.65,
+   "charged": "81"
+  },
+  {
+   "file": "038.wav",
+   "text": "Cùng mùa hè ấy, một kỹ sư trẻ của Toyota, tên Toyoda Eiji, sang Mỹ thăm nhà máy Ford.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.83,
+   "charged": "85"
+  },
+  {
+   "file": "039.wav",
+   "text": "Mỗi ngày, Ford làm ra tám nghìn chiếc xe, còn Toyota làm được bốn mươi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.17,
+   "charged": "71"
+  },
+  {
+   "file": "040.wav",
+   "text": "Gấp hai trăm lần!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 1.34,
+   "charged": "17"
+  },
+  {
+   "file": "041.wav",
+   "text": "Biết không thể thắng bằng quy mô, Toyota chọn một lối đi khác.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.47,
+   "charged": "62"
+  },
+  {
+   "file": "042.wav",
+   "text": "Họ chỉ sản xuất đúng thứ cần, đúng lúc cần, đúng số lượng cần, và cho phép bất cứ công nhân nào cũng được dừng dây chuyền khi thấy lỗi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.55,
+   "charged": "135"
+  },
+  {
+   "file": "043.wav",
+   "text": "Nhiều thập kỷ sau, đến lượt các hãng xe Mỹ bay sang Nhật để học cách làm ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.19,
+   "charged": "76"
+  },
+  {
+   "file": "044.wav",
+   "text": "Trong các nhà máy, công nhân họp thành nhóm nhỏ để tìm lỗi và sửa lỗi mỗi ngày.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.54,
+   "charged": "79"
+  },
+  {
+   "file": "045.wav",
+   "text": "Họ gọi đó là kaizen, tức là cải tiến không ngừng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.88,
+   "charged": "49"
+  },
+  {
+   "file": "046.wav",
+   "text": "Mỗi lần chỉ tốt hơn một chút, nhưng không bao giờ dừng lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.51,
+   "charged": "59"
+  },
+  {
+   "file": "047.wav",
+   "text": "Trong một cửa hàng bách hóa còn loang lổ vết bom ở Tokyo, hai người trẻ tên Ibuka và Morita mở một công ty điện tử nhỏ xíu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.96,
+   "charged": "123"
+  },
+  {
+   "file": "048.wav",
+   "text": "Họ mua giấy phép công nghệ bóng bán dẫn của Mỹ, thứ mà nhiều người khuyên chỉ nên dùng làm máy trợ thính.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.8,
+   "charged": "105"
+  },
+  {
+   "file": "049.wav",
+   "text": "Năm 1955, họ bán ra chiếc đài bán dẫn đầu tiên của Nhật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.84,
+   "charged": "56"
+  },
+  {
+   "file": "050.wav",
+   "text": "Ít lâu sau, công ty đổi tên thành Sony.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.48,
+   "charged": "39"
+  },
+  {
+   "file": "051.wav",
+   "text": "Cuối năm 1960, thủ tướng Ikeda Hayato đưa ra một lời hứa nghe như chuyện viển vông.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.16,
+   "charged": "83"
+  },
+  {
+   "file": "052.wav",
+   "text": "Trong mười năm, thu nhập quốc dân của nước Nhật sẽ tăng gấp đôi!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.44,
+   "charged": "64"
+  },
+  {
+   "file": "053.wav",
+   "text": "Muốn vậy, kinh tế phải tăng trung bình bảy phẩy hai phần trăm mỗi năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.07,
+   "charged": "70"
+  },
+  {
+   "file": "054.wav",
+   "text": "Thực tế còn vượt xa lời hứa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 1.9,
+   "charged": "28"
+  },
+  {
+   "file": "055.wav",
+   "text": "Tăng trưởng trung bình vượt mười phần trăm một năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.89,
+   "charged": "51"
+  },
+  {
+   "file": "056.wav",
+   "text": "Và quy mô kinh tế đã nhân đôi, chỉ sau chưa đầy bảy năm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.26,
+   "charged": "56"
+  },
+  {
+   "file": "057.wav",
+   "text": "Con số ấy hiện ra ngay trong từng căn bếp.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.48,
+   "charged": "42"
+  },
+  {
+   "file": "058.wav",
+   "text": "Người Nhật gọi ti vi đen trắng, máy giặt và tủ lạnh là ba báu vật mới của gia đình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.7,
+   "charged": "83"
+  },
+  {
+   "file": "059.wav",
+   "text": "Đến năm 1965, hơn tám mươi phần trăm hộ gia đình đã có đủ cả ba.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.19,
+   "charged": "64"
+  },
+  {
+   "file": "060.wav",
+   "text": "Một đất nước từng đổi kimono lấy khoai, giờ quây quần trước màn hình ti vi.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.33,
+   "charged": "75"
+  },
+  {
+   "file": "061.wav",
+   "text": "Từ những làng quê nghèo, học sinh vừa tốt nghiệp cấp hai lên những chuyến tàu riêng để ra thành phố làm công nhân.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.26,
+   "charged": "114"
+  },
+  {
+   "file": "062.wav",
+   "text": "Báo chí gọi các em là những quả trứng vàng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.53,
+   "charged": "43"
+  },
+  {
+   "file": "063.wav",
+   "text": "Đổi lại sự gắn bó cả đời, công ty lớn hứa cho họ việc làm lâu dài, lương tăng theo tuổi nghề, và cả chỗ ở.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.12,
+   "charged": "106"
+  },
+  {
+   "file": "064.wav",
+   "text": "Tiền ở đâu ra để tăng tốc như thế?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.25,
+   "charged": "34"
+  },
+  {
+   "file": "065.wav",
+   "text": "Phần lớn đến từ chính người dân, những gia đình tiết kiệm đều đặn mỗi tháng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.25,
+   "charged": "76"
+  },
+  {
+   "file": "066.wav",
+   "text": "Ngân hàng gom các khoản nhỏ ấy lại, rồi cho nhà máy vay để mua thêm máy móc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.34,
+   "charged": "76"
+  },
+  {
+   "file": "067.wav",
+   "text": "Những lò thép khổng lồ mọc lên ngay sát bờ biển, để tàu chở quặng cập thẳng vào nhà máy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.85,
+   "charged": "88"
+  },
+  {
+   "file": "068.wav",
+   "text": "Không có tài nguyên, người Nhật biến đường biển thành mỏ quặng của mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.43,
+   "charged": "72"
+  },
+  {
+   "file": "069.wav",
+   "text": "Ít người nhớ rằng, nước Nhật khi ấy cũng là một con nợ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.11,
+   "charged": "55"
+  },
+  {
+   "file": "070.wav",
+   "text": "Từ năm 1953 đến năm 1966, Ngân hàng Thế giới cho Nhật vay ba mươi mốt khoản, tổng cộng tám trăm sáu mươi ba triệu đô la.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.76,
+   "charged": "120"
+  },
+  {
+   "file": "071.wav",
+   "text": "Một trong số đó dành cho dự án bị nhiều người chê là điên rồ: một con tàu chạy nhanh hơn hai trăm cây số một giờ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.45,
+   "charged": "113"
+  }
+ ]
+}
