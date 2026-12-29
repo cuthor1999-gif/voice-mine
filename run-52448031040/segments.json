@@ -1,0 +1,573 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Ngân hàng, xi măng, giấy, bảo hiểm, đường sắt, đâu cũng có tên ông.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.91,
+   "charged": "67"
+  },
+  {
+   "file": "002.wav",
+   "text": "Ngày nay, gương mặt ông nằm trên tờ mười nghìn yên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.13,
+   "charged": "51"
+  },
+  {
+   "file": "003.wav",
+   "text": "Và quan trọng hơn cả là trường học.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.28,
+   "charged": "35"
+  },
+  {
+   "file": "004.wav",
+   "text": "Trong những năm 1870, mới có khoảng ba mươi phần trăm trẻ em Nhật học tiểu học.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.49,
+   "charged": "79"
+  },
+  {
+   "file": "005.wav",
+   "text": "Đến năm 1900, con số ấy đã vượt chín mươi phần trăm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.0,
+   "charged": "52"
+  },
+  {
+   "file": "006.wav",
+   "text": "Thế hệ mới ấy không chỉ biết bắt chước.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.22,
+   "charged": "39"
+  },
+  {
+   "file": "007.wav",
+   "text": "Có một người con trai thợ mộc tên Toyoda Sakichi, cả đời mày mò làm khung cửi, đến năm 1924 thì hoàn thiện một chiếc máy dệt tự động biết tự dừng khi sợi đứt.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 10.05,
+   "charged": "158"
+  },
+  {
+   "file": "008.wav",
+   "text": "Năm 1929, một hãng máy dệt hàng đầu của Anh, quê hương của cách mạng công nghiệp, phải mua lại bằng sáng chế của ông.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.29,
+   "charged": "117"
+  },
+  {
+   "file": "009.wav",
+   "text": "Giá thỏa thuận là một trăm nghìn bảng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.31,
+   "charged": "38"
+  },
+  {
+   "file": "010.wav",
+   "text": "Hãy nhớ lấy cái họ Toyoda, vì chúng ta sẽ còn gặp lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.28,
+   "charged": "54"
+  },
+  {
+   "file": "011.wav",
+   "text": "Đây là chiếc chìa khóa thứ nhất: đầu tư vào con người, trước cả khi có tiền.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.44,
+   "charged": "76"
+  },
+  {
+   "file": "012.wav",
+   "text": "Và chiếc thứ hai: không ngại đi học người khác.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.87,
+   "charged": "47"
+  },
+  {
+   "file": "013.wav",
+   "text": "Nhưng phải kể cả mặt tối của câu chuyện này.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.58,
+   "charged": "44"
+  },
+  {
+   "file": "014.wav",
+   "text": "Khẩu hiệu thời đó là nước giàu, quân mạnh, và phần quân mạnh sớm biến thành tham vọng đế quốc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.46,
+   "charged": "94"
+  },
+  {
+   "file": "015.wav",
+   "text": "Nhật chiếm Đài Loan năm 1895, đánh bại nước Nga năm 1905, rồi thôn tính Triều Tiên năm 1910.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 8.28,
+   "charged": "92"
+  },
+  {
+   "file": "016.wav",
+   "text": "Kẻ từng sợ bị biến thành thuộc địa, giờ đi chiếm thuộc địa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.13,
+   "charged": "59"
+  },
+  {
+   "file": "017.wav",
+   "text": "Mười một giờ năm mươi tám phút, ngày mùng một tháng Chín năm 1923.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.52,
+   "charged": "66"
+  },
+  {
+   "file": "018.wav",
+   "text": "Ở Tokyo, hàng trăm nghìn gia đình đang nhóm bếp nấu bữa trưa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.46,
+   "charged": "61"
+  },
+  {
+   "file": "019.wav",
+   "text": "Rồi mặt đất rung chuyển dữ dội.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.24,
+   "charged": "31"
+  },
+  {
+   "file": "020.wav",
+   "text": "Trong vòng ba mươi phút, hơn một trăm ba mươi đám cháy lớn bùng lên khắp thành phố, được gió của một cơn bão gần đó thổi bùng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.91,
+   "charged": "126"
+  },
+  {
+   "file": "021.wav",
+   "text": "Ít nhất một trăm linh năm nghìn người chết hoặc mất tích.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.87,
+   "charged": "57"
+  },
+  {
+   "file": "022.wav",
+   "text": "Trong cơn hoảng loạn, tin đồn thất thiệt lan ra, và các nhóm dân phòng đã sát hại hàng nghìn người Triều Tiên vô tội.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.57,
+   "charged": "117"
+  },
+  {
+   "file": "023.wav",
+   "text": "Tính bằng tiền, thiệt hại vượt quá một phần ba tổng sản phẩm quốc dân của năm trước đó.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.99,
+   "charged": "87"
+  },
+  {
+   "file": "024.wav",
+   "text": "Thế nhưng, chỉ sau vài năm, hầu hết các chỉ số kinh tế đã trở lại quỹ đạo cũ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.31,
+   "charged": "77"
+  },
+  {
+   "file": "025.wav",
+   "text": "Tokyo được xây lại, với những con đường rộng hơn và những cây cầu thép vững hơn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.61,
+   "charged": "80"
+  },
+  {
+   "file": "026.wav",
+   "text": "Lần thành tro bụi thứ hai thì khác, vì chính nước Nhật đã châm lửa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.92,
+   "charged": "67"
+  },
+  {
+   "file": "027.wav",
+   "text": "Năm 1931, quân đội Nhật chiếm Mãn Châu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.28,
+   "charged": "39"
+  },
+  {
+   "file": "028.wav",
+   "text": "Năm 1937, họ mở cuộc chiến toàn diện với Trung Quốc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.2,
+   "charged": "52"
+  },
+  {
+   "file": "029.wav",
+   "text": "Tháng Mười Hai năm 1941, họ tấn công Trân Châu Cảng, rồi tràn xuống khắp Đông Nam Á.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 5.94,
+   "charged": "84"
+  },
+  {
+   "file": "030.wav",
+   "text": "Cuộc chiến ấy cướp đi hàng chục triệu sinh mạng ở châu Á.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.99,
+   "charged": "57"
+  },
+  {
+   "file": "031.wav",
+   "text": "Việt Nam cũng nằm trong số đó.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 1.85,
+   "charged": "30"
+  },
+  {
+   "file": "032.wav",
+   "text": "Nạn đói năm Ất Dậu, dưới ách chiếm đóng của Nhật và Pháp, giết chết từ bốn trăm nghìn đến hai triệu người, tùy theo từng ước tính.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.4,
+   "charged": "130"
+  },
+  {
+   "file": "033.wav",
+   "text": "Rồi chiến tranh quay về đúng nơi nó xuất phát.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.82,
+   "charged": "46"
+  },
+  {
+   "file": "034.wav",
+   "text": "Đêm mùng chín rạng sáng mùng mười tháng Ba năm 1945, máy bay B-29 trút bom cháy xuống Tokyo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 7.46,
+   "charged": "92"
+  },
+  {
+   "file": "035.wav",
+   "text": "Chỉ một đêm, khoảng một trăm nghìn người chết, hơn một triệu người mất nhà.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.33,
+   "charged": "75"
+  },
+  {
+   "file": "036.wav",
+   "text": "Ngày mùng sáu tháng Tám, là Hiroshima.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 2.54,
+   "charged": "38"
+  },
+  {
+   "file": "037.wav",
+   "text": "Ngày mùng chín, là Nagasaki.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.82,
+   "duration": 2.13,
+   "charged": "28"
+  },
+  {
+   "file": "038.wav",
+   "text": "Đến cuối năm ấy, hai quả bom đã giết khoảng hai trăm nghìn người.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.74,
+   "charged": "65"
+  },
+  {
+   "file": "039.wav",
+   "text": "Ngày mùng hai tháng Chín năm 1945, trên chiến hạm Missouri giữa vịnh Tokyo, nước Nhật ký văn kiện đầu hàng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.49,
+   "charged": "107"
+  },
+  {
+   "file": "040.wav",
+   "text": "Hãy nhìn vào bảng kiểm kê sau cuộc chiến.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.54,
+   "charged": "41"
+  },
+  {
+   "file": "041.wav",
+   "text": "Một phần tư tài sản quốc gia đã biến mất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.48,
+   "charged": "41"
+  },
+  {
+   "file": "042.wav",
+   "text": "Tám mươi phần trăm tàu bè nằm dưới đáy biển.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.39,
+   "charged": "44"
+  },
+  {
+   "file": "043.wav",
+   "text": "Một phần ba máy móc công nghiệp bị phá hủy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.38,
+   "charged": "43"
+  },
+  {
+   "file": "044.wav",
+   "text": "Và có tới hơn bảy triệu rưỡi binh lính giải ngũ, trở về một đất nước không có việc làm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.18,
+   "charged": "87"
+  },
+  {
+   "file": "045.wav",
+   "text": "Nhưng có một thứ không nằm trong bảng kiểm kê ấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.95,
+   "charged": "49"
+  },
+  {
+   "file": "046.wav",
+   "text": "Hai phần ba máy móc công nghiệp vẫn còn, và quan trọng hơn, những người biết vận hành chúng vẫn còn sống.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.71,
+   "charged": "105"
+  },
+  {
+   "file": "047.wav",
+   "text": "Kỹ sư từng thiết kế máy bay chiến đấu, giờ thất nghiệp, xin vào ngành đường sắt và các xưởng ô tô.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.58,
+   "charged": "98"
+  },
+  {
+   "file": "048.wav",
+   "text": "Chưa đầy hai mươi năm sau, chính họ sẽ làm ra một con tàu khiến cả thế giới ngước nhìn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.2,
+   "charged": "87"
+  },
+  {
+   "file": "049.wav",
+   "text": "Mùa đông năm 1946, người dân thành phố chen nhau lên tàu về quê, đem kimono đổi lấy khoai lang và gạo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.32,
+   "charged": "102"
+  },
+  {
+   "file": "050.wav",
+   "text": "Chợ đen mọc lên cạnh các nhà ga.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.2,
+   "charged": "32"
+  },
+  {
+   "file": "051.wav",
+   "text": "Trong bốn năm, từ 1944 đến 1948, giá bán buôn tăng năm mươi lăm lần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.49,
+   "charged": "68"
+  },
+  {
+   "file": "052.wav",
+   "text": "Lúc ấy, chẳng mấy ai dám nghĩ đất nước này sẽ giàu trở lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 3.52,
+   "charged": "59"
+  },
+  {
+   "file": "053.wav",
+   "text": "Chính phủ Nhật khi ấy chỉ còn một nước cờ, mà nghe rất đơn giản.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.59,
+   "charged": "64"
+  },
+  {
+   "file": "054.wav",
+   "text": "Thép cần than để nấu, còn mỏ than cần thép để đào.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 2.95,
+   "charged": "50"
+  },
+  {
+   "file": "055.wav",
+   "text": "Vậy thì dồn hết mọi thứ còn lại vào đúng hai ngành này, để chúng tự kéo nhau dậy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.63,
+   "charged": "81"
+  },
+  {
+   "file": "056.wav",
+   "text": "Trong năm 1947, sản lượng than tiến gần tới mốc ba mươi triệu tấn, và những lò thép đầu tiên đỏ lửa trở lại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.61,
+   "charged": "108"
+  },
+  {
+   "file": "057.wav",
+   "text": "Cái giá là lạm phát càng thêm tồi tệ, nhưng guồng máy đã bắt đầu quay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.14,
+   "charged": "70"
+  },
+  {
+   "file": "058.wav",
+   "text": "Bức ảnh này từng khiến cả nước Nhật sững sờ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.54,
+   "charged": "44"
+  },
+  {
+   "file": "059.wav",
+   "text": "Tướng MacArthur, tay chống hông, đứng cạnh Thiên hoàng Hirohito trong bộ lễ phục chỉnh tề.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.2,
+   "charged": "90"
+  },
+  {
+   "file": "060.wav",
+   "text": "Ai cũng hiểu, ai mới là người nắm quyền.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 2.51,
+   "charged": "40"
+  },
+  {
+   "file": "061.wav",
+   "text": "Trong gần bảy năm, quân đội Mỹ chiếm đóng và viết lại luật chơi của nước Nhật.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.24,
+   "charged": "78"
+  },
+  {
+   "file": "062.wav",
+   "text": "Hiến pháp mới có hiệu lực tháng Năm năm 1947, từ bỏ chiến tranh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.1,
+   "charged": "64"
+  },
+  {
+   "file": "063.wav",
+   "text": "Phụ nữ lần đầu tiên được đi bầu, và ba mươi chín người trong số họ trúng cử ngay trong cuộc bầu cử năm 1946.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 7.14,
+   "charged": "108"
+  },
+  {
+   "file": "064.wav",
+   "text": "Nhưng cuộc cải cách sâu sắc nhất lại diễn ra ngoài đồng ruộng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.18,
+   "charged": "62"
+  },
+  {
+   "file": "065.wav",
+   "text": "Trước đó, gần một nửa ruộng đất là đất phát canh, người cày phải nộp tô cho địa chủ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 4.66,
+   "charged": "84"
+  },
+  {
+   "file": "066.wav",
+   "text": "Nhà nước mua lại khoảng hai triệu héc-ta, rồi bán rẻ cho chính những người đang cày cấy.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.13,
+   "charged": "88"
+  },
+  {
+   "file": "067.wav",
+   "text": "Tỷ lệ đất phát canh rơi từ bốn mươi sáu phần trăm xuống còn mười phần trăm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 4.35,
+   "charged": "75"
+  },
+  {
+   "file": "068.wav",
+   "text": "Hàng triệu tá điền bỗng thành chủ đất.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.47,
+   "charged": "38"
+  },
+  {
+   "file": "069.wav",
+   "text": "Lần đầu tiên, làm thêm được bao nhiêu thì họ được giữ bấy nhiêu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.69,
+   "charged": "64"
+  },
+  {
+   "file": "070.wav",
+   "text": "Vài năm sau, chính họ sẽ là những người mua chiếc máy giặt, chiếc tủ lạnh và chiếc ti vi đầu tiên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.84,
+   "duration": 5.49,
+   "charged": "98"
+  },
+  {
+   "file": "071.wav",
+   "text": "Trường học cũng đổi thay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 1.37,
+   "charged": "25"
+  }
+ ]
+}
