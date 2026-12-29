@@ -1,0 +1,61 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Dưới chân họ, bốn mảng kiến tạo đang xô vào nhau, từng ngày một.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 3.63,
+   "charged": "64"
+  },
+  {
+   "file": "002.wav",
+   "text": "Giữa những năm 1970, họ để dành được hơn một phần năm thu nhập.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 4.63,
+   "charged": "63"
+  },
+  {
+   "file": "003.wav",
+   "text": "Thời ấy, nhiều nước tin rằng đường sắt đã lỗi thời, sắp phải nhường chỗ cho ô tô và máy bay.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 5.17,
+   "charged": "92"
+  },
+  {
+   "file": "004.wav",
+   "text": "Người chạy chặng đuốc cuối cùng là Sakai Yoshinori, sinh ra ở tỉnh Hiroshima, đúng ngày quả bom nguyên tử rơi xuống.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 6.92,
+   "charged": "116"
+  },
+  {
+   "file": "005.wav",
+   "text": "Có nơi, nước dâng cao tới khoảng bốn mươi mét.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.86,
+   "duration": 2.58,
+   "charged": "46"
+  },
+  {
+   "file": "006.wav",
+   "text": "Và mỗi năm, vào ngày mùng một tháng Chín, đúng ngày động đất Kanto năm xưa, cả nước lại cùng nhau diễn tập.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 6.16,
+   "charged": "107"
+  },
+  {
+   "file": "007.wav",
+   "text": "Phần lớn là những công ty nhỏ, bền bỉ giữ nghề qua nhiều đời.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.88,
+   "duration": 3.56,
+   "charged": "61"
+  }
+ ]
+}

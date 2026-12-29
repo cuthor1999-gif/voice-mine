@@ -1,0 +1,3130 @@
+[
+ {
+  "name": "adam-11labs-vi",
+  "voice_id": "vi-adam",
+  "audio_file": "adam-11labs-vi.wav",
+  "has_transcript": true,
+  "transcript_preview": "Xin chào các con vợ, lại là anh đây, các em khoẻ chứ, đéo mẹ, hôm nay anh em mình nói chuyện nghiêm túc một tí. Đời này tiền không mua được tất cả, nhưng không có tiền thì... khá là mệt đấy.",
+  "demo_text": null,
+  "display_name": "Adam Hot Tiktok",
+  "gender": "male",
+  "age": "young",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Giọng nam trẻ, chất hot Tiktok — bản reference 11 giây, đọc nhanh và dứt khoát. Bản chính.",
+  "cloned_by_count": 9000000,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 189,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/adam-11labs-vi-12a07ef40046.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ quen thuộc trên TikTok, đọc dứt khoát, có lực. Dùng cho video ngắn, review phim và clip giải trí cần giữ người xem.",
+    "en": "The young male voice familiar from TikTok: punchy and decisive. For short videos, movie recaps and entertainment clips that must hold attention."
+   },
+   "best_for": [
+    "social_video",
+    "youtube",
+    "movie_review"
+   ],
+   "tone": [
+    "energetic",
+    "strong"
+   ],
+   "topics": [
+    "giải trí",
+    "kể chuyện hài",
+    "mẹo vặt"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "ng-c-huy-n-2-0-69140efab3d5d05406bafb22",
+  "voice_id": "vi-ngoc-huyen-2-0",
+  "audio_file": "ng-c-huy-n-2-0-69140efab3d5d05406bafb22.wav",
+  "has_transcript": true,
+  "transcript_preview": "Chúng ta đang sống trong thời đại của trí tuệ nhân tạo, mọi lĩnh vực từ giáo dục, y tế, đến sáng tạo nghệ thuật đều đang thay đổi nhanh chóng.",
+  "demo_text": "Chúng ta đang sống trong thời đại của trí tuệ nhân tạo, mọi lĩnh vực từ giáo dục, y tế, đến sáng tạo nghệ thuật đều đang thay đổi nhanh chóng.",
+  "display_name": "Ngọc Huyền 2.0",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "entertainment_tv",
+  "category": "high_quality",
+  "description": "Giọng nữ nổi bật của Vbee, giọng đọc nhấn nhá, truyền cảm, bay bổng, tự nhiên như người thật. Phù hợp với các nội dung đọc thơ, đọc truyện truyền cảm.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 190,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/ng-c-huy-n-2-0-69140efab3d5d05406bafb22-b8eafe208520.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ miền Bắc nhấn nhá, bay bổng, giàu cảm xúc. Dùng cho đọc thơ, truyện truyền cảm và lời dẫn cần nhiều sắc thái.",
+    "en": "Expressive Northern female voice with lively intonation. For poetry, emotional stories and nuanced narration."
+   },
+   "best_for": [
+    "audiobook",
+    "movie_review"
+   ],
+   "tone": [
+    "expressive",
+    "natural"
+   ],
+   "topics": [
+    "đọc thơ",
+    "truyện tình cảm"
+   ],
+   "pitch": "medium",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "hn-minh-qu-n-6854cb56138047a75b2b2163",
+  "voice_id": "vi-hn-minh-quan",
+  "audio_file": "hn-minh-qu-n-6854cb56138047a75b2b2163.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo, tin tức âm thanh,",
+  "demo_text": null,
+  "display_name": "HN - Minh Quân",
+  "gender": "male",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "advertisement",
+  "category": "high_quality",
+  "description": "Giọng nam trẻ trung, nhấn nhá, phù hợp với các nội dung tin tức giải trí, quảng cáo, khoa học công nghệ.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 191,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-minh-qu-n-6854cb56138047a75b2b2163-49443f9319c1.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Bắc, nhịp nhanh, nhấn nhá rõ. Dùng cho tin giải trí, quảng cáo và video khoa học công nghệ.",
+    "en": "Young Northern male voice, fast with clear emphasis. For entertainment news, ads and science or tech videos."
+   },
+   "best_for": [
+    "ads",
+    "news",
+    "youtube"
+   ],
+   "tone": [
+    "energetic",
+    "young"
+   ],
+   "topics": [
+    "tin giải trí",
+    "khoa học công nghệ"
+   ],
+   "pitch": "medium",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "mark-rober-hot-tiktok",
+  "voice_id": "vi-mark-rober-hot-tiktok",
+  "audio_file": "mark-rober-hot-tiktok.wav",
+  "has_transcript": true,
+  "transcript_preview": "Các bạn không cần phải có một kế hoạch hoàn hảo cho cuộc đời mình. Đôi khi, cơ hội lớn nhất lại xuất hiện từ những thứ mà bạn chưa từng nghĩ đến. Hãy cứ tò mò, thử những điều mới mẻ và đừng ngại thất bại.",
+  "demo_text": "Các bạn không cần phải có một kế hoạch hoàn hảo cho cuộc đời mình. Đôi khi, cơ hội lớn nhất lại xuất hiện từ những thứ mà bạn chưa từng nghĩ đến.",
+  "display_name": "Mark Rober - Hot Tiktok",
+  "gender": "male",
+  "age": "adult",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Giọng nam trưởng thành, chất hot Tiktok — bản reference 12,2 giây, tiết tấu nhanh và dứt khoát, hợp nội dung ngắn và video dọc.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 192,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/mark-rober-hot-tiktok-a6e3446c0c4a.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trưởng thành, dứt khoát, nhiều năng lượng. Dùng cho video dọc, nội dung ngắn và clip khám phá.",
+    "en": "Energetic, decisive adult male voice. For vertical videos, short content and discovery clips."
+   },
+   "best_for": [
+    "social_video",
+    "youtube"
+   ],
+   "tone": [
+    "energetic",
+    "strong"
+   ],
+   "topics": [
+    "video dọc",
+    "khám phá"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "cu-dau-story-hot-youtube",
+  "voice_id": "vi-giong-ke-chuyen-thoi-su",
+  "audio_file": "cu-dau-story-hot-youtube.wav",
+  "has_transcript": true,
+  "transcript_preview": "Việt Nam đã bắt đầu chuyển đổi mô hình của nền kinh tế. Các cải cách đổi mới khuyến khích công nghiệp tư nhân, công nhân có quyền tư hữu về ruộng đất và xóa bỏ hình thức canh tác tập thể. Và những thay đổi này đã giúp cho Việt Nam trải qua một trong những giai đoạn phát triển kinh tế nhanh nhất và ấn tượng nhất trong lịch sử của thế giới.",
+  "demo_text": "Việt Nam đã bắt đầu chuyển đổi mô hình của nền kinh tế. Các cải cách đổi mới khuyến khích công nghiệp tư nhân, công nhân có quyền tư hữu về ruộng đất và xóa bỏ hình thức canh tác tập thể.",
+  "display_name": "Giọng Kể Chuyện Thời Sự",
+  "gender": "male",
+  "age": "adult",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam kể chuyện cuốn hút, nhịp rõ ràng và giàu cảm xúc — phù hợp video kể chuyện thời sự, kiến thức và nội dung dài.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 193,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/cu-dau-story-hot-youtube-ff51ed330702.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam kể chuyện nhịp nhanh, rõ và cuốn hút. Dùng cho video kể chuyện thời sự, kiến thức và nội dung dài.",
+    "en": "Fast, clear and engaging male storyteller. For current-affairs stories, explainers and long-form videos."
+   },
+   "best_for": [
+    "news",
+    "youtube",
+    "audiobook"
+   ],
+   "tone": [
+    "expressive",
+    "clear"
+   ],
+   "topics": [
+    "thời sự",
+    "bình luận",
+    "video dài"
+   ],
+   "pitch": "high",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "adam-camxuc-1",
+  "voice_id": "vi-adam-cam-xuc",
+  "audio_file": "adam-camxuc-1.wav",
+  "has_transcript": true,
+  "transcript_preview": "Có những ngày mệt lắm, chẳng muốn nói chuyện với ai. Nhưng rồi sáng hôm sau, mình vẫn dậy, vẫn cười, và đi tiếp...",
+  "demo_text": "Có những ngày mệt lắm, chẳng muốn nói chuyện với ai. Nhưng rồi sáng hôm sau, mình vẫn dậy, vẫn cười, và đi tiếp...",
+  "display_name": "Adam cảm xúc",
+  "gender": "male",
+  "age": "young",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Giọng nam trẻ miền Bắc, bản reference 8,3 giây tạo lại bằng ElevenLabs v3 (Adam) có tag cảm xúc — giàu ngữ điệu, hợp nội dung kể chuyện, tâm sự.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 194,
+  "preview_url": null,
+  "profile": {
+   "summary": {
+    "vi": "Bản Adam giàu ngữ điệu, đọc chậm hơn và có cảm xúc. Dùng cho kể chuyện, tâm sự và video cần chạm cảm xúc.",
+    "en": "The emotional take on Adam: slower, with richer intonation. For stories, heartfelt monologues and touching videos."
+   },
+   "best_for": [
+    "audiobook",
+    "social_video"
+   ],
+   "tone": [
+    "expressive"
+   ],
+   "topics": [
+    "tâm sự",
+    "truyện cảm động"
+   ],
+   "pitch": "medium",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "hn-ng-c-huy-n-61947d641c159f3c2c313de2",
+  "voice_id": "vi-hn-ngoc-huyen",
+  "audio_file": "hn-ng-c-huy-n-61947d641c159f3c2c313de2.wav",
+  "has_transcript": true,
+  "transcript_preview": "Đây là trang web cung cấp một giải pháp chuyển văn bản thành giọng nói; trên cơ sở đó,",
+  "demo_text": null,
+  "display_name": "HN - Ngọc Huyền",
+  "gender": "female",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "entertainment_tv",
+  "category": "high_quality",
+  "description": "Giọng nữ nổi bật nhất của Vbee, chất giọng truyền cảm, rõ ràng, phù hợp với các nội dung review phim, giải trí, quảng cáo.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 195,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-ng-c-huy-n-61947d641c159f3c2c313de2-14a8416d6ab4.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Bắc truyền cảm, rõ ràng. Dùng cho review phim, video giải trí và quảng cáo.",
+    "en": "Expressive, clear young Northern female voice. For movie reviews, entertainment videos and ads."
+   },
+   "best_for": [
+    "movie_review",
+    "ads",
+    "social_video"
+   ],
+   "tone": [
+    "expressive",
+    "clear"
+   ],
+   "topics": [
+    "giải trí"
+   ],
+   "pitch": "medium"
+  }
+ },
+ {
+  "name": "adam-camxuc-2",
+  "voice_id": "vi-adam-hot-tiktok-mien-nam",
+  "audio_file": "adam-camxuc-2.wav",
+  "has_transcript": true,
+  "transcript_preview": "Nói thiệt nha, làm video mỗi ngày cực lắm chớ bộ. Mà thấy mọi người thích là vui rồi, mệt mấy cũng ráng làm tiếp.",
+  "demo_text": "Nói thiệt nha, làm video mỗi ngày cực lắm chớ bộ. Mà thấy mọi người thích là vui rồi, mệt mấy cũng ráng làm tiếp.",
+  "display_name": "Adam Hot Tiktok - Miền Nam",
+  "gender": "male",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Giọng nam trẻ vùng miền Nam, chất hot Tiktok — bản reference 7,4 giây tạo lại bằng ElevenLabs v3 (Adam), đọc rõ và nhịp tự nhiên hơn.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 196,
+  "preview_url": null,
+  "profile": {
+   "summary": {
+    "vi": "Bản Adam giọng miền Nam, đọc chậm rõ và tự nhiên hơn bản gốc. Dùng cho TikTok, video ngắn hướng tới khán giả miền Nam.",
+    "en": "Adam with a Southern accent, slower and more natural than the original. For TikTok and short videos aimed at Southern audiences."
+   },
+   "best_for": [
+    "social_video",
+    "youtube"
+   ],
+   "tone": [
+    "natural",
+    "clear"
+   ],
+   "topics": [
+    "giải trí",
+    "kể chuyện"
+   ],
+   "pitch": "medium",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "theanh28-nu",
+  "voice_id": "vi-theanh28-nu",
+  "audio_file": "theanh28-nu.wav",
+  "has_transcript": true,
+  "transcript_preview": "Một tin tức đang gây sốt mạng xã hội. Chỉ sau vài giờ đăng tải video đã thu hút hàng triệu lượt xem. Điều bất ngờ nhất là diễn biến phía sau khiến nhiều người không khỏi ngỡ ngàng.",
+  "demo_text": "Một tin tức đang gây sốt mạng xã hội. Chỉ sau vài giờ đăng tải video đã thu hút hàng triệu lượt xem. Điều bất ngờ nhất là diễn biến phía sau khiến nhiều người không khỏi ngỡ ngàng.",
+  "display_name": "THEANH28 - Nữ",
+  "gender": "female",
+  "age": "young",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "high_quality",
+  "description": "Giọng nữ đọc tin tức phong cách THEANH28, trẻ trung, rõ ràng và cuốn hút, phù hợp bản tin, video mạng xã hội và kể chuyện.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 197,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/theanh28-nu-dd42586f2451.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ trung, sáng và rõ, kiểu đọc tin trên mạng xã hội. Dùng cho tin nhanh, bản tin ngắn và video tổng hợp.",
+    "en": "Bright, clear young female voice in a social-news style. For quick news, short bulletins and round-up videos."
+   },
+   "best_for": [
+    "news",
+    "social_video",
+    "youtube"
+   ],
+   "tone": [
+    "clear",
+    "bright",
+    "young"
+   ],
+   "topics": [
+    "tin nhanh",
+    "tin mạng xã hội"
+   ],
+   "pitch": "high",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "cuppy-vi",
+  "voice_id": "vi-cuppy",
+  "audio_file": "cuppy-vi.wav",
+  "has_transcript": true,
+  "transcript_preview": "Hãy hít một hơi thật sâu, mỉm cười, và sẵn sàng cho mọi thử thách phía trước nhé. Cảm ơn bạn đã lắng nghe; chúc bạn một ngày thật vui vẻ và bình an.",
+  "demo_text": "Hãy hít một hơi thật sâu, mỉm cười, và sẵn sàng cho mọi thử thách phía trước nhé. Cảm ơn bạn đã lắng nghe; chúc bạn một ngày thật vui vẻ và bình an.",
+  "display_name": "Cuppy — Trợ lý ảo nữ",
+  "gender": "female",
+  "age": "young",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Giọng nữ trẻ trung, thân thiện như trợ lý ảo. Một trong những giọng tiếng Việt được yêu thích nhất — tuyệt vời cho trợ lý, video và kể chuyện.",
+  "cloned_by_count": 8000000,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 198,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/cuppy-vi-03f23c9b5f98.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ sáng, thân thiện, nhịp nhanh. Dùng cho trợ lý ảo, lời chào, video hướng dẫn và kể chuyện nhẹ nhàng.",
+    "en": "Bright, friendly young female voice with a quick pace. For virtual assistants, greetings, how-to videos and light stories."
+   },
+   "best_for": [
+    "assistant",
+    "social_video",
+    "audiobook"
+   ],
+   "tone": [
+    "friendly",
+    "bright",
+    "young"
+   ],
+   "topics": [
+    "chào hỏi",
+    "hướng dẫn"
+   ],
+   "pitch": "high",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "thien-tam-doc-truyen-vbee",
+  "voice_id": "vi-thien-tam-oc-truyen",
+  "audio_file": "thien-tam-doc-truyen-vbee.wav",
+  "has_transcript": true,
+  "transcript_preview": "Không đề cập vị thần sáng tạo thế giới và con người. Đây là nét độc đáo trong thế giới quan Phật giáo.",
+  "demo_text": "Không đề cập vị thần sáng tạo thế giới và con người. Đây là nét độc đáo trong thế giới quan Phật giáo.",
+  "display_name": "Thiện Tâm Đọc Truyện",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam đọc truyện chất giọng miền Nam, trầm ấm và truyền cảm, phù hợp truyện kể, audiobook và nội dung tâm linh.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 199,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/thien-tam-doc-truyen-vbee-4eda26a4b3b8.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam miền Nam trầm ấm, chậm rãi, truyền cảm. Dùng cho đọc truyện dài, sách nói và nội dung tâm linh.",
+    "en": "Deep, warm and unhurried Southern male voice. For long stories, audiobooks and spiritual content."
+   },
+   "best_for": [
+    "audiobook",
+    "spiritual"
+   ],
+   "tone": [
+    "deep",
+    "warm",
+    "expressive"
+   ],
+   "topics": [
+    "truyện đêm khuya",
+    "tâm linh"
+   ],
+   "pitch": "low",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "doraemon",
+  "voice_id": "vi-doraemon",
+  "audio_file": "doraemon.wav",
+  "has_transcript": true,
+  "transcript_preview": "Các cậu biết không, đôi khi hạnh phúc chẳng phải là thứ gì quá lớn lao. Đó có thể là một buổi chiều được nằm dài trên chiếc giường êm ái, ăn bánh rán nhân đậu đỏ, rồi ngắm nhìn bầu trời qua khung cửa sổ. Tớ nghĩ rằng, chỉ cần mỗi ngày đều có một điều khiến mình mỉm cười, thì cuộc sống đã trở nên tuyệt vời hơn rất nhiều rồi.",
+  "demo_text": "Các cậu biết không, đôi khi hạnh phúc chẳng phải là thứ gì quá lớn lao.",
+  "display_name": "Doraemon",
+  "gender": "male",
+  "age": "young",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "characters_animation",
+  "category": "high_quality",
+  "description": "Giọng Doraemon hồn nhiên, vui vẻ — chất hoạt hình, phù hợp video kể chuyện, hoạt hình và nội dung giải trí.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 200,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/doraemon-f23664e1103e.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nhân vật hoạt hình cao, hồn nhiên, vui vẻ. Dùng cho video hoạt hình, kể chuyện vui và nội dung giải trí.",
+    "en": "High, innocent and cheerful cartoon character voice. For animation, funny stories and entertainment."
+   },
+   "best_for": [
+    "character",
+    "kids",
+    "social_video"
+   ],
+   "tone": [
+    "cheerful",
+    "cute"
+   ],
+   "topics": [
+    "hoạt hình",
+    "giải trí"
+   ],
+   "pitch": "high",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "ngoc-ngan-ke-chuyen-vbee",
+  "voice_id": "vi-ngoc-ngan-ke-chuyen",
+  "audio_file": "ngoc-ngan-ke-chuyen-vbee.wav",
+  "has_transcript": true,
+  "transcript_preview": "Thế nhưng, khi thấy Vôn Ca và ông già cùng tiến lại gần, niềm vui bỗng chốc hiện lên trên gương mặt ông,",
+  "demo_text": null,
+  "display_name": "Ngọc Ngạn Kể Chuyện",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam kể chuyện phong cách Nguyễn Ngọc Ngạn, chất giọng miền Bắc trầm ấm, phù hợp truyện kể và audiobook.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 201,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/ngoc-ngan-ke-chuyen-vbee-3a4d7765653f.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam miền Bắc trầm ấm, lên xuống rõ khi kể. Dùng cho truyện kể, truyện đêm khuya và sách nói.",
+    "en": "Deep, warm Northern male storyteller with wide intonation. For tales, late-night stories and audiobooks."
+   },
+   "best_for": [
+    "audiobook"
+   ],
+   "tone": [
+    "deep",
+    "warm",
+    "expressive"
+   ],
+   "topics": [
+    "truyện đêm khuya",
+    "truyện ma"
+   ],
+   "pitch": "low",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "tao-thao",
+  "voice_id": "vi-tao-thao",
+  "audio_file": "tao-thao.wav",
+  "has_transcript": true,
+  "transcript_preview": "Năm 208 sau Công nguyên. Tào Tháo dẫn đại quân xuống phía Nam với tham vọng thống nhất thiên hạ. Nhưng tại Xích Bích, liên quân Tôn Quyền và Lưu Bị dùng hỏa công thiêu rụi chiến thuyền Ngụy.",
+  "demo_text": "Năm 208 sau Công nguyên. Tào Tháo dẫn đại quân xuống phía Nam với tham vọng thống nhất thiên hạ. Nhưng tại Xích Bích, liên quân Tôn Quyền và Lưu Bị dùng hỏa công thiêu rụi chiến thuyền Ngụy.",
+  "display_name": "Tào Tháo",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam trung niên trầm, uy nghiêm và dứt khoát mang khí chất Tào Tháo, phù hợp kể chuyện lịch sử, review phim cổ trang, thuyết minh và lồng tiếng nhân vật quyền lực.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 202,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/tao-thao-9ba21fb496d7.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trung niên uy nghiêm, dứt khoát. Dùng cho chuyện lịch sử, review phim cổ trang và lồng tiếng nhân vật quyền lực.",
+    "en": "Commanding, decisive middle-aged male voice. For history, period-drama reviews and powerful characters."
+   },
+   "best_for": [
+    "character",
+    "movie_review",
+    "audiobook"
+   ],
+   "tone": [
+    "deep",
+    "serious",
+    "strong"
+   ],
+   "topics": [
+    "lịch sử",
+    "cổ trang",
+    "nhân vật quyền lực"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "tony-hoang-K7ewtjKRNtwwt3lKQ6M0",
+  "voice_id": "vi-tony-hoang",
+  "audio_file": "tony-hoang-K7ewtjKRNtwwt3lKQ6M0.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Bạn đang muốn gen video với avatar cụ thể nào, mình check loại bus engine cho.",
+  "demo_text": "Bạn đang muốn gen video với avatar cụ thể nào, mình check loại bus engine cho.",
+  "display_name": "Tony Hoàng",
+  "gender": "male",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "A great voice for sharing knowledge.",
+  "cloned_by_count": 4379,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 203,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/tony-hoang-K7ewtjKRNtwwt3lKQ6M0-0eb83e63e2b0.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Bắc, trầm và đều. Dùng cho video chia sẻ kiến thức, bài giảng và hướng dẫn.",
+    "en": "Low, even young Northern male voice. For knowledge sharing, lessons and tutorials."
+   },
+   "best_for": [
+    "elearning",
+    "youtube"
+   ],
+   "tone": [
+    "calm",
+    "clear"
+   ],
+   "topics": [
+    "chia sẻ kiến thức"
+   ],
+   "pitch": "low"
+  }
+ },
+ {
+  "name": "uc-huy-w2KTJ6MO4SIK6nWK4YH8",
+  "voice_id": "vi-uc-huy",
+  "audio_file": "uc-huy-w2KTJ6MO4SIK6nWK4YH8.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Đúng là Công an Thành phố Hồ Chí Minh sẽ đến từng nhà kiểm tra giấy tờ, bằng lái, nhưng không phải để xử vật.",
+  "demo_text": "Đúng là Công an Thành phố Hồ Chí Minh sẽ đến từng nhà kiểm tra giấy tờ, bằng lái, nhưng không phải để xử vật.",
+  "display_name": "Đức Huy",
+  "gender": "male",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "entertainment_tv",
+  "category": "professional",
+  "description": "A warm, expressive young male voice with a distinctive Southern Vietnamese accent. Clear pronunciation, calm delivery, and a natural storytelling tone make it ideal for TV voice-overs, news narration, documentaries, podcasts, and inspirational content. The voice feels trustworthy, grounded, and emotionally engaging, with a smooth flow that remains comfortable for long listening sessions.\n",
+  "cloned_by_count": 3230,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 204,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/uc-huy-w2KTJ6MO4SIK6nWK4YH8-b3b89af4d586.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Nam trầm ấm, rõ, dễ nghe lâu. Dùng cho podcast, phim tài liệu, đọc tin và nội dung truyền cảm hứng.",
+    "en": "Warm, clear young Southern male voice, easy on long listens. For podcasts, documentaries, news and inspirational content."
+   },
+   "best_for": [
+    "podcast",
+    "news",
+    "youtube"
+   ],
+   "tone": [
+    "warm",
+    "clear",
+    "natural"
+   ],
+   "topics": [
+    "phim tài liệu",
+    "truyền cảm hứng"
+   ],
+   "pitch": "low",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "hn-vi-t-b-ch-66a892b6aa50ebba0dc2d22c",
+  "voice_id": "vi-hn-viet-bach",
+  "audio_file": "hn-vi-t-b-ch-66a892b6aa50ebba0dc2d22c.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo,",
+  "demo_text": null,
+  "display_name": "HN - Việt Bách",
+  "gender": "male",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "characters_animation",
+  "category": "high_quality",
+  "description": "Giọng bé trai trong sáng, dễ thương, tự nhiên và gần gũi, phù hợp cho các nội dung thiếu nhi, sách nói, truyện cổ tích, giáo dục cho bé",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": true,
+  "priority": 205,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-vi-t-b-ch-66a892b6aa50ebba0dc2d22c-4435265a8abe.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng bé trai trong sáng, dễ thương. Dùng cho nội dung thiếu nhi, truyện cổ tích và bài học cho bé.",
+    "en": "Bright, adorable little-boy voice. For children's content, fairy tales and lessons for kids."
+   },
+   "best_for": [
+    "kids",
+    "audiobook",
+    "character"
+   ],
+   "tone": [
+    "cute",
+    "natural",
+    "friendly"
+   ],
+   "topics": [
+    "truyện cổ tích",
+    "giáo dục cho bé"
+   ],
+   "pitch": "high",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "hn-m-nh-d-ng-61947d641c159f3c2c313dea",
+  "voice_id": "vi-hn-manh-dung",
+  "audio_file": "hn-m-nh-d-ng-61947d641c159f3c2c313dea.wav",
+  "has_transcript": true,
+  "transcript_preview": "Đây là trang web cung cấp một giải pháp chuyển văn bản thành giọng nói; trên cơ sở đó,",
+  "demo_text": null,
+  "display_name": "HN - Mạnh Dũng",
+  "gender": "male",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "high_quality",
+  "description": "Giọng nam mạnh mẽ, nhấn nhá linh hoạt, phù hợp với các nội dung quảng cáo, tin tức hoặc thuyết minh",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 206,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-m-nh-d-ng-61947d641c159f3c2c313dea-9085980e7e4a.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam miền Bắc cao, mạnh mẽ, dứt khoát. Dùng cho quảng cáo, tin tức và thuyết minh cần lực.",
+    "en": "Strong, decisive, higher-pitched Northern male voice. For ads, news and forceful voice-overs."
+   },
+   "best_for": [
+    "ads",
+    "news",
+    "youtube"
+   ],
+   "tone": [
+    "strong",
+    "energetic"
+   ],
+   "topics": [
+    "khuyến mãi",
+    "thuyết minh"
+   ],
+   "pitch": "high"
+  }
+ },
+ {
+  "name": "hn-anh-kh-i-646b478406d76f2addd3cefd",
+  "voice_id": "vi-hn-anh-khoi-2",
+  "audio_file": "hn-anh-kh-i-646b478406d76f2addd3cefd.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai.",
+  "demo_text": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai.",
+  "display_name": "HN - Anh Khôi (kể chuyện)",
+  "gender": "male",
+  "age": "old",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam trầm, nhấn nhá và đầy truyền cảm, phù hợp với các nội dung kể chuyện, lịch sử, phật pháp",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 207,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-anh-kh-i-646b478406d76f2addd3cefd-b7e737ec2f1f.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam lớn tuổi miền Bắc, trầm và nhấn nhá. Dùng cho kể chuyện, lịch sử và Phật pháp.",
+    "en": "Deep older Northern male voice with careful emphasis. For storytelling, history and Buddhist teachings."
+   },
+   "best_for": [
+    "audiobook",
+    "spiritual"
+   ],
+   "tone": [
+    "deep",
+    "expressive"
+   ],
+   "topics": [
+    "lịch sử",
+    "phật pháp"
+   ],
+   "pitch": "low",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "khanh-tu-storyteller-and-characters-aNgyJM3HqLEAaxmXxG1V",
+  "voice_id": "vi-khanh-tu-storyteller-and-characters",
+  "audio_file": "khanh-tu-storyteller-and-characters-aNgyJM3HqLEAaxmXxG1V.wav",
+  "has_transcript": true,
+  "transcript_preview": "Giọng nói này phù hợp với nhân vật kể chuyện phụ nữ trung niên dùng đồng bằng sông Cửu Long.",
+  "demo_text": "Giọng nói này phù hợp với nhân vật kể chuyện phụ nữ trung niên dùng đồng bằng sông Cửu Long.",
+  "display_name": "Khánh Tú - Kể chuyện và Lồng nhân vật",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "characters_animation",
+  "category": "professional",
+  "description": "The woman's voice, typical of the Mekong Delta, tells the story in a genuine, down-to-earth manner.",
+  "cloned_by_count": 1861,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 208,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/khanh-tu-storyteller-and-characters-aNgyJM3HqLEAaxmXxG1V-ff0a12355ea8.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ miền Tây mộc mạc, kể chậm và chân chất. Dùng cho chuyện quê, chuyện đời và lồng tiếng nhân vật.",
+    "en": "Down-to-earth Mekong Delta female voice, slow and genuine. For countryside tales, life stories and character voices."
+   },
+   "best_for": [
+    "audiobook",
+    "character"
+   ],
+   "tone": [
+    "natural"
+   ],
+   "topics": [
+    "miền Tây",
+    "chuyện quê",
+    "lồng nhân vật"
+   ],
+   "pitch": "medium",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "kim-storytelling-calm-real-voice-g0UtKHMoHYe4SHQobaIL",
+  "voice_id": "vi-kim-storytelling-calm-real-voice",
+  "audio_file": "kim-storytelling-calm-real-voice-g0UtKHMoHYe4SHQobaIL.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Thời gian là vàng, không ai giàu ba họ, không ai khó ba đời.",
+  "demo_text": "Thời gian là vàng, không ai giàu ba họ, không ai khó ba đời.",
+  "display_name": "Kim - Kể chuyện, Điềm tĩnh, Chân thực",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "A soft yet powerful emotional female voice with deep storytelling ability.Blends calm, soothing tones with raw emotion and subtle attitude, making it perfect for modern storytelling content.Ideal for Social Media, short films, and emotional narratives that need to feel real and human.",
+  "cloned_by_count": 4136,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 209,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/kim-storytelling-calm-real-voice-g0UtKHMoHYe4SHQobaIL-c578f6d76f97.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ miền Nam điềm tĩnh, chân thực, có chiều sâu cảm xúc. Dùng cho kể chuyện, tâm sự và phim ngắn.",
+    "en": "Calm, genuine Southern female voice with emotional depth. For storytelling, confessions and short films."
+   },
+   "best_for": [
+    "audiobook",
+    "social_video"
+   ],
+   "tone": [
+    "calm",
+    "expressive",
+    "natural"
+   ],
+   "topics": [
+    "phim ngắn",
+    "tâm sự"
+   ],
+   "pitch": "medium"
+  }
+ },
+ {
+  "name": "hn-anh-kh-i-61e2fd00b9c5be01b37b5e36",
+  "voice_id": "vi-hn-anh-khoi",
+  "audio_file": "hn-anh-kh-i-61e2fd00b9c5be01b37b5e36.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo...",
+  "demo_text": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo...",
+  "display_name": "HN - Anh Khôi (thuyết minh)",
+  "gender": "male",
+  "age": "old",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "high_quality",
+  "description": "Giọng nam trầm, nhấn nhá và đầy truyền cảm, phù hợp với các nội dung kể chuyện, lịch sử, phật pháp",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 210,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-anh-kh-i-61e2fd00b9c5be01b37b5e36-06cf0a9e457c.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam lớn tuổi miền Bắc, trầm, nhịp nhanh hơn bản kể chuyện. Dùng cho thuyết minh, lịch sử và Phật pháp.",
+    "en": "Deep older Northern male voice, brisker than the storytelling version. For voice-over, history and Buddhist content."
+   },
+   "best_for": [
+    "youtube",
+    "audiobook",
+    "spiritual"
+   ],
+   "tone": [
+    "deep",
+    "expressive"
+   ],
+   "topics": [
+    "lịch sử",
+    "phật pháp",
+    "phim tài liệu"
+   ],
+   "pitch": "low",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "hoa-11labs-vi",
+  "voice_id": "vi-hoa",
+  "audio_file": "hoa-11labs-vi.wav",
+  "has_transcript": true,
+  "transcript_preview": "Tôi đang thử nghiệm công nghệ nhân bản giọng nói: hôm nay trời thật đẹp, nắng vàng chảy khắp những con đường nhỏ phía trước nhà.",
+  "demo_text": "Tôi đang thử nghiệm công nghệ nhân bản giọng nói: hôm nay trời thật đẹp, nắng vàng chảy khắp những con đường nhỏ phía trước nhà.",
+  "display_name": "Hoa — Giọng nữ kể chuyện",
+  "gender": "female",
+  "age": "young",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nữ Việt nhẹ nhàng, rõ ràng. Phù hợp kể chuyện, audiobook và thuyết minh.",
+  "cloned_by_count": 500000,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 211,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/hoa-11labs-vi-ec639dd93d2d.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ nhẹ nhàng, đọc chậm và rõ. Dùng cho kể chuyện, sách nói và thuyết minh.",
+    "en": "Gentle young female voice, slow and clear. For stories, audiobooks and voice-over."
+   },
+   "best_for": [
+    "audiobook",
+    "youtube"
+   ],
+   "tone": [
+    "gentle",
+    "clear"
+   ],
+   "topics": [
+    "sách nói",
+    "thuyết minh"
+   ],
+   "pitch": "medium",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "hieu-tran-deep-warm-and-trustworthy-WVkYyTxxVgMOsw1IIVL0",
+  "voice_id": "vi-hieu-tran-deep-warm-and-trustworthy",
+  "audio_file": "hieu-tran-deep-warm-and-trustworthy-WVkYyTxxVgMOsw1IIVL0.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Một cây làm chẳng nên non, ba cây trụm lại nên hòn núi cao.",
+  "demo_text": "Một cây làm chẳng nên non, ba cây trụm lại nên hòn núi cao.",
+  "display_name": "Hiếu Trần - Trầm ấm, Đáng tin cậy",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "characters_animation",
+  "category": "professional",
+  "description": "Tran Hieu - Middle-aged Male voice. Great for Character in a story.",
+  "cloned_by_count": 7032,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 212,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hieu-tran-deep-warm-and-trustworthy-WVkYyTxxVgMOsw1IIVL0-a0716bed81b9.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trung niên miền Bắc, ấm và đáng tin. Dùng cho nhân vật trong truyện và lời kể.",
+    "en": "Warm, trustworthy middle-aged Northern male voice. For story characters and narration."
+   },
+   "best_for": [
+    "character",
+    "audiobook"
+   ],
+   "tone": [
+    "warm"
+   ],
+   "topics": [
+    "nhân vật trong truyện"
+   ],
+   "pitch": "high"
+  }
+ },
+ {
+  "name": "bao-ngoc-gentle-calm-genuine-bGrXyJJO3GAb4CT9ltbv",
+  "voice_id": "vi-bao-ngoc-gentle-calm-genuine",
+  "audio_file": "bao-ngoc-gentle-calm-genuine-bGrXyJJO3GAb4CT9ltbv.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Bạn có thể dùng giọng nói này để làm clip review, kể chuyện hoặc du lịch đều được. Chúc bạn xây kênh thành công!",
+  "demo_text": "Bạn có thể dùng giọng nói này để làm clip review, kể chuyện hoặc du lịch đều được. Chúc bạn xây kênh thành công!",
+  "display_name": "Bảo Ngọc - Nhẹ nhàng, Điềm tĩnh, Chân thật",
+  "gender": "female",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "social_media",
+  "category": "professional",
+  "description": "A gentle Southern Vietnamese female voice, suitable for review, storytelling, and travel videos.",
+  "cloned_by_count": 33,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 213,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/bao-ngoc-gentle-calm-genuine-bGrXyJJO3GAb4CT9ltbv-6bde5be55f89.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Nam nhẹ nhàng, gần gũi. Dùng cho video review, vlog du lịch và kể chuyện.",
+    "en": "Gentle, approachable young Southern female voice. For reviews, travel vlogs and stories."
+   },
+   "best_for": [
+    "social_video",
+    "audiobook",
+    "youtube"
+   ],
+   "tone": [
+    "gentle",
+    "calm",
+    "natural",
+    "friendly"
+   ],
+   "topics": [
+    "du lịch",
+    "vlog",
+    "review sản phẩm"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "lam-ngo-natural-friendly-voice-z52gEIoQzfRHDNXFBlUl",
+  "voice_id": "vi-lam-ngo-natural-friendly-voice",
+  "audio_file": "lam-ngo-natural-friendly-voice-z52gEIoQzfRHDNXFBlUl.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Lời nói chẳng mắc tiền mua, lựa lời mà nói cho vừa lòng nhau.",
+  "demo_text": "Lời nói chẳng mắc tiền mua, lựa lời mà nói cho vừa lòng nhau.",
+  "display_name": "Lâm Ngô - Tự nhiên, Thân thiện",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi",
+   "fr",
+   "bg",
+   "no",
+   "hr",
+   "tr",
+   "ar",
+   "hi",
+   "uk",
+   "es",
+   "nl",
+   "ta",
+   "ms",
+   "ro"
+  ],
+  "use_case": "conversational",
+  "category": "professional",
+  "description": "A natural male voice from Southern Vietnam. Smooth and resonant, it creates an intimate yet profound atmosphere—much like a personal conversation.",
+  "cloned_by_count": 885,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 214,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/lam-ngo-natural-friendly-voice-z52gEIoQzfRHDNXFBlUl-0380340281fe.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam miền Nam trầm, tự nhiên như đang trò chuyện. Dùng cho podcast, tâm sự và hội thoại.",
+    "en": "Low Southern male voice, as natural as a private chat. For podcasts, heart-to-heart talks and dialogue."
+   },
+   "best_for": [
+    "podcast",
+    "assistant"
+   ],
+   "tone": [
+    "natural",
+    "friendly",
+    "deep"
+   ],
+   "topics": [
+    "trò chuyện",
+    "tâm sự"
+   ],
+   "pitch": "low"
+  }
+ },
+ {
+  "name": "kien-thuc-thu-vi-hot-youtube",
+  "voice_id": "vi-kien-thuc-thu-vi-hot-youtube",
+  "audio_file": "kien-thuc-thu-vi-hot-youtube.wav",
+  "has_transcript": true,
+  "transcript_preview": "Chào các bạn, cuộc chiến tại Ukraine giờ thật sự khác xa chiến tranh ngày xưa. Nhiều bạn trên mạng vẫn bình luận rằng ngày xưa Việt Nam đánh thắng quân Mông Nguyên lớn gấp mấy lần, thì giờ sợ quái gì đối thủ nào. Tuy nhiên, tìm hiểu chiến tranh hiện đại bây giờ thì có thể nhiều người sẽ phải nghĩ lại.",
+  "demo_text": "Chào các bạn, cuộc chiến tại Ukraine giờ thật sự khác xa chiến tranh ngày xưa.",
+  "display_name": "Kiến Thức Thú Vị – Hot YouTube",
+  "gender": "female",
+  "age": "adult",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "high_quality",
+  "description": "Giọng nữ truyền cảm hứng, nhịp nhanh và cuốn hút — chất kiến thức thú vị trên YouTube, phù hợp video giải thích, bình luận xã hội và nội dung ngắn.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 215,
+  "preview_url": "https://media.saydi.ai/voice-preview/sample/kien-thuc-thu-vi-hot-youtube-14c6efd5829e.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ cuốn hút, truyền cảm hứng, kiểu kênh kiến thức YouTube. Dùng cho video giải thích và bình luận xã hội.",
+    "en": "Engaging, inspiring female voice in the style of YouTube knowledge channels. For explainers and social commentary."
+   },
+   "best_for": [
+    "youtube",
+    "social_video",
+    "elearning"
+   ],
+   "tone": [
+    "energetic",
+    "expressive"
+   ],
+   "topics": [
+    "giải thích",
+    "bình luận xã hội"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "m-nh-d-ng-2-0-beta-69c66ffbd79f4f7e6ce7ce36",
+  "voice_id": "vi-manh-dung-2-0-beta",
+  "audio_file": "m-nh-d-ng-2-0-beta-69c66ffbd79f4f7e6ce7ce36.wav",
+  "has_transcript": true,
+  "transcript_preview": "Người tham gia học cách kiên trì, giữ vững tinh thần và tiến lên. Họ hướng tới vạch đích với khát khao chiến thắng và niềm hứng khởi khi vượt qua chính mình.",
+  "demo_text": "Người tham gia học cách kiên trì, giữ vững tinh thần và tiến lên. Họ hướng tới vạch đích với khát khao chiến thắng và niềm hứng khởi khi vượt qua chính mình.",
+  "display_name": "Mạnh Dũng 2.0 (Beta)",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "advertisement",
+  "category": "high_quality",
+  "description": "Giọng nam mạnh mẽ, nhấn nhá linh hoạt, phù hợp với các nội dung quảng cáo, tin tức hoặc thuyết minh",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 216,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/m-nh-d-ng-2-0-beta-69c66ffbd79f4f7e6ce7ce36-8fdbeb0e1d2f.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam miền Bắc mạnh mẽ, nhanh, nhấn nhá linh hoạt. Dùng cho quảng cáo, tin tức và thuyết minh.",
+    "en": "Strong, fast Northern male voice with flexible emphasis. For ads, news and voice-over."
+   },
+   "best_for": [
+    "ads",
+    "news",
+    "youtube"
+   ],
+   "tone": [
+    "strong",
+    "energetic"
+   ],
+   "topics": [
+    "khuyến mãi",
+    "thuyết minh"
+   ],
+   "pitch": "high",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "trung-caha-clear-firm-and-informative-ueSxRO0nLF1bj93J2hVt",
+  "voice_id": "vi-trung-caha-clear-firm-and-informative",
+  "audio_file": "trung-caha-clear-firm-and-informative-ueSxRO0nLF1bj93J2hVt.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Lợi nói chẳng mất tiền mua, lựa lợi mà nói cho vua lòng nhau.",
+  "demo_text": "Lợi nói chẳng mất tiền mua, lựa lợi mà nói cho vua lòng nhau.",
+  "display_name": "Trung Caha - Rõ ràng, Dứt khoát, Nhiều thông tin",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi",
+   "pt",
+   "es",
+   "it",
+   "hi",
+   "ru",
+   "ro",
+   "zh",
+   "ko",
+   "en",
+   "hr",
+   "sv",
+   "no",
+   "da"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Trung Caha - Middle aged Vietnamese male voice. Great for conversations. Miền Bắc.",
+  "cloned_by_count": 81777,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 217,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/trung-caha-clear-firm-and-informative-ueSxRO0nLF1bj93J2hVt-d575bb4a0f05.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trung niên miền Bắc rõ ràng, dứt khoát. Dùng cho hội thoại và video cung cấp thông tin.",
+    "en": "Clear, firm middle-aged Northern male voice. For dialogue and informative videos."
+   },
+   "best_for": [
+    "assistant",
+    "youtube"
+   ],
+   "tone": [
+    "clear",
+    "strong"
+   ],
+   "topics": [
+    "trò chuyện",
+    "cung cấp thông tin"
+   ],
+   "pitch": "low"
+  }
+ },
+ {
+  "name": "sg-th-o-trinh-632c3cbde5a553c69f3207ed",
+  "voice_id": "vi-sg-thao-trinh-2",
+  "audio_file": "sg-th-o-trinh-632c3cbde5a553c69f3207ed.wav",
+  "has_transcript": true,
+  "transcript_preview": "Chào mừng đến với website của chúng tôi. Đây là trang web cung cấp một giải pháp văn bản thành giọng nói, trên cơ sở.",
+  "demo_text": "Chào mừng đến với website của chúng tôi. Đây là trang web cung cấp một giải pháp văn bản thành giọng nói, trên cơ sở.",
+  "display_name": "SG - Thảo Trinh (hội thoại)",
+  "gender": "female",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Giọng nữ nhẹ nhàng, chậm rãi, nhấn nhá phù hợp với các nội dung thuyết minh, kể chuyện, podcast, sách nói.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 218,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/sg-th-o-trinh-632c3cbde5a553c69f3207ed-811d6cd5912f.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Nam nhẹ nhàng, tự nhiên như trò chuyện. Dùng cho podcast, thuyết minh và sách nói.",
+    "en": "Gentle, conversational young Southern female voice. For podcasts, voice-over and audiobooks."
+   },
+   "best_for": [
+    "podcast",
+    "youtube",
+    "audiobook"
+   ],
+   "tone": [
+    "gentle",
+    "natural"
+   ],
+   "topics": [
+    "hội thoại",
+    "thuyết minh"
+   ],
+   "pitch": "high",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "phuong-smooth-comforting-and-gentle-deC6NEXcbavaVWbzjgzb",
+  "voice_id": "vi-phuong-smooth-comforting-and-gentle",
+  "audio_file": "phuong-smooth-comforting-and-gentle-deC6NEXcbavaVWbzjgzb.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Trăng lên đỉnh núi, gió nhẹ đưa hương; người yên giấc ngủ, mộng lành theo mây.",
+  "demo_text": "Trăng lên đỉnh núi, gió nhẹ đưa hương; người yên giấc ngủ, mộng lành theo mây.",
+  "display_name": "Phương - Mượt mà, Xoa dịu, Nhẹ nhàng",
+  "gender": "female",
+  "age": "young",
+  "accent": "central",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "advertisement",
+  "category": "professional",
+  "description": "Silky Phuong - Smooth Female Vietnamese - A silky-smooth Vietnamese female voice designed to comfort and captivate. Gentle, soothing, and natural, this voice is perfect for storytelling, audiobooks, bedtime tales, and meditation content. Its calm tone also makes it ideal for advertisements, brand videos, and social media campaigns that aim to inspire trust and relaxation. Best used when you want listeners to feel at ease, immersed, and emotionally connected.",
+  "cloned_by_count": 11596,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 219,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/phuong-smooth-comforting-and-gentle-deC6NEXcbavaVWbzjgzb-272adf0a7e8a.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ miền Trung mượt, chậm, xoa dịu. Dùng cho thiền, truyện ru ngủ, sách nói và video thương hiệu nhẹ nhàng.",
+    "en": "Silky, slow and soothing Central female voice. For meditation, bedtime tales, audiobooks and gentle brand videos."
+   },
+   "best_for": [
+    "audiobook",
+    "ads",
+    "spiritual",
+    "social_video"
+   ],
+   "tone": [
+    "gentle",
+    "calm",
+    "natural"
+   ],
+   "topics": [
+    "thiền",
+    "ru ngủ",
+    "chữa lành",
+    "video thương hiệu"
+   ],
+   "pitch": "low",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "nhung-clear-formal-and-professional-jpmnSYDOADVEpZksbLmc",
+  "voice_id": "vi-nhung-clear-formal-and-professional",
+  "audio_file": "nhung-clear-formal-and-professional-jpmnSYDOADVEpZksbLmc.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Đây là Đài Tiếng Nói Việt Nam, phát thanh từ thủ đô Hà Nội, nước Cộng hòa Xã hội Chủ nghĩa Việt Nam.",
+  "demo_text": "Đây là Đài Tiếng Nói Việt Nam, phát thanh từ thủ đô Hà Nội, nước Cộng hòa Xã hội Chủ nghĩa Việt Nam.",
+  "display_name": "Nhung - Rõ ràng, Trang trọng, Chuyên nghiệp",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "entertainment_tv",
+  "category": "professional",
+  "description": "Nhung - Young woman from Hanoi with a Northern accent. Used for formal settings, such as narration, and broadcasting. Miền Bắc.",
+  "cloned_by_count": 5501,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 220,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/nhung-clear-formal-and-professional-jpmnSYDOADVEpZksbLmc-42f1996bafcf.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ Hà Nội trang trọng, rõ ràng. Dùng cho phát thanh, lời dẫn chính thức và thuyết minh.",
+    "en": "Formal, clear Hanoi female voice. For broadcasting, official announcements and narration."
+   },
+   "best_for": [
+    "news",
+    "youtube"
+   ],
+   "tone": [
+    "clear",
+    "professional",
+    "serious"
+   ],
+   "topics": [
+    "lời dẫn sự kiện",
+    "phát thanh"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "hn-ng-n-h-66d030a038adacc5038d7150",
+  "voice_id": "vi-hn-ngan-ha",
+  "audio_file": "hn-ng-n-h-66d030a038adacc5038d7150.wav",
+  "has_transcript": true,
+  "transcript_preview": "gọi tự động, hệ thống thông báo công khai, trợ lý ảo, tin tức âm thanh, podcast, sách âm thanh và tường thuật phim.",
+  "demo_text": null,
+  "display_name": "HN - Ngân Hà",
+  "gender": "female",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "characters_animation",
+  "category": "high_quality",
+  "description": "Giọng bé gái trong trẻo, dễ thương, phù hợp với các nội dung giáo dục, sách nói, truyện cổ tích, video học tập.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 221,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-ng-n-h-66d030a038adacc5038d7150-bba4b4e0481e.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng bé gái trong trẻo, dễ thương. Dùng cho truyện cổ tích, video học tập và nội dung thiếu nhi.",
+    "en": "Clear, adorable little-girl voice. For fairy tales, learning videos and children's content."
+   },
+   "best_for": [
+    "kids",
+    "audiobook",
+    "character"
+   ],
+   "tone": [
+    "cute",
+    "bright"
+   ],
+   "topics": [
+    "truyện cổ tích",
+    "video học tập"
+   ],
+   "pitch": "high",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "dai-duc-na-tien-phat-phap",
+  "voice_id": "vi-dai-duc-na-tien-phat-phap",
+  "audio_file": "dai-duc-na-tien-phat-phap.wav",
+  "has_transcript": true,
+  "transcript_preview": "Dĩ như người có kính thủy tinh, có ánh nắng mặt trời, lại có người cầm kính ấy chiếu lên đống cỏ khô, rơm khô, thì có thể tạo ra lửa được chăng? Dĩ như có gương soi, có người đứng trước gương, có ánh sáng thì có hình người hiện ra trong gương không.",
+  "demo_text": "Dĩ như người có kính thủy tinh, có ánh nắng mặt trời, lại có người cầm kính ấy chiếu lên đống cỏ khô, rơm khô, thì có thể tạo ra lửa được chăng?",
+  "display_name": "Đại đức Na Tiên - Phật Pháp",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam trầm ấm, chậm rãi kể chuyện Phật pháp — phù hợp kinh điển, thiền, truyện Đại đức Na Tiên và nội dung tâm linh.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 222,
+  "preview_url": null,
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam ấm, tĩnh, kể chuyện Phật pháp. Dùng cho kinh điển, thiền và nội dung tâm linh.",
+    "en": "Warm, tranquil male voice for Buddhist stories. For scriptures, meditation and spiritual content."
+   },
+   "best_for": [
+    "spiritual",
+    "audiobook"
+   ],
+   "tone": [
+    "warm",
+    "calm"
+   ],
+   "topics": [
+    "kinh điển",
+    "thiền",
+    "phật pháp"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "vi-n-narrative-warm-and-clear-iSFxP4Z6YNcx9OXl62Ic",
+  "voice_id": "vi-vien-narrative-warm-and-clear",
+  "audio_file": "vi-n-narrative-warm-and-clear-iSFxP4Z6YNcx9OXl62Ic.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Cái khó nó cái khôn, trong cái rủi có cái may.",
+  "demo_text": "Cái khó nó cái khôn, trong cái rủi có cái may.",
+  "display_name": "Viên - Giọng kể, Ấm áp, Rõ ràng",
+  "gender": "female",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "Ánh Viên - Narrative, warm, clear voice, suitable for reading books.",
+  "cloned_by_count": 19953,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 223,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/vi-n-narrative-warm-and-clear-iSFxP4Z6YNcx9OXl62Ic-6215400f68ab.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Bắc ấm, rõ, đọc đều. Dùng cho sách nói và bài đọc.",
+    "en": "Warm, clear and even young Northern female voice. For audiobooks and readings."
+   },
+   "best_for": [
+    "audiobook",
+    "elearning"
+   ],
+   "tone": [
+    "warm",
+    "clear"
+   ],
+   "topics": [
+    "sách nói"
+   ],
+   "pitch": "medium"
+  }
+ },
+ {
+  "name": "hn-thanh-long-61dceb25ad6e3f747603ba3a",
+  "voice_id": "vi-hn-thanh-long",
+  "audio_file": "hn-thanh-long-61dceb25ad6e3f747603ba3a.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai,",
+  "demo_text": null,
+  "display_name": "HN - Thanh Long",
+  "gender": "male",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam nhẹ nhàng, điềm tĩnh, nhịp điệu ổn định, phù hợp với các thể loại kể chuyện thiếu nhi, sách nói, podcast chữa lành",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 224,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-thanh-long-61dceb25ad6e3f747603ba3a-77f19a07940c.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Bắc nhẹ nhàng, điềm tĩnh. Dùng cho podcast chữa lành, sách nói và kể chuyện thiếu nhi.",
+    "en": "Gentle, calm young Northern male voice. For healing podcasts, audiobooks and children's stories."
+   },
+   "best_for": [
+    "audiobook",
+    "podcast",
+    "kids"
+   ],
+   "tone": [
+    "gentle",
+    "calm"
+   ],
+   "topics": [
+    "chữa lành",
+    "kể chuyện thiếu nhi"
+   ],
+   "pitch": "medium",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "th-o-soft-calm-and-gentle-558B1EcdabtcSdleer40",
+  "voice_id": "vi-thao-soft-calm-and-gentle",
+  "audio_file": "th-o-soft-calm-and-gentle-558B1EcdabtcSdleer40.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Tôi bước lên gác xép, ánh sáng rơi từ ô cửa nhỏ, xiên vào bụi như những sợi chỉ bạc.",
+  "demo_text": "Tôi bước lên gác xép, ánh sáng rơi từ ô cửa nhỏ, xiên vào bụi như những sợi chỉ bạc.",
+  "display_name": "Thảo - Dịu dàng, Điềm tĩnh, Nhẹ nhàng",
+  "gender": "female",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Mai Thảo - Young Vietnamese woman with a soft Northern accent, ideal for TVCs and storytelling.",
+  "cloned_by_count": 61978,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 225,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/th-o-soft-calm-and-gentle-558B1EcdabtcSdleer40-4e7b27713817.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Bắc dịu dàng, đọc chậm. Dùng cho kể chuyện và TVC nhẹ nhàng.",
+    "en": "Soft, slow young Northern female voice. For storytelling and gentle TV commercials."
+   },
+   "best_for": [
+    "audiobook",
+    "ads"
+   ],
+   "tone": [
+    "gentle",
+    "calm"
+   ],
+   "topics": [
+    "tvc",
+    "chữa lành"
+   ],
+   "pitch": "medium",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "lam-calm-friendly-warm-ZdNc129jkL4w9IxtYipm",
+  "voice_id": "vi-lam-calm-friendly-warm",
+  "audio_file": "lam-calm-friendly-warm-ZdNc129jkL4w9IxtYipm.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Công trà như núi Thái Sơn, nghĩa mẹ như nước trong nguồn chảy ra.",
+  "demo_text": "Công trà như núi Thái Sơn, nghĩa mẹ như nước trong nguồn chảy ra.",
+  "display_name": "Lâm - Điềm tĩnh, Thân thiện, Ấm áp",
+  "gender": "male",
+  "age": "young",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "social_media",
+  "category": "professional",
+  "description": "Clear and engaging Vietnamese male voice, ideal for narration and storytelling. Features a natural tone, smooth delivery, and consistent clarity.",
+  "cloned_by_count": 419,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 226,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/lam-calm-friendly-warm-ZdNc129jkL4w9IxtYipm-bb88d4706ee8.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ điềm tĩnh, ấm, rõ và đều. Dùng cho lời dẫn video và kể chuyện.",
+    "en": "Calm, warm, clear and even young male voice. For video narration and storytelling."
+   },
+   "best_for": [
+    "youtube",
+    "audiobook",
+    "social_video"
+   ],
+   "tone": [
+    "calm",
+    "friendly",
+    "warm",
+    "clear"
+   ],
+   "topics": [
+    "lời dẫn"
+   ],
+   "pitch": "medium"
+  }
+ },
+ {
+  "name": "minh-warm-calm-and-intelligent-IZKDEBDVLx4BnFc8W03D",
+  "voice_id": "vi-minh-warm-calm-and-intelligent",
+  "audio_file": "minh-warm-calm-and-intelligent-IZKDEBDVLx4BnFc8W03D.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Này, để anh chị cho em cách làm phần này nhé. Thật ra không khó đâu, chỉ cần hiểu đúng 1 bước là giải được hết.",
+  "demo_text": "Này, để anh chị cho em cách làm phần này nhé. Thật ra không khó đâu, chỉ cần hiểu đúng 1 bước là giải được hết.",
+  "display_name": "Minh - Ấm áp, Điềm tĩnh, Trí tuệ",
+  "gender": "male",
+  "age": "young",
+  "accent": "central",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "Anh Minh – Gentle Senior Tutor Voice - Anh Minh Học Trưởng is a warm, calm, and intelligent Vietnamese male voice designed to sound like the older senior who teaches you homework with patience and clarity. \n\nPerfect for educational content, study guides, explainer videos, e-learning, revision notes, Social media learning channels, and academic storytelling, Anh Minh brings a sense of trust and comfort that helps listeners stay focused and motivated.",
+  "cloned_by_count": 1531,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 227,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/minh-warm-calm-and-intelligent-IZKDEBDVLx4BnFc8W03D-11337722eeab.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Trung ấm, kiên nhẫn như đàn anh kèm học. Dùng cho bài giảng, ôn tập và video giải thích.",
+    "en": "Warm, patient young Central male voice, like an older student tutoring you. For lessons, revision and explainers."
+   },
+   "best_for": [
+    "elearning",
+    "youtube",
+    "social_video"
+   ],
+   "tone": [
+    "warm",
+    "calm",
+    "clear"
+   ],
+   "topics": [
+    "ôn thi",
+    "hướng dẫn học",
+    "giảng bài"
+   ],
+   "pitch": "low",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "vua-mi-tien-phat-phap",
+  "voice_id": "vi-vua-mi-tien-phat-phap",
+  "audio_file": "vua-mi-tien-phat-phap.wav",
+  "has_transcript": true,
+  "transcript_preview": "Sau khi làm lễ xuất gia xong, ngài đã trưởng lão, A Sa Quýt Ta, dân du về chùa Ni Daka mà ngài từng ở trước đây. Các vị A La Hán khác chia nhau đi nhiều phương, hoặc dời vào các hang động sâu trong tuyết xuân.",
+  "demo_text": "Sau khi làm lễ xuất gia xong, ngài đã trưởng lão, A Sa Quýt Ta, dân du về chùa Ni Daka mà ngài từng ở trước đây.",
+  "display_name": "Vua Mi Tiên - Phật Pháp",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "vietnamese",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam trầm ấm kể chuyện Phật pháp, rõ ràng và tĩnh tại — phù hợp video kể chuyện kinh điển, thiền và nội dung Phật giáo.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 228,
+  "preview_url": null,
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trầm ấm, rõ và tĩnh tại. Dùng cho kể chuyện Phật giáo, kinh điển và thiền.",
+    "en": "Deep, warm, clear and serene male voice. For Buddhist stories, scriptures and meditation."
+   },
+   "best_for": [
+    "spiritual",
+    "audiobook"
+   ],
+   "tone": [
+    "deep",
+    "warm",
+    "calm",
+    "clear"
+   ],
+   "topics": [
+    "kinh điển",
+    "thiền",
+    "phật pháp"
+   ],
+   "pitch": "low",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "hn-mai-ph-ng-61947d641c159f3c2c313de3",
+  "voice_id": "vi-hn-mai-phuong",
+  "audio_file": "hn-mai-ph-ng-61947d641c159f3c2c313de3.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo,",
+  "demo_text": null,
+  "display_name": "HN - Mai Phương",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "high_quality",
+  "description": "Giọng nữ trung niên ấm áp, chững chạc, sâu sắc, phù hợp đọc các bản tin, phóng sự, sách nói",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 229,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-mai-ph-ng-61947d641c159f3c2c313de3-182fd5ab13cd.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ miền Bắc ấm, chững chạc, sâu sắc. Dùng cho bản tin, phóng sự và sách nói.",
+    "en": "Warm, mature and thoughtful Northern female voice. For bulletins, reports and audiobooks."
+   },
+   "best_for": [
+    "news",
+    "audiobook",
+    "youtube"
+   ],
+   "tone": [
+    "warm",
+    "serious",
+    "deep"
+   ],
+   "topics": [
+    "phóng sự"
+   ],
+   "pitch": "low",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "hoa-smooth-gentle-and-poetic-5g2DMFQF8xR0KmnuNr4U",
+  "voice_id": "vi-hoa-smooth-gentle-and-poetic",
+  "audio_file": "hoa-smooth-gentle-and-poetic-5g2DMFQF8xR0KmnuNr4U.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Tôi ngạc nhiên với giọng nói này trên V3 của ElevenLabs, nó là tôi, wow.",
+  "demo_text": null,
+  "display_name": "Hoa - Mượt mà, Nhẹ nhàng, Giàu chất thơ",
+  "gender": "female",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Hoa mùa xuân - Young female voice from southern Vietnam.",
+  "cloned_by_count": 9925,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 230,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hoa-smooth-gentle-and-poetic-5g2DMFQF8xR0KmnuNr4U-ad07505bbfa9.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Nam cao, mượt, rất chậm và giàu chất thơ. Dùng cho đọc thơ, tản văn và kể chuyện nhẹ.",
+    "en": "High, smooth and very slow young Southern female voice with a poetic feel. For poetry, essays and light stories."
+   },
+   "best_for": [
+    "audiobook"
+   ],
+   "tone": [
+    "gentle",
+    "calm",
+    "expressive"
+   ],
+   "topics": [
+    "đọc thơ",
+    "tản văn"
+   ],
+   "pitch": "high",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "liam-warm-thoughtful-and-determined-7XOKiK112QRZRSLbCfMc",
+  "voice_id": "vi-liam-warm-thoughtful-and-determined",
+  "audio_file": "liam-warm-thoughtful-and-determined-7XOKiK112QRZRSLbCfMc.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Đoàn kết thì sống, chia rẽ thì chết; một lòng một giả.",
+  "demo_text": "Đoàn kết thì sống, chia rẽ thì chết; một lòng một giả.",
+  "display_name": "Liam - Ấm áp, Sâu sắc, Quyết đoán",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "professional",
+  "description": "Azzla - Middle-aged Vietnamese male voice. Great for conversation.",
+  "cloned_by_count": 21543,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 231,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/liam-warm-thoughtful-and-determined-7XOKiK112QRZRSLbCfMc-0bcb38bdbbe9.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trung niên miền Bắc ấm, sâu sắc, quyết đoán. Dùng cho hội thoại và podcast.",
+    "en": "Warm, thoughtful and determined middle-aged Northern male voice. For dialogue and podcasts."
+   },
+   "best_for": [
+    "assistant",
+    "podcast"
+   ],
+   "tone": [
+    "warm",
+    "strong"
+   ],
+   "topics": [
+    "trò chuyện"
+   ],
+   "pitch": "medium"
+  }
+ },
+ {
+  "name": "hn-h-chi-668c1197edd8550e34ca1ffc",
+  "voice_id": "vi-hn-ha-chi",
+  "audio_file": "hn-h-chi-668c1197edd8550e34ca1ffc.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai,",
+  "demo_text": null,
+  "display_name": "HN - Hà Chi",
+  "gender": "female",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nữ chậm rãi, nhấn nhá tự nhiên, phù hợp cho thuyết minh, đọc tin tức hoặc trình bày nội dung chuyên nghiệp",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 232,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-h-chi-668c1197edd8550e34ca1ffc-2c3e084ede13.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Bắc nhấn nhá tự nhiên, chuyên nghiệp. Dùng cho thuyết minh, đọc tin và thuyết trình.",
+    "en": "Professional young Northern female voice with natural emphasis. For voice-over, news and presentations."
+   },
+   "best_for": [
+    "youtube",
+    "news",
+    "audiobook"
+   ],
+   "tone": [
+    "professional",
+    "natural"
+   ],
+   "topics": [
+    "thuyết trình",
+    "doanh nghiệp"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "quyen-ru-f966mdF5njWREvreUG07",
+  "voice_id": "vi-quyen-ru",
+  "audio_file": "quyen-ru-f966mdF5njWREvreUG07.wav",
+  "has_transcript": true,
+  "transcript_preview": "Xin chào, đây là giọng nói của mình trên ElevenLabs, giọng này phù hợp cho video, podcast, thuyết minh và trợ lý ảo.",
+  "demo_text": null,
+  "display_name": "Quyến Rũ",
+  "gender": "male",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Charming southern accent.",
+  "cloned_by_count": 4067,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 233,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/quyen-ru-f966mdF5njWREvreUG07-adff838d5bee.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam miền Nam trầm, chậm và quyến rũ. Dùng cho kể chuyện và lời tự sự.",
+    "en": "Deep, slow and charming Southern male voice. For storytelling and monologues."
+   },
+   "best_for": [
+    "audiobook"
+   ],
+   "tone": [
+    "deep"
+   ],
+   "topics": [
+    "lời dẫn quyến rũ",
+    "tâm sự đêm khuya"
+   ],
+   "pitch": "low",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "ng-n-nguy-n-inspirational-narrator-DvG3I1kDzdBY3u4EzYh6",
+  "voice_id": "vi-ngan-nguyen-inspirational-narrator",
+  "audio_file": "ng-n-nguy-n-inspirational-narrator-DvG3I1kDzdBY3u4EzYh6.wav",
+  "has_transcript": true,
+  "transcript_preview": "Mình. Bạn sẽ thấy bên trong đã luôn có đủ sức mạnh, tình thương, và cả câu trả lời.",
+  "demo_text": "Mình. Bạn sẽ thấy bên trong đã luôn có đủ sức mạnh, tình thương, và cả câu trả lời.",
+  "display_name": "Ngân Nguyễn - Giọng dẫn truyền cảm hứng",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Nguyễn Ngân - Warm Mid-Bright Inspirational Narrator - A clear and expressive mid-high female voice, ideal for storytelling, podcasting, emotional narration, and professional presentations. It balances brightness with emotional depth, perfect for commercials, e-learning, personal intros, and digital content. This voice inspires trust, evokes emotion, and brings your message to life with warmth and clarity.",
+  "cloned_by_count": 65149,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 234,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/ng-n-nguy-n-inspirational-narrator-DvG3I1kDzdBY3u4EzYh6-f3e5f4f08f52.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ ấm, chậm, truyền cảm hứng. Dùng cho podcast, lời dẫn cảm xúc, quảng cáo và thuyết trình.",
+    "en": "Warm, slow, inspirational female voice. For podcasts, emotional narration, ads and presentations."
+   },
+   "best_for": [
+    "podcast",
+    "audiobook",
+    "ads",
+    "elearning"
+   ],
+   "tone": [
+    "expressive",
+    "warm",
+    "clear"
+   ],
+   "topics": [
+    "truyền cảm hứng",
+    "thuyết trình"
+   ],
+   "pitch": "low",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "owen-deep-smooth-and-resonant-rBPOXJ1BAFm78yP1UmBB",
+  "voice_id": "vi-owen-deep-smooth-and-resonant",
+  "audio_file": "owen-deep-smooth-and-resonant-rBPOXJ1BAFm78yP1UmBB.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Giọng nói đàn ông trung tuổi người Việt Nam, nhẹ nhàng, sâu lắng, êm đẹm, phù hợp với nhiều ngành nghề.",
+  "demo_text": "Giọng nói đàn ông trung tuổi người Việt Nam, nhẹ nhàng, sâu lắng, êm đẹm, phù hợp với nhiều ngành nghề.",
+  "display_name": "Owen - Trầm, Mượt mà, Vang",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Boub Men - Narration voice.",
+  "cloned_by_count": 1112,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 235,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/owen-deep-smooth-and-resonant-rBPOXJ1BAFm78yP1UmBB-88f5f28358d8.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trung niên trầm, mượt, vang. Dùng cho lời dẫn và kể chuyện.",
+    "en": "Deep, smooth and resonant middle-aged male voice. For narration and storytelling."
+   },
+   "best_for": [
+    "youtube",
+    "audiobook"
+   ],
+   "tone": [
+    "deep"
+   ],
+   "topics": [
+    "lời dẫn",
+    "phim tài liệu"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "hu-h-ng-giang-61947d641c159f3c2c313de5",
+  "voice_id": "vi-hue-huong-giang",
+  "audio_file": "hu-h-ng-giang-61947d641c159f3c2c313de5.wav",
+  "has_transcript": true,
+  "transcript_preview": "Chào mừng đến với website của chúng tôi. Đây là trang web cung cấp một giải pháp chuyển văn bản thành giọng nói, trên cơ sở đó,",
+  "demo_text": null,
+  "display_name": "Huế - Hương Giang",
+  "gender": "female",
+  "age": "young",
+  "accent": "central",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Giọng nữ Huế mang đặc trưng nhẹ nhàng, cảm xúc, ngọt ngào, phù hợp với các hệ thống tổng đài, thuyết minh, quảng cáo, lịch sử địa phương.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 236,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hu-h-ng-giang-61947d641c159f3c2c313de5-d25ef5bd35f9.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ Huế nhẹ nhàng, ngọt ngào. Dùng cho tổng đài, thuyết minh du lịch, quảng cáo và lịch sử địa phương.",
+    "en": "Gentle, sweet female voice with a Hue accent. For call centres, travel narration, ads and local history."
+   },
+   "best_for": [
+    "assistant",
+    "youtube",
+    "ads"
+   ],
+   "tone": [
+    "gentle",
+    "sweet",
+    "expressive"
+   ],
+   "topics": [
+    "giọng Huế",
+    "xứ Huế",
+    "lịch sử địa phương",
+    "du lịch"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "tony-rising-ZvBK3ITp9pAzXbi1yZZH",
+  "voice_id": "vi-tony-rising",
+  "audio_file": "tony-rising-ZvBK3ITp9pAzXbi1yZZH.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Tony Rising, giọng đọc chuyên nghiệp cho đào tạo doanh nghiệp về e-learning: rõ ràng, đáng tin, phù hợp nội dung giáo dục.",
+  "demo_text": "Tony Rising, giọng đọc chuyên nghiệp cho đào tạo doanh nghiệp về e-learning: rõ ràng, đáng tin, phù hợp nội dung giáo dục.",
+  "display_name": "Tony Rising",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "central",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "Central Vietnamese male voice. Calm, authoritative tone built on real experience in IT Project Management and corporate training. Clear articulation with natural Central Vietnamese inflection - structured enough to command trust, warm enough for long listening sessions.\nBest for: E-learning, corporate onboarding, LMS narration, compliance training, leadership coaching, and project management courses targeting Vietnamese business audiences.",
+  "cloned_by_count": 154,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 237,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/tony-rising-ZvBK3ITp9pAzXbi1yZZH-d54535371b29.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam miền Trung điềm tĩnh, chắc chắn, đọc chậm rõ. Dùng cho đào tạo doanh nghiệp và khóa học trực tuyến.",
+    "en": "Calm, authoritative Central male voice, slow and clear. For corporate training and online courses."
+   },
+   "best_for": [
+    "elearning"
+   ],
+   "tone": [
+    "calm",
+    "professional",
+    "clear"
+   ],
+   "topics": [
+    "đào tạo doanh nghiệp",
+    "quản lý dự án"
+   ],
+   "pitch": "medium",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "huyen-clear-confident-narrator-eMZSaad4tZC98eLRlyKT",
+  "voice_id": "vi-huyen-clear-confident-narrator",
+  "audio_file": "huyen-clear-confident-narrator-eMZSaad4tZC98eLRlyKT.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Ăn qua nhờ kẻ chống cây, uống nước nhờ nguồn.",
+  "demo_text": "Ăn qua nhờ kẻ chống cây, uống nước nhờ nguồn.",
+  "display_name": "Huyền - Dẫn chuyện rõ ràng, Tự tin",
+  "gender": "female",
+  "age": "young",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Huyen - Confident Narrator - Narrative story-teller, warm female voice.",
+  "cloned_by_count": 1881,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 238,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/huyen-clear-confident-narrator-eMZSaad4tZC98eLRlyKT-6022b342416a.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ ấm, rõ, tự tin. Dùng cho dẫn chuyện và thuyết minh.",
+    "en": "Warm, clear and confident young female voice. For narration and voice-over."
+   },
+   "best_for": [
+    "audiobook",
+    "youtube"
+   ],
+   "tone": [
+    "warm",
+    "clear"
+   ],
+   "topics": [
+    "lời dẫn"
+   ],
+   "pitch": "low"
+  }
+ },
+ {
+  "name": "nam-sadoma-warm-and-professional-mJLZ5p8I7Pk81BHpKwbx",
+  "voice_id": "vi-nam-sadoma-warm-and-professional",
+  "audio_file": "nam-sadoma-warm-and-professional-mJLZ5p8I7Pk81BHpKwbx.wav",
+  "has_transcript": true,
+  "transcript_preview": "Giúp tộc bắt đặt, chậm mà chắc, cẩn tắc vô ấy nấy.",
+  "demo_text": "Giúp tộc bắt đặt, chậm mà chắc, cẩn tắc vô ấy nấy.",
+  "display_name": "Nam Sadoma - Ấm áp, Chuyên nghiệp",
+  "gender": "male",
+  "age": "young",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "Nam Sadoma - The voice of a young Vietnamese ma, warm, professional, suitable for teaching or creating content to build multiple social media channels.",
+  "cloned_by_count": 6971,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 239,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/nam-sadoma-warm-and-professional-mJLZ5p8I7Pk81BHpKwbx-16c298bc94cb.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ ấm, chuyên nghiệp. Dùng cho dạy học và xây kênh mạng xã hội.",
+    "en": "Warm, professional young male voice. For teaching and growing social channels."
+   },
+   "best_for": [
+    "elearning",
+    "social_video"
+   ],
+   "tone": [
+    "warm",
+    "professional"
+   ],
+   "topics": [
+    "xây kênh",
+    "giảng bài"
+   ],
+   "pitch": "low"
+  }
+ },
+ {
+  "name": "jade-clear-and-natural-narrator-1l0C0QA9c9jN22EmWiB0",
+  "voice_id": "vi-jade-clear-and-natural-narrator",
+  "audio_file": "jade-clear-and-natural-narrator-1l0C0QA9c9jN22EmWiB0.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Tôi sinh ra và lớn lên tại Đà Nẵng, luôn mang trong mình một niềm tự hào lớn lao là người con xứ Quảng.",
+  "demo_text": "Tôi sinh ra và lớn lên tại Đà Nẵng, luôn mang trong mình một niềm tự hào lớn lao là người con xứ Quảng.",
+  "display_name": "Jade - Dẫn chuyện rõ ràng, Tự nhiên",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "central",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Jade - Storyteller and Narrator - Professional female voice with Đà Nẵng accent. Perfect for voice-overs, narration and storytelling. Clear and neutral voice, recorded in studio. ",
+  "cloned_by_count": 8332,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 240,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/jade-clear-and-natural-narrator-1l0C0QA9c9jN22EmWiB0-f6aae5e61a2c.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ Đà Nẵng rõ, trung tính, chuyên nghiệp. Dùng cho thuyết minh, lời dẫn và kể chuyện.",
+    "en": "Clear, neutral and professional female voice with a Da Nang accent. For voice-over, narration and stories."
+   },
+   "best_for": [
+    "youtube",
+    "audiobook"
+   ],
+   "tone": [
+    "clear",
+    "natural",
+    "professional"
+   ],
+   "topics": [
+    "giọng Đà Nẵng"
+   ],
+   "pitch": "low",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "chinh-northern-male-a1l7pVQbs9gSUbJwzceV",
+  "voice_id": "vi-chinh-northern-male",
+  "audio_file": "chinh-northern-male-a1l7pVQbs9gSUbJwzceV.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Con hơn cha là nhà có phúc, mẹ hiện con thảo.",
+  "demo_text": "Con hơn cha là nhà có phúc, mẹ hiện con thảo.",
+  "display_name": "Chính - Giọng nam miền Bắc",
+  "gender": "male",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "professional",
+  "description": "Calm & Friendly male voice.",
+  "cloned_by_count": 161,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 241,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/chinh-northern-male-a1l7pVQbs9gSUbJwzceV-8369bb63e98e.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Bắc điềm tĩnh, thân thiện. Dùng cho hội thoại và trò chuyện.",
+    "en": "Calm, friendly young Northern male voice. For dialogue and casual talk."
+   },
+   "best_for": [
+    "assistant",
+    "podcast"
+   ],
+   "tone": [
+    "calm",
+    "friendly"
+   ],
+   "topics": [
+    "trò chuyện"
+   ],
+   "pitch": "medium"
+  }
+ },
+ {
+  "name": "simon-strong-clear-and-motivational-wvL4QjDMWwrrTQuXUYlw",
+  "voice_id": "vi-simon-strong-clear-and-motivational",
+  "audio_file": "simon-strong-clear-and-motivational-wvL4QjDMWwrrTQuXUYlw.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Có công mài sắt, có ngày nên kim.",
+  "demo_text": "Có công mài sắt, có ngày nên kim.",
+  "display_name": "Simon - Mạnh mẽ, Rõ ràng, Truyền động lực",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "professional",
+  "description": "Sugar-1 - A Vietnamese man's voice, around 30 years old, with a warm and strong voice.",
+  "cloned_by_count": 3474,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 242,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/simon-strong-clear-and-motivational-wvL4QjDMWwrrTQuXUYlw-4023668a2a75.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam khoảng 30 tuổi, mạnh, ấm và rõ. Dùng cho nội dung truyền động lực và trò chuyện.",
+    "en": "Strong, warm and clear male voice, around 30. For motivational content and conversation."
+   },
+   "best_for": [
+    "podcast",
+    "social_video"
+   ],
+   "tone": [
+    "strong",
+    "warm",
+    "clear"
+   ],
+   "topics": [
+    "truyền động lực"
+   ],
+   "pitch": "high"
+  }
+ },
+ {
+  "name": "lily-smooth-soft-and-appealing-Sd0vUjtPZLtmojfIMHMx",
+  "voice_id": "vi-lily-smooth-soft-and-appealing",
+  "audio_file": "lily-smooth-soft-and-appealing-Sd0vUjtPZLtmojfIMHMx.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Dục tục bất đất, trầm mà chắc, cắn tắc vô áy náy.",
+  "demo_text": "Dục tục bất đất, trầm mà chắc, cắn tắc vô áy náy.",
+  "display_name": "Lily - Mượt mà, Dịu dàng, Cuốn hút",
+  "gender": "female",
+  "age": "young",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Young soft Vietnamese female - Beautiful Vietnamese female voice in standard accent. Smooth, soft, highly appealing. It’s imbued with passion, sensuality, and an intimate quality that make listeners feel connected. ",
+  "cloned_by_count": 4157,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 243,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/lily-smooth-soft-and-appealing-Sd0vUjtPZLtmojfIMHMx-584a668f810b.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ mượt, dịu dàng, cuốn hút. Dùng cho kể chuyện tình cảm và quảng cáo cần sự gần gũi.",
+    "en": "Smooth, soft and alluring young female voice. For intimate stories and ads that need closeness."
+   },
+   "best_for": [
+    "audiobook",
+    "ads"
+   ],
+   "tone": [
+    "gentle",
+    "expressive"
+   ],
+   "topics": [
+    "lời dẫn quyến rũ",
+    "làm đẹp"
+   ],
+   "pitch": "medium"
+  }
+ },
+ {
+  "name": "quan-warm-thoughful-and-elegant-puBBfOSRT9Dbk3FUJQGd",
+  "voice_id": "vi-quan-warm-thoughful-and-elegant",
+  "audio_file": "quan-warm-thoughful-and-elegant-puBBfOSRT9Dbk3FUJQGd.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Trăm năm trong cõi người ta, chữ tài chữ mạng khéo là ghét nhau. Trải qua một cuộc bệ giâu, những điều trông thấy mà đau đớn lòng.",
+  "demo_text": "Trăm năm trong cõi người ta, chữ tài chữ mạng khéo là ghét nhau. Trải qua một cuộc bệ giâu, những điều trông thấy mà đau đớn lòng.",
+  "display_name": "Quân - Ấm áp, Sâu lắng, Trang nhã",
+  "gender": "male",
+  "age": "young",
+  "accent": "central",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "Quan - Central Vietnam - Quan’s male Vietnamese voice carries the warmth and elegance of Central Vietnam, perfectly suited for literary works, philosophy readings, and poetic narration. His tone is soft, thoughtful, and slightly academic—ideal for anyone seeking a voice that feels both intellectual and emotionally engaging. Whether bringing classic literature to life or guiding listeners through deep reflections, Quan’s voice resonates with clarity and calm, leaving a lasting impression.",
+  "cloned_by_count": 2925,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 244,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/quan-warm-thoughful-and-elegant-puBBfOSRT9Dbk3FUJQGd-97f7536fce8a.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Trung trầm ấm, trang nhã, đọc chậm. Dùng cho văn học, thơ và triết học.",
+    "en": "Warm, low and elegant young Central male voice, unhurried. For literature, poetry and philosophy."
+   },
+   "best_for": [
+    "audiobook",
+    "podcast"
+   ],
+   "tone": [
+    "warm",
+    "deep",
+    "gentle"
+   ],
+   "topics": [
+    "đọc thơ",
+    "văn học",
+    "triết học"
+   ],
+   "pitch": "low",
+   "pace": "slow"
+  }
+ },
+ {
+  "name": "linh-clear-and-expressive-jdCnxs34TN80uQ8DRnGR",
+  "voice_id": "vi-linh-clear-and-expressive",
+  "audio_file": "linh-clear-and-expressive-jdCnxs34TN80uQ8DRnGR.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Đoàn kết thì sống, chia rẽ thì chết, một lòng một dạ.",
+  "demo_text": "Đoàn kết thì sống, chia rẽ thì chết, một lòng một dạ.",
+  "display_name": "Linh - Rõ ràng, Giàu biểu cảm",
+  "gender": "male",
+  "age": "young",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "Ky Linh - A clear and expressive mid-high female voice, ideal for storytelling, podcasting, emotional narration, and professional presentations. It balances brightness with emotional depth, perfect for commercials, e-learning, personal intros, and digital content.",
+  "cloned_by_count": 686,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 245,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/linh-clear-and-expressive-jdCnxs34TN80uQ8DRnGR-db9a35e01200.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ rõ ràng, giàu biểu cảm. Dùng cho kể chuyện, podcast và thuyết trình.",
+    "en": "Clear, expressive young male voice. For storytelling, podcasts and presentations."
+   },
+   "best_for": [
+    "audiobook",
+    "podcast",
+    "elearning"
+   ],
+   "tone": [
+    "clear",
+    "expressive"
+   ],
+   "topics": [
+    "thuyết trình",
+    "lời dẫn"
+   ],
+   "pitch": "low"
+  }
+ },
+ {
+  "name": "hn-ng-c-lan-64dca259665065790b992266",
+  "voice_id": "vi-hn-ngoc-lan",
+  "audio_file": "hn-ng-c-lan-64dca259665065790b992266.wav",
+  "has_transcript": true,
+  "transcript_preview": "Như thường lệ, một buổi sáng dậy bà đi thăm nương, bỗng nhìn thấy một vết chân dẫm nát cả mấy luống cà của mình.",
+  "demo_text": "Như thường lệ, một buổi sáng dậy bà đi thăm nương, bỗng nhìn thấy một vết chân dẫm nát cả mấy luống cà của mình.",
+  "display_name": "HN - Ngọc Lan",
+  "gender": "female",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nữ nhẹ nhàng, tình cảm, phù hợp với các nội dung sách nói, kể chuyện cho bé",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 246,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-ng-c-lan-64dca259665065790b992266-ab14a9ac643d.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Bắc cao, nhẹ nhàng, tình cảm. Dùng cho sách nói và kể chuyện cho bé.",
+    "en": "High, gentle and tender young Northern female voice. For audiobooks and stories for children."
+   },
+   "best_for": [
+    "audiobook",
+    "kids"
+   ],
+   "tone": [
+    "gentle",
+    "expressive"
+   ],
+   "topics": [
+    "kể chuyện cho bé",
+    "ru ngủ"
+   ],
+   "pitch": "high",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "sg-ch-t-6599f16ffe0be226cb42ed24",
+  "voice_id": "vi-sg-chi-at",
+  "audio_file": "sg-ch-t-6599f16ffe0be226cb42ed24.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo.",
+  "demo_text": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo.",
+  "display_name": "SG - Chí Đạt",
+  "gender": "male",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nam truyền cảm, rõ ràng, mang lại cảm giác gần gũi, thân thiện, phù hợp cho các nội dung thuyết minh, kể chuyện, tin tức",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 247,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/sg-ch-t-6599f16ffe0be226cb42ed24-f46ef914d28f.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Nam truyền cảm, rõ, thân thiện. Dùng cho thuyết minh, kể chuyện và tin tức.",
+    "en": "Expressive, clear and friendly young Southern male voice. For voice-over, stories and news."
+   },
+   "best_for": [
+    "youtube",
+    "audiobook",
+    "news"
+   ],
+   "tone": [
+    "expressive",
+    "clear",
+    "friendly"
+   ],
+   "topics": [
+    "thuyết minh"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "sg-t-ng-vy-62d176ca0eeb959b36831b71",
+  "voice_id": "vi-sg-tuong-vy",
+  "audio_file": "sg-t-ng-vy-62d176ca0eeb959b36831b71.wav",
+  "has_transcript": true,
+  "transcript_preview": "Chào mừng đến với website của chúng tôi. Đây là trang web cung cấp một giải pháp văn bản thành giọng nói, trên cơ sở.",
+  "demo_text": "Chào mừng đến với website của chúng tôi. Đây là trang web cung cấp một giải pháp văn bản thành giọng nói, trên cơ sở.",
+  "display_name": "SG - Tường Vy",
+  "gender": "female",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "high_quality",
+  "description": "Giọng nữ thân thiện, dễ nghe, phù hợp cho nội dung hướng dẫn, kể chuyện, quảng cáo nhẹ nhàng hoặc giao tiếp dịch vụ khách hàng.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 248,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/sg-t-ng-vy-62d176ca0eeb959b36831b71-99a9531c0d44.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Nam thân thiện, dễ nghe. Dùng cho hướng dẫn, chăm sóc khách hàng và quảng cáo nhẹ nhàng.",
+    "en": "Friendly, easy-listening young Southern female voice. For tutorials, customer care and gentle ads."
+   },
+   "best_for": [
+    "assistant",
+    "elearning",
+    "ads",
+    "audiobook"
+   ],
+   "tone": [
+    "friendly",
+    "clear"
+   ],
+   "topics": [
+    "hướng dẫn",
+    "chăm sóc khách hàng",
+    "bán hàng"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "lan-phuong-vietnamese-narrator-hanoi-NV65rsWKKwDTitsATdTM",
+  "voice_id": "vi-lan-phuong-vietnamese-narrator-hanoi",
+  "audio_file": "lan-phuong-vietnamese-narrator-hanoi-NV65rsWKKwDTitsATdTM.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Chào bạn, tôi là Lan Phương, giọng nữ Hà Nội ấm áp, tự nhiên và giàu cảm xúc. Giọng đọc này phù hợp cho sách nói, kể chuyện, giáo dục.",
+  "demo_text": "Chào bạn, tôi là Lan Phương, giọng nữ Hà Nội ấm áp, tự nhiên và giàu cảm xúc. Giọng đọc này phù hợp cho sách nói, kể chuyện, giáo dục.",
+  "display_name": "Lan Phương - Giọng dẫn Hà Nội",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "A professional Vietnamese female voice from Hanoi with a warm, clear, and authentic tone. Ideal for audiobooks, YouTube storytelling, educational content, meditation, wellness programs, documentaries, and commercial voiceovers.\r\n\r\nThis voice delivers natural emotion, excellent pronunciation, and a friendly listening experience that keeps audiences engaged. Perfect for long-form narration, inspirational content, personal development videos, and family-friendly storytelling.",
+  "cloned_by_count": 71,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 249,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/lan-phuong-vietnamese-narrator-hanoi-NV65rsWKKwDTitsATdTM-3ce2c2700385.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ Hà Nội ấm, rõ, nhịp nhanh, chuyên nghiệp. Dùng cho sách nói, video YouTube, bài giảng và quảng cáo.",
+    "en": "Warm, clear, brisk and professional Hanoi female voice. For audiobooks, YouTube, lessons and ads."
+   },
+   "best_for": [
+    "audiobook",
+    "youtube",
+    "elearning",
+    "ads"
+   ],
+   "tone": [
+    "warm",
+    "clear",
+    "professional",
+    "friendly"
+   ],
+   "topics": [
+    "phim tài liệu",
+    "thiền",
+    "sức khỏe"
+   ],
+   "pitch": "medium",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "hn-nguy-t-d-ng-655e82af2069128f951acefc",
+  "voice_id": "vi-hn-nguyet-duong",
+  "audio_file": "hn-nguy-t-d-ng-655e82af2069128f951acefc.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai.",
+  "demo_text": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai.",
+  "display_name": "HN - Nguyệt Dương",
+  "gender": "female",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nữ nhẹ nhàng, thân thiện, phù hợp chăm sóc khách hàng hoặc thuyết minh/tài liệu.",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 250,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/hn-nguy-t-d-ng-655e82af2069128f951acefc-35d26f37d94d.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Bắc nhẹ nhàng, thân thiện. Dùng cho chăm sóc khách hàng, thuyết minh và tài liệu.",
+    "en": "Gentle, friendly young Northern female voice. For customer care, voice-over and documentation."
+   },
+   "best_for": [
+    "assistant",
+    "youtube"
+   ],
+   "tone": [
+    "gentle",
+    "friendly"
+   ],
+   "topics": [
+    "chăm sóc khách hàng",
+    "phim tài liệu"
+   ],
+   "pitch": "high",
+   "pace": "fast"
+  }
+ },
+ {
+  "name": "truc-lam-9RpzPSAZdsH0F8tpXfP4",
+  "voice_id": "vi-truc-lam",
+  "audio_file": "truc-lam-9RpzPSAZdsH0F8tpXfP4.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Cái nết đánh chết cái đẹp, đức tính quý hơn hình thức.",
+  "demo_text": "Cái nết đánh chết cái đẹp, đức tính quý hơn hình thức.",
+  "display_name": "Trúc Lâm",
+  "gender": "male",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Cheerful Southern Vietnamese vibes - Natural storyteller who connects through authentic, casual conversation with humor and warmth perfect for everyday chat and sharing real moments.",
+  "cloned_by_count": 3010,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 251,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/truc-lam-9RpzPSAZdsH0F8tpXfP4-116de7a15f1c.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trẻ miền Nam vui vẻ, hóm hỉnh, tự nhiên. Dùng cho vlog, chuyện đời thường và podcast.",
+    "en": "Cheerful, witty and natural young Southern male voice. For vlogs, everyday stories and podcasts."
+   },
+   "best_for": [
+    "podcast",
+    "social_video",
+    "audiobook"
+   ],
+   "tone": [
+    "cheerful",
+    "natural",
+    "warm"
+   ],
+   "topics": [
+    "hài hước",
+    "chuyện đời thường",
+    "vlog"
+   ],
+   "pitch": "high"
+  }
+ },
+ {
+  "name": "sg-lan-trinh-61947d641c159f3c2c313de4",
+  "voice_id": "vi-sg-lan-trinh",
+  "audio_file": "sg-lan-trinh-61947d641c159f3c2c313de4.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo...",
+  "demo_text": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo...",
+  "display_name": "SG - Lan Trinh",
+  "gender": "female",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nữ trầm, chững chạc, rõ ràng, phù hợp với các nội dung thuyết minh phim, tổng đài",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 252,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/sg-lan-trinh-61947d641c159f3c2c313de4-952d0ca48ab1.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ miền Nam chững chạc, rõ ràng. Dùng cho thuyết minh phim và tổng đài.",
+    "en": "Composed, clear Southern female voice. For film voice-over and call centres."
+   },
+   "best_for": [
+    "movie_review",
+    "youtube",
+    "assistant"
+   ],
+   "tone": [
+    "clear",
+    "serious"
+   ],
+   "topics": [
+    "thuyết minh phim"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "rin-dinh-deep-warm-and-serious-N8ES35RJ1GXQGHhdiimy",
+  "voice_id": "vi-rin-dinh-deep-warm-and-serious",
+  "audio_file": "rin-dinh-deep-warm-and-serious-N8ES35RJ1GXQGHhdiimy.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Người tỉnh không bằng trời tỉnh, mưu sự tại nhân, thành sự tại thiên.",
+  "demo_text": "Người tỉnh không bằng trời tỉnh, mưu sự tại nhân, thành sự tại thiên.",
+  "display_name": "Rin Đinh - Trầm ấm, Nghiêm túc",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "professional",
+  "description": "Dinh Rin - Deep and warm male voice.",
+  "cloned_by_count": 1838,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 253,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/rin-dinh-deep-warm-and-serious-N8ES35RJ1GXQGHhdiimy-35d9a1d58bfb.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nam trung niên rất trầm, ấm, nghiêm túc. Dùng cho lời dẫn và kể chuyện sâu lắng.",
+    "en": "Very deep, warm and serious middle-aged male voice. For narration and reflective stories."
+   },
+   "best_for": [
+    "audiobook",
+    "youtube"
+   ],
+   "tone": [
+    "deep",
+    "warm",
+    "serious"
+   ],
+   "topics": [
+    "phim tài liệu",
+    "lời dẫn"
+   ],
+   "pitch": "low"
+  }
+ },
+ {
+  "name": "sg-th-o-trinh-61947d641c159f3c2c313de6",
+  "voice_id": "vi-sg-thao-trinh",
+  "audio_file": "sg-th-o-trinh-61947d641c159f3c2c313de6.wav",
+  "has_transcript": true,
+  "transcript_preview": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo.",
+  "demo_text": "Trên cơ sở đó, nó hỗ trợ các doanh nghiệp xây dựng hệ thống trung tâm cuộc gọi tự động, hệ thống thông báo công khai, trợ lý ảo.",
+  "display_name": "SG - Thảo Trinh (kể chuyện)",
+  "gender": "female",
+  "age": "young",
+  "accent": "southern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Giọng nữ nhẹ nhàng, chậm rãi, nhấn nhá phù hợp với các nội dung thuyết minh, kể chuyện, podcast, sách nói, tổng đài",
+  "cloned_by_count": 0,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 254,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/sg-th-o-trinh-61947d641c159f3c2c313de6-a9134676185c.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ miền Nam nhẹ nhàng, có nhấn nhá. Dùng cho kể chuyện, sách nói, podcast và tổng đài.",
+    "en": "Gentle young Southern female voice with expressive emphasis. For stories, audiobooks, podcasts and call centres."
+   },
+   "best_for": [
+    "audiobook",
+    "podcast",
+    "youtube",
+    "assistant"
+   ],
+   "tone": [
+    "gentle",
+    "expressive"
+   ],
+   "topics": [
+    "thuyết minh"
+   ],
+   "pitch": "medium",
+   "pace": "medium"
+  }
+ },
+ {
+  "name": "nguyet-clear-steady-and-professional-oAvm5cbNCsMTdnhtmIs4",
+  "voice_id": "vi-nguyet-clear-steady-and-professional",
+  "audio_file": "nguyet-clear-steady-and-professional-oAvm5cbNCsMTdnhtmIs4.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Người ta là hoa đất, học ăn học nói, học gói học mở.",
+  "demo_text": "Người ta là hoa đất, học ăn học nói, học gói học mở.",
+  "display_name": "Nguyệt - Rõ ràng, Ổn định, Chuyên nghiệp",
+  "gender": "female",
+  "age": "young",
+  "accent": "northern",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "conversational",
+  "category": "professional",
+  "description": "Nguyet Minh - Authentic Vietnamese female voice with a natural Hanoi accent. Trained on an extensive dataset covering multiple vocal styles — from conversational podcasts and meditations to formal lectures and energetic advertisements.\n\n",
+  "cloned_by_count": 3257,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 255,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/nguyet-clear-steady-and-professional-oAvm5cbNCsMTdnhtmIs4-6fbf6c69f979.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trẻ Hà Nội rõ, ổn định, chuyên nghiệp. Dùng cho podcast, bài giảng và quảng cáo.",
+    "en": "Clear, steady and professional young Hanoi female voice. For podcasts, lectures and ads."
+   },
+   "best_for": [
+    "podcast",
+    "elearning",
+    "ads"
+   ],
+   "tone": [
+    "clear",
+    "professional",
+    "natural"
+   ],
+   "topics": [
+    "bài giảng",
+    "thiền"
+   ],
+   "pitch": "medium"
+  }
+ },
+ {
+  "name": "le-binh-ycdoVV3u5QkyL6D3WouV",
+  "voice_id": "vi-le-binh",
+  "audio_file": "le-binh-ycdoVV3u5QkyL6D3WouV.mp3",
+  "has_transcript": true,
+  "transcript_preview": "Một cây làm chẳng nên non, ba cây trùm lại nên hòn núi cao.",
+  "demo_text": "Một cây làm chẳng nên non, ba cây trùm lại nên hòn núi cao.",
+  "display_name": "Lê Bình",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "standard",
+  "locale": "vi-VN",
+  "language": "vi",
+  "languages": [
+   "vi"
+  ],
+  "use_case": "social_media",
+  "category": "professional",
+  "description": "Professional female voice.",
+  "cloned_by_count": 33,
+  "usage_count": 0,
+  "featured": false,
+  "priority": 256,
+  "preview_url": "https://media.saydi.ai/voice-preview/library/le-binh-ycdoVV3u5QkyL6D3WouV-83f1f3fdc748.mp3",
+  "profile": {
+   "summary": {
+    "vi": "Giọng nữ trung niên chuyên nghiệp, đọc đều. Dùng cho video mạng xã hội và giới thiệu doanh nghiệp.",
+    "en": "Professional, even middle-aged female voice. For social videos and company introductions."
+   },
+   "best_for": [
+    "social_video",
+    "ads"
+   ],
+   "tone": [
+    "professional"
+   ],
+   "topics": [
+    "video doanh nghiệp"
+   ],
+   "pitch": "low"
+  }
+ }
+]
