@@ -1,0 +1,69 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Ném đá nhanh cỡ nào thì nó không bao giờ chạm đất?",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.52,
+   "charged": "50"
+  },
+  {
+   "file": "002.wav",
+   "text": "Ném ngang từ độ cao năm mét, năm mươi mét trên giây: một giây sau, nó rơi cách bạn năm mươi mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.8,
+   "charged": "96"
+  },
+  {
+   "file": "003.wav",
+   "text": "Bỏ qua không khí, càng nhanh, nó rơi càng xa.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.4,
+   "charged": "45"
+  },
+  {
+   "file": "004.wav",
+   "text": "Tới bảy phẩy chín ki lô mét trên giây, đá vẫn rơi, nhưng mặt đất cong xuống vừa kịp, nên nó rơi mãi vòng quanh Trái Đất.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 6.05,
+   "charged": "120"
+  },
+  {
+   "file": "005.wav",
+   "text": "Thay đá bằng tàu con thoi, bạn có một con tàu trên quỹ đạo.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.0,
+   "charged": "59"
+  },
+  {
+   "file": "006.wav",
+   "text": "Muốn khám phá vũ trụ, cần mười một phẩy hai để thoát khỏi Trái Đất.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.46,
+   "charged": "67"
+  },
+  {
+   "file": "007.wav",
+   "text": "Còn tàu Giu nô lướt sát Trái Đất mà không rơi, mượn lực hút lấy đà, rồi văng thẳng tới Sao Mộc.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.74,
+   "charged": "95"
+  },
+  {
+   "file": "008.wav",
+   "text": "Còn tàu Juno lướt sát Trái Đất mà không rơi, mượn lực hút lấy đà, rồi văng thẳng tới Sao Mộc.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.68,
+   "charged": "93"
+  }
+ ]
+}
