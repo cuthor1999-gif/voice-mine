@@ -1,0 +1,85 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Nếu thu nhỏ Mặt Trời còn cao ngang vai bạn, thì các hành tinh nằm ở đâu?",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.66,
+   "charged": "72"
+  },
+  {
+   "file": "002.wav",
+   "text": "Sao Thủy bằng hạt đậu xanh, cách năm mươi tám mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.62,
+   "charged": "50"
+  },
+  {
+   "file": "003.wav",
+   "text": "Sao Kim là viên bi, cách một trăm lẻ tám mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.25,
+   "charged": "45"
+  },
+  {
+   "file": "004.wav",
+   "text": "Trái Đất cũng là viên bi, cách một trăm năm mươi mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.79,
+   "charged": "53"
+  },
+  {
+   "file": "005.wav",
+   "text": "Sao Hỏa, hai trăm hai mươi tám mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.03,
+   "charged": "35"
+  },
+  {
+   "file": "006.wav",
+   "text": "Sao Mộc to như quả bưởi, cách gần tám trăm mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.47,
+   "charged": "47"
+  },
+  {
+   "file": "007.wav",
+   "text": "Sao Thổ, cách hơn một phẩy bốn ki lô mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.13,
+   "charged": "41"
+  },
+  {
+   "file": "008.wav",
+   "text": "Sao Thiên Vương, gần hai phẩy chín ki lô mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.34,
+   "charged": "45"
+  },
+  {
+   "file": "009.wav",
+   "text": "Và Sao Hải Vương chỉ bằng quả chanh, cách tận bốn phẩy năm ki lô mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.49,
+   "charged": "69"
+  },
+  {
+   "file": "010.wav",
+   "text": "Ngoài đời thật, đó là bốn tỉ rưỡi ki lô mét.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.31,
+   "charged": "44"
+  }
+ ]
+}
