@@ -1,0 +1,133 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Hai mươi bảy tàu Anh đấu ba mươi ba tàu địch. Địch mất hai mươi hai chiếc, Anh không mất chiếc nào!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.3,
+   "charged": "99"
+  },
+  {
+   "file": "002.wav",
+   "text": "Đây là Hải quân Hoàng gia Anh, thế lực từng thống trị mọi đại dương.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.66,
+   "charged": "68"
+  },
+  {
+   "file": "003.wav",
+   "text": "Năm một nghìn năm trăm tám mươi tám, họ cùng bão tố đánh bại hạm đội Ác-ma-đa hùng mạnh của Tây Ban Nha.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.71,
+   "charged": "104"
+  },
+  {
+   "file": "004.wav",
+   "text": "Hơn hai thế kỷ sau, Na-pô-lê-ông lăm le đổ bộ nước Anh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.09,
+   "charged": "55"
+  },
+  {
+   "file": "005.wav",
+   "text": "Tại Tra-phan-ga, đô đốc Neo-sơn chia hạm đội làm hai mũi, đâm thẳng vào đội hình địch.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.76,
+   "charged": "86"
+  },
+  {
+   "file": "006.wav",
+   "text": "Soái hạm Vích-to-ri của ông mang tới một trăm linh bốn khẩu pháo.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.77,
+   "charged": "65"
+  },
+  {
+   "file": "007.wav",
+   "text": "Neo-sơn trúng đạn tử trận, nhưng nước Anh đã nắm trọn mặt biển.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.59,
+   "charged": "63"
+  },
+  {
+   "file": "008.wav",
+   "text": "Từ đó, họ giăng một chuỗi căn cứ khắp địa cầu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.65,
+   "charged": "46"
+  },
+  {
+   "file": "009.wav",
+   "text": "Gi-bran-ta, Man-ta, Kếp-tao, Xin-ga-po, rồi Hồng Kông.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.96,
+   "charged": "54"
+  },
+  {
+   "file": "010.wav",
+   "text": "Ai muốn qua các cửa biển lớn, đều phải nhìn mặt hải quân Anh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.28,
+   "charged": "61"
+  },
+  {
+   "file": "011.wav",
+   "text": "Hạm đội ấy chặn khoảng một nghìn sáu trăm tàu buôn nô lệ, giải thoát chừng một trăm năm mươi nghìn người.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.75,
+   "charged": "105"
+  },
+  {
+   "file": "012.wav",
+   "text": "Nhưng cũng chính họ nã pháo vào Trung Hoa trong Chiến tranh Nha phiến.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.54,
+   "charged": "70"
+  },
+  {
+   "file": "013.wav",
+   "text": "Năm một nghìn tám trăm tám mươi chín, Anh đặt chuẩn: thiết giáp hạm phải nhiều bằng hai cường quốc kế tiếp cộng lại!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 6.11,
+   "charged": "116"
+  },
+  {
+   "file": "014.wav",
+   "text": "Năm một nghìn chín trăm linh sáu, chiếc Đrét-nót ra đời, khiến mọi thiết giáp hạm khác lỗi thời.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.36,
+   "charged": "96"
+  },
+  {
+   "file": "015.wav",
+   "text": "Dưới bóng những con tàu ấy, đế quốc Anh phủ gần một phần tư đất liền thế giới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.29,
+   "charged": "78"
+  },
+  {
+   "file": "016.wav",
+   "text": "Rồi hai cuộc thế chiến vắt kiệt nước Anh, và ngôi vương đại dương về tay nước Mỹ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.39,
+   "charged": "81"
+  }
+ ]
+}
