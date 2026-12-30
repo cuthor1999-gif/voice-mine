@@ -1,0 +1,133 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Bê năm hai bay cao mười cây số, làm mù mọi ra đa. Vậy vì sao Hà Nội vẫn bắn hạ được?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.49,
+   "charged": "84"
+  },
+  {
+   "file": "002.wav",
+   "text": "Tháng mười hai năm một nghìn chín trăm bảy mươi hai, Mỹ tung hơn bảy trăm lượt bê năm hai đánh phá miền Bắc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.88,
+   "charged": "108"
+  },
+  {
+   "file": "003.wav",
+   "text": "Mỗi chiếc mang chừng mười lăm máy gây nhiễu, khiến màn hình ra đa trắng xóa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.44,
+   "charged": "76"
+  },
+  {
+   "file": "004.wav",
+   "text": "Nhưng bộ đội tên lửa đã nghiên cứu bê năm hai nhiều năm, đúc kết thành cuốn sách đỏ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.65,
+   "charged": "84"
+  },
+  {
+   "file": "005.wav",
+   "text": "Chìa khóa thứ nhất: phát hiện sớm. Ra đa tuyến trước báo động cho Hà Nội trước ba mươi lăm phút.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.19,
+   "charged": "96"
+  },
+  {
+   "file": "006.wav",
+   "text": "Chìa khóa thứ hai: vạch nhiễu, tìm thù.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.36,
+   "charged": "39"
+  },
+  {
+   "file": "007.wav",
+   "text": "Dải nhiễu dày đặc ấy lại tố cáo chính nơi bê năm hai đang bay!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.2,
+   "charged": "62"
+  },
+  {
+   "file": "008.wav",
+   "text": "Trắc thủ bám vào giữa dải nhiễu, dẫn tên lửa Sam hai lao thẳng tới.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.71,
+   "charged": "67"
+  },
+  {
+   "file": "009.wav",
+   "text": "Chìa khóa thứ ba là sai lầm của Mỹ: những đêm đầu, bê năm hai đi cùng một đường, cùng độ cao.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.11,
+   "charged": "93"
+  },
+  {
+   "file": "010.wav",
+   "text": "Thả bom xong, chúng vòng gấp, ăng ten gây nhiễu chệch đi, và lộ rõ trên ra đa.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.27,
+   "charged": "78"
+  },
+  {
+   "file": "011.wav",
+   "text": "Chỉ trong đêm hai mươi tháng mười hai, ít nhất sáu chiếc bê năm hai bị bắn rơi!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.39,
+   "charged": "79"
+  },
+  {
+   "file": "012.wav",
+   "text": "Mỹ phải đổi chiến thuật, ập vào từ nhiều hướng cùng lúc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.15,
+   "charged": "56"
+  },
+  {
+   "file": "013.wav",
+   "text": "Đêm hai mươi sáu, bom trút xuống phố Khâm Thiên, hai trăm tám mươi bảy người thiệt mạng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.88,
+   "charged": "88"
+  },
+  {
+   "file": "014.wav",
+   "text": "Nhưng lưới lửa Hà Nội không vỡ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.11,
+   "charged": "31"
+  },
+  {
+   "file": "015.wav",
+   "text": "Sau mười hai ngày đêm, Việt Nam công bố hạ ba mươi tư chiếc bê năm hai, Mỹ thừa nhận mất mười lăm chiếc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.84,
+   "charged": "104"
+  },
+  {
+   "file": "016.wav",
+   "text": "Hà Nội thắng không nhờ phép màu, mà nhờ hiểu đối thủ hơn đối thủ hiểu mình.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.3,
+   "charged": "75"
+  }
+ ]
+}
