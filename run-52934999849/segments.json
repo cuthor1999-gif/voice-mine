@@ -1,0 +1,29 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Bạn thấy quả cầu trắng nhỏ phía trước không? Đó là E-rô-pa.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.03,
+   "charged": "59"
+  },
+  {
+   "file": "002.wav",
+   "text": "E-rô-pa còn nhỏ hơn cả Mặt Trăng của chúng ta.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.42,
+   "charged": "46"
+  },
+  {
+   "file": "003.wav",
+   "text": "Khi bay ngang E-rô-pa, con tàu phát hiện từ trường của sao Mộc bị biến đổi.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.82,
+   "charged": "75"
+  }
+ ]
+}
