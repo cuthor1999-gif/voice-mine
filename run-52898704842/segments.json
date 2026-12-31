@@ -1,0 +1,93 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Nếu gom nước của tất cả các đại dương trên Trái Đất lại, bạn đoán cần bao nhiêu để lấp đầy đại dương ẩn dưới lớp băng này?",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 6.13,
+   "charged": "122"
+  },
+  {
+   "file": "002.wav",
+   "text": "Có thể phải gấp đôi đấy!",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 1.47,
+   "charged": "24"
+  },
+  {
+   "file": "003.wav",
+   "text": "Hãy rời Trái Đất, bay qua sao Hỏa, vượt vành đai tiểu hành tinh, rồi tiến đến sao Mộc.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.36,
+   "charged": "86"
+  },
+  {
+   "file": "004.wav",
+   "text": "Bạn thấy quả cầu trắng nhỏ phía trước không? Đó là Ê-u-rô-pa.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.12,
+   "charged": "61"
+  },
+  {
+   "file": "005.wav",
+   "text": "Ê-u-rô-pa còn nhỏ hơn cả Mặt Trăng của chúng ta.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.5,
+   "charged": "48"
+  },
+  {
+   "file": "006.wav",
+   "text": "Nhìn gần hơn, bạn sẽ thấy vô số vệt nâu đỏ đan chéo trên mặt băng.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.37,
+   "charged": "66"
+  },
+  {
+   "file": "007.wav",
+   "text": "Nhưng làm sao biết bên dưới có nước, khi chưa ai khoan xuyên lớp băng ấy?",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.73,
+   "charged": "73"
+  },
+  {
+   "file": "008.wav",
+   "text": "Manh mối đến từ tàu Ga-li-lê-ô.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 1.98,
+   "charged": "31"
+  },
+  {
+   "file": "009.wav",
+   "text": "Khi bay ngang Ê-u-rô-pa, con tàu phát hiện từ trường của sao Mộc bị biến đổi.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.9,
+   "charged": "77"
+  },
+  {
+   "file": "010.wav",
+   "text": "Một lớp chất lỏng dẫn điện bên dưới có thể giải thích điều đó. Và nước muối dẫn điện rất tốt.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.67,
+   "charged": "93"
+  },
+  {
+   "file": "011.wav",
+   "text": "Nếu dưới lớp băng này thực sự có cả một đại dương, liệu trong bóng tối ấy, có gì đang sống?",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.58,
+   "charged": "91"
+  }
+ ]
+}
