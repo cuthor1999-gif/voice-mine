@@ -1,0 +1,133 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Hơn một nghìn lính dù Pháp nhảy xuống Việt Bắc, quyết bắt Hồ Chí Minh. Vì sao họ thất bại?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.0,
+   "charged": "90"
+  },
+  {
+   "file": "002.wav",
+   "text": "Thu đông một nghìn chín trăm bốn mươi bảy, Pháp tung mười hai nghìn quân, tính đập tan đầu não kháng chiến trong ba tuần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 6.38,
+   "charged": "121"
+  },
+  {
+   "file": "003.wav",
+   "text": "Gọng kìm phía đông theo đường số bốn lên Cao Bằng, rồi vòng xuống Bắc Kạn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.12,
+   "charged": "74"
+  },
+  {
+   "file": "004.wav",
+   "text": "Gọng kìm phía tây dùng tàu chiến, ngược sông Lô.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.82,
+   "charged": "48"
+  },
+  {
+   "file": "005.wav",
+   "text": "Ngày bảy tháng mười, lính dù chiếm Bắc Kạn. Cụ Nguyễn Văn Tố bị bắt và sát hại.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.47,
+   "charged": "79"
+  },
+  {
+   "file": "006.wav",
+   "text": "Nhưng cơ quan đầu não đã kịp rút vào rừng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.39,
+   "charged": "42"
+  },
+  {
+   "file": "007.wav",
+   "text": "Hai ngày sau, bước ngoặt đến: một máy bay Pháp bị bắn rơi ở Cao Bằng.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.76,
+   "charged": "69"
+  },
+  {
+   "file": "008.wav",
+   "text": "Trong xác máy bay là bản kế hoạch tiến công!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 2.55,
+   "charged": "44"
+  },
+  {
+   "file": "009.wav",
+   "text": "Biết trước đường đi của địch, bộ đội ta chia nhỏ đánh du kích, rồi giăng bẫy trên cả hai gọng kìm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.14,
+   "charged": "98"
+  },
+  {
+   "file": "010.wav",
+   "text": "Sông Lô, ngày hai mươi tư tháng mười: pháo ta ở Đoan Hùng bắn chìm hai tàu chiến.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.49,
+   "charged": "81"
+  },
+  {
+   "file": "011.wav",
+   "text": "Đường số bốn, ngày ba mươi tháng mười: trận Bông Lau phá hủy hai mươi bảy xe quân sự.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.71,
+   "charged": "85"
+  },
+  {
+   "file": "012.wav",
+   "text": "Khe Lau, ngày mười tháng mười một: thêm hai tàu chiến nữa chìm.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.38,
+   "charged": "63"
+  },
+  {
+   "file": "013.wav",
+   "text": "Gọng kìm gãy! Cuối tháng mười hai, Pháp rút khỏi phần lớn Việt Bắc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.84,
+   "charged": "67"
+  },
+  {
+   "file": "014.wav",
+   "text": "Về thương vong, mỗi bên đều công bố loại hơn bảy nghìn quân đối phương.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.81,
+   "charged": "71"
+  },
+  {
+   "file": "015.wav",
+   "text": "Nhưng mục tiêu lớn nhất của Pháp đã hỏng: đầu não kháng chiến vẫn còn nguyên.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.15,
+   "charged": "77"
+  },
+  {
+   "file": "016.wav",
+   "text": "Đánh nhanh thắng nhanh phá sản. Bảy năm sau, Pháp thua ở Điện Biên Phủ.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.02,
+   "charged": "71"
+  }
+ ]
+}
