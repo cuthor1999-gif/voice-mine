@@ -1,0 +1,101 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Ngay sát Mặt Trời, có một hành tinh dường như đang giấu băng.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.21,
+   "charged": "61"
+  },
+  {
+   "file": "002.wav",
+   "text": "Đó là sao Thuỷ, nơi gần như mọi thứ đều trái lẽ thường.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.85,
+   "charged": "55"
+  },
+  {
+   "file": "003.wav",
+   "text": "Ban ngày nóng bốn trăm ba mươi độ, ban đêm lạnh tới âm một trăm tám mươi.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.73,
+   "charged": "73"
+  },
+  {
+   "file": "004.wav",
+   "text": "Một ngày ở đây dài bằng hai năm của chính nó.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.37,
+   "charged": "45"
+  },
+  {
+   "file": "005.wav",
+   "text": "Có nơi, Mặt Trời mọc lên, lùi xuống, rồi lại mọc lần nữa.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.94,
+   "charged": "57"
+  },
+  {
+   "file": "006.wav",
+   "text": "Còn dưới đáy những hố sâu ở hai cực, nơi nắng không bao giờ chạm tới, tàu vũ trụ đã thấy dấu hiệu của băng.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 5.32,
+   "charged": "107"
+  },
+  {
+   "file": "007.wav",
+   "text": "Nhưng bí ẩn lớn nhất nằm bên trong: lõi kim loại khổng lồ, chiếm tới tám mươi lăm phần trăm bán kính.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 5.21,
+   "charged": "101"
+  },
+  {
+   "file": "008.wav",
+   "text": "Có giả thuyết rằng, một cú va chạm thuở sơ khai đã lột mất phần lớn lớp đá bên ngoài.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.26,
+   "charged": "85"
+  },
+  {
+   "file": "009.wav",
+   "text": "Thế nhưng đất đá ở đây vẫn giàu chất dễ bay hơi, thứ lẽ ra khó mà sót lại.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.66,
+   "charged": "74"
+  },
+  {
+   "file": "010.wav",
+   "text": "Tháng mười một năm hai không hai sáu, sau tám năm bay, tàu Bê-pi Cô-lôm-bô đã tới nơi.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.34,
+   "charged": "86"
+  },
+  {
+   "file": "011.wav",
+   "text": "Nó sắp bắt đầu đi tìm câu trả lời.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 1.96,
+   "charged": "34"
+  },
+  {
+   "file": "012.wav",
+   "text": "Còn bạn, bạn nghĩ chuyện gì đã xảy ra với sao Thuỷ?",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.65,
+   "charged": "51"
+  }
+ ]
+}
