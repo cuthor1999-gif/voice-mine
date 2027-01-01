@@ -1,0 +1,101 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Hành tinh này nằm nghiêng mà quay, và chưa ai biết chắc vì sao.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.26,
+   "charged": "63"
+  },
+  {
+   "file": "002.wav",
+   "text": "Đó là sao Thiên Vương, có lẽ là hành tinh bí ẩn nhất hệ Mặt Trời.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.26,
+   "charged": "65"
+  },
+  {
+   "file": "003.wav",
+   "text": "Hầu hết hành tinh xoay như con quay.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.09,
+   "charged": "36"
+  },
+  {
+   "file": "004.wav",
+   "text": "Riêng nó nghiêng tới chín mươi tám độ, lăn quanh Mặt Trời như một quả bóng.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.73,
+   "charged": "75"
+  },
+  {
+   "file": "005.wav",
+   "text": "Nên ở hai cực, ngày dài bốn mươi hai năm, rồi đêm cũng bốn mươi hai năm.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.66,
+   "charged": "72"
+  },
+  {
+   "file": "006.wav",
+   "text": "Nó không xa Mặt Trời nhất, nhưng lại lạnh kỷ lục: âm hai trăm hai mươi tư độ.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.82,
+   "charged": "77"
+  },
+  {
+   "file": "007.wav",
+   "text": "Còn sâu bên trong, có thể kim cương đang rơi như mưa.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.78,
+   "charged": "53"
+  },
+  {
+   "file": "008.wav",
+   "text": "Vậy mà con người mới ghé qua đúng một lần: tàu Voi-a-giơ hai, năm một chín tám sáu.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.2,
+   "charged": "83"
+  },
+  {
+   "file": "009.wav",
+   "text": "Giả thuyết phổ biến nhất: thuở sơ khai, một thiên thể cỡ Trái Đất đã đâm sầm vào nó,",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.3,
+   "charged": "84"
+  },
+  {
+   "file": "010.wav",
+   "text": "xô nó ngã nghiêng, và có thể cuốn mất cả hơi ấm bên trong.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.96,
+   "charged": "58"
+  },
+  {
+   "file": "011.wav",
+   "text": "Muốn biết chắc, ta phải quay lại đó.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.11,
+   "charged": "36"
+  },
+  {
+   "file": "012.wav",
+   "text": "Theo bạn, nó còn giấu điều gì?",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 1.98,
+   "charged": "30"
+  }
+ ]
+}
