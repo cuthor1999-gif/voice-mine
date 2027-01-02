@@ -1,0 +1,77 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Có một nơi, bạn chỉ cần đeo cánh vào là tự bay được.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.64,
+   "charged": "52"
+  },
+  {
+   "file": "002.wav",
+   "text": "Từ Trái Đất, ta lùi ra xa khoảng một tỉ bốn trăm triệu cây số.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.2,
+   "charged": "62"
+  },
+  {
+   "file": "003.wav",
+   "text": "Qua khỏi Sao Thổ, đây là Ti-tan, mặt trăng lớn hơn cả Sao Thuỷ.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.2,
+   "charged": "63"
+  },
+  {
+   "file": "004.wav",
+   "text": "Không khí ở đây đặc gấp bốn lần Trái Đất, còn trọng lực chỉ bằng một phần bảy.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.9,
+   "charged": "78"
+  },
+  {
+   "file": "005.wav",
+   "text": "Nên theo tính toán, sức người là đủ để vỗ cánh bay lên.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.84,
+   "charged": "55"
+  },
+  {
+   "file": "006.wav",
+   "text": "Dưới kia là biển mê-tan lỏng, có biển rộng hơn cả nước Việt Nam.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.27,
+   "charged": "64"
+  },
+  {
+   "file": "007.wav",
+   "text": "Mưa cũng là mê-tan, hạt to mà rơi chậm như tuyết.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.52,
+   "charged": "49"
+  },
+  {
+   "file": "008.wav",
+   "text": "Chỉ có điều, trời lạnh âm một trăm bảy mươi chín độ, và không có ô-xi để thở.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.87,
+   "charged": "77"
+  },
+  {
+   "file": "009.wav",
+   "text": "Dự kiến năm hai nghìn không trăm ba mươi tư, máy bay của Na-sa sẽ tới đây bay thử trước chúng ta.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.32,
+   "charged": "97"
+  }
+ ]
+}
