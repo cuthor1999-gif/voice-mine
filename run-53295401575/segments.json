@@ -1,0 +1,29 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Có một nơi không phải trên Trái Đất, mà bạn có thể tự bay được chỉ bằng sức của hai cánh tay.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.63,
+   "charged": "93"
+  },
+  {
+   "file": "002.wav",
+   "text": "Từ Sao Thổ, ta lùi ra xa một triệu hai trăm nghìn cây số.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.92,
+   "charged": "57"
+  },
+  {
+   "file": "003.wav",
+   "text": "Đây là Ti-tan, mặt trăng lớn hơn cả Sao Thuỷ.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.33,
+   "charged": "45"
+  }
+ ]
+}
