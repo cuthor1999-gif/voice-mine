@@ -1,0 +1,125 @@
+{
+ "voice": "vi-giong-ke-chuyen-thoi-su",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Năm cánh quân, khoảng hai trăm bảy mươi nghìn người, cùng khép vào Sài Gòn. Họ đã tiến quân thế nào?",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.45,
+   "charged": "100"
+  },
+  {
+   "file": "002.wav",
+   "text": "Tháng ba năm một nghìn chín trăm bảy mươi lăm, quân giải phóng lấy Buôn Ma Thuột, Huế, rồi Đà Nẵng, chỉ trong mười chín ngày.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 6.71,
+   "charged": "125"
+  },
+  {
+   "file": "003.wav",
+   "text": "Đại tướng Võ Nguyên Giáp ra lệnh: thần tốc, thần tốc hơn nữa!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.3,
+   "charged": "61"
+  },
+  {
+   "file": "004.wav",
+   "text": "Quân đoàn một từ miền Bắc vượt khoảng một nghìn bảy trăm cây số, chỉ trong chừng hai tuần.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.5,
+   "charged": "90"
+  },
+  {
+   "file": "005.wav",
+   "text": "Quân đoàn hai từ Đà Nẵng men theo bờ biển, vừa đi vừa đánh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.28,
+   "charged": "59"
+  },
+  {
+   "file": "006.wav",
+   "text": "Ngày hai mươi mốt tháng tư, cánh cửa thép Xuân Lộc bị mở toang.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.5,
+   "charged": "63"
+  },
+  {
+   "file": "007.wav",
+   "text": "Sài Gòn bị vây từ năm hướng. Mười bảy giờ ngày hai mươi sáu tháng tư, chiến dịch Hồ Chí Minh mở màn.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.48,
+   "charged": "100"
+  },
+  {
+   "file": "008.wav",
+   "text": "Bước một: chặn các sư đoàn đối phương ở vòng ngoài, không cho co về thành phố.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.32,
+   "charged": "78"
+  },
+  {
+   "file": "009.wav",
+   "text": "Bước hai: xe tăng thọc sâu, đánh thẳng vào năm mục tiêu đầu não.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.65,
+   "charged": "64"
+  },
+  {
+   "file": "010.wav",
+   "text": "Quân đoàn ba đánh sân bay Tân Sơn Nhất. Quân đoàn một đánh Bộ Tổng tham mưu.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.25,
+   "charged": "76"
+  },
+  {
+   "file": "011.wav",
+   "text": "Còn Quân đoàn hai vượt cầu Sài Gòn, tiến thẳng về Dinh Độc Lập.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.4,
+   "charged": "63"
+  },
+  {
+   "file": "012.wav",
+   "text": "Gần trưa ba mươi tháng tư, xe tăng tám bốn ba húc cổng phụ rồi mắc kẹt. Xe ba chín không húc đổ cổng chính!",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 5.93,
+   "charged": "107"
+  },
+  {
+   "file": "013.wav",
+   "text": "Mười một giờ ba mươi, lá cờ giải phóng tung bay trên nóc dinh.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.39,
+   "charged": "62"
+  },
+  {
+   "file": "014.wav",
+   "text": "Tổng thống Dương Văn Minh tuyên bố đầu hàng. Chiến tranh kết thúc.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 3.53,
+   "charged": "66"
+  },
+  {
+   "file": "015.wav",
+   "text": "Thần tốc, bao vây, rồi thọc sâu: chiến dịch khép lại sau chưa đầy bốn ngày.",
+   "voice": "vi-giong-ke-chuyen-thoi-su",
+   "speed": 0.9,
+   "duration": 4.27,
+   "charged": "75"
+  }
+ ]
+}
