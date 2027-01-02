@@ -1,0 +1,101 @@
+{
+ "voice": "vi-hn-minh-quan",
+ "segments": [
+  {
+   "file": "001.wav",
+   "text": "Ở hành tinh này, bạn rơi mãi mà chẳng hề chạm đất.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.51,
+   "charged": "50"
+  },
+  {
+   "file": "002.wav",
+   "text": "Trọng lực ở đây mạnh gấp khoảng hai lần rưỡi Trái Đất, kéo bạn lao xuống với tốc độ gần sáu mươi cây số mỗi giây.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 5.69,
+   "charged": "113"
+  },
+  {
+   "file": "003.wav",
+   "text": "Đầu tiên là những đám mây a-mô-ni-ắc, lạnh hơn âm một trăm độ.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.15,
+   "charged": "62"
+  },
+  {
+   "file": "004.wav",
+   "text": "Quanh bạn gần như chỉ có hi-đrô và hê-li, không có ô-xi để thở.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.16,
+   "charged": "63"
+  },
+  {
+   "file": "005.wav",
+   "text": "Xuống sâu hơn, trời tối dần, gió thổi hơn sáu trăm cây số một giờ.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.4,
+   "charged": "66"
+  },
+  {
+   "file": "006.wav",
+   "text": "Sét loé lên giữa những đám mây nước.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 2.03,
+   "charged": "36"
+  },
+  {
+   "file": "007.wav",
+   "text": "Năm một chín chín lăm, tàu Ga-li-lê-ô đã thả một khoang đo xuống đây.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.51,
+   "charged": "69"
+  },
+  {
+   "file": "008.wav",
+   "text": "Nó gửi tin về được năm mươi tám phút rồi tắt hẳn, khi xung quanh đã nóng hơn một trăm năm mươi độ.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 4.8,
+   "charged": "98"
+  },
+  {
+   "file": "009.wav",
+   "text": "Sâu hơn nữa, hi-đrô bị ép thành chất lỏng, rồi dẫn điện như kim loại.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.51,
+   "charged": "69"
+  },
+  {
+   "file": "010.wav",
+   "text": "Đó là đại dương lớn nhất hệ Mặt Trời, nhưng không phải là nước.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.26,
+   "charged": "63"
+  },
+  {
+   "file": "011.wav",
+   "text": "Không có mặt đất nào đón bạn.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 1.88,
+   "charged": "29"
+  },
+  {
+   "file": "012.wav",
+   "text": "Chỉ có sức nóng và sức ép, nghiền nát rồi biến mọi thứ thành hơi.",
+   "voice": "vi-hn-minh-quan",
+   "speed": 1.0,
+   "duration": 3.32,
+   "charged": "65"
+  }
+ ]
+}
